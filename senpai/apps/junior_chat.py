@@ -11,12 +11,19 @@ Run:
 from __future__ import annotations
 
 import os
+import sys
 from datetime import date
+from pathlib import Path
+
+# Run directly (`python senpai/apps/junior_chat.py`), so the repo root isn't on
+# sys.path by default — add it so `import senpai` resolves.
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 import gradio as gr
 
 from senpai import config
 from senpai.llm.client import stream_turn
+from senpai.tools.schemas import JUNIOR_TOOLS
 
 SYSTEM_PROMPT = (
     "あなたは大塚商会の新人営業を支える『先輩(senpai)』アシスタントです。"
@@ -33,6 +40,7 @@ EXAMPLES = [
     "お客様が決定を先延ばしにします。先輩ならどうしますか？",
     "今日の活動から日報を作成して：村田印刷を訪問し複合機のデモを実施",
     "ネットワーク更改の構成、誰に相談すればいい？",
+    "製造業の最近のIT動向を調べて",
 ]
 
 
@@ -63,7 +71,7 @@ def respond(user_msg: str, display: list, convo: list):
     yield display + [status], convo, ""
 
     tool_log, answer = [], None
-    for tool_log, answer in stream_turn(convo):
+    for tool_log, answer in stream_turn(convo, tools=JUNIOR_TOOLS):
         if answer is None:
             running = "\n".join(f"• `{n}({a})`" for n, a, _ in tool_log)
             status = {"role": "assistant", "content": running,
@@ -86,7 +94,7 @@ def build_ui() -> gr.Blocks:
                     "自然な日本語で質問してください。社内データに基づき、先輩の知見と"
                     "案件の健全度をその場で返します。各回答の下の **tool call(s)** を"
                     "開くと、実際に呼び出したツールが確認できます。")
-        chatbot = gr.Chatbot(value=[], height=460, show_label=False, type="messages")
+        chatbot = gr.Chatbot(value=[], height=460, show_label=False)
         convo = gr.State([])
         with gr.Row():
             box = gr.Textbox(placeholder="例: 明日アクメ商事に訪問。準備をお願い",
