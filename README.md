@@ -33,8 +33,8 @@ read that briefs a junior before a call also flags a manager's dying deal.
 Built by a two-person team during an internship at Otsuka Corporation (Tokyo),
 May–July 2026:
 
-- **[Ritankar Mondal](https://github.com/CyberRik)** — 64 commits
-- **[Abhay Chandra](https://github.com/abhaychandra123)** — 42 commits
+- **[Ritankar Mondal](https://github.com/CyberRik)** — 138 commits
+- **[Abhay Chandra](https://github.com/abhaychandra123)** — 96 commits
 
 Most of the repository was touched by both of us; the *Owner* column in the map above
 is the best guide to who drove what. Ritankar led the deterministic deal-health engine,
