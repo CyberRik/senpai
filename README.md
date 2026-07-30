@@ -25,6 +25,31 @@ read that briefs a junior before a call also flags a manager's dying deal.
 
 ---
 
+## Attribution
+
+Built by a two-person team during an internship at Otsuka Corporation (Tokyo),
+May–July 2026:
+
+- **[Ritankar Mondal](https://github.com/CyberRik)** — 64 commits
+- **[Abhay Chandra](https://github.com/abhaychandra123)** — 42 commits
+
+Most of the repository was touched by both of us; the *Owner* column in the map above
+is the best guide to who drove what. Ritankar led the deterministic deal-health engine,
+the tool-calling serving path and the latency/decode-policy work; Abhay led the web-app
+experiment (`senpai/api/`, `web/`, `senpai/coach/`, `senpai/knowledge/`).
+
+`git shortlog -sne` is the authoritative record — use it rather than this summary if you
+need precision. This mirror lives under [@CyberRik](https://github.com/CyberRik) so that
+Ritankar can point to his own work; the upstream team repository is
+[abhaychandra123/OtsukaPhase2](https://github.com/abhaychandra123/OtsukaPhase2).
+
+No customer records, personal data, or credentials are committed here. The knowledge
+index under `senpai/data/index/` is built from a crawl of the **public**
+[otsuka-shokai.co.jp](https://www.otsuka-shokai.co.jp/) website; every chunk carries its
+source URL. Pipeline seed data is synthetic.
+
+---
+
 ## Quickstart (web app)
 
 Run the **backend** and **frontend** in two separate terminals. `SENPAI_USE_LLM=1` switches
@@ -36,18 +61,14 @@ live Coach commentary ON (default off = deterministic only).
 # install deps (Python bridge + frontend)
 .\.venv\Scripts\pip.exe install -r requirements.txt
 cd web; npm install; cd ..
-```
 
-# Terminal 1 — Backend bridge (FastAPI) → <http://localhost:8000>
-
+# Terminal 1 — Backend bridge (FastAPI) -> http://localhost:8000
 $env:SENPAI_USE_LLM = '1'
 $env:SENPAI_TODAY   = '2026-07-10'        # pin scoring's "today" to the seed anchor
 .\.venv\Scripts\python.exe -m uvicorn senpai.api.server:app --port 8000 --host 127.0.0.1 --reload
 
-# Terminal 2 — Frontend (Next.js) → <http://localhost:3000>   (defaults to the :8000 backend)
-
+# Terminal 2 — Frontend (Next.js) -> http://localhost:3000   (defaults to the :8000 backend)
 cd web; npm run dev
-
 ```
 
 ### Linux / macOS (bash)
