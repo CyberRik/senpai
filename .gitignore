@@ -245,3 +245,15 @@ node_modules/
 
 # Ingested chat history database (written at runtime)
 senpai/data/ingested/chat_history.db
+# Generated / scratch output (added during repo tidy, 2026-07-31)
+rep_credentials.txt
+out.txt
+debug_output.txt
+prompt.txt
+_tempPrompt.txt
+pipeline_audit.txt
+massive_prompt.txt
+projectOTS-*.md
+repomix-output.md
+repomix.config.json
+.repomixignore

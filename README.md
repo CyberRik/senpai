@@ -19,6 +19,9 @@ read that briefs a junior before a call also flags a manager's dying deal.
 | `Schema.md` | The real Otsuka SPR schema (4 tables) + how our pipeline maps to it | this team |
 | `senpai/api/`, `web/`, `senpai/coach/`, `senpai/knowledge/` | A separate, in-progress **web-app experiment** (FastAPI + Next.js frontend, Sales Review Coach, Knowledge Explorer) | another team member |
 | `demo/` | Phase-1 tool-calling demo (the exp3 Gradio showcase that proved the model) | this team |
+| `tests/` | pytest suite for the engine, tools and retrieval | this team |
+| `scripts/` | operational scripts (seeding, benchmarks, audits); `scripts/dev/` holds ad-hoc probes | this team |
+| `docs/` | design notes, weekly progress reports, demo scripts | this team |
 
 > Our pipeline does **not** import or depend on the web-app experiment; the two are
 > decoupled and can run independently. See `senpai/README.md` → *Isolation* for details.
