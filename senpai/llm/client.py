@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import ast
 import json
+import os
 import re
 from collections.abc import Iterator
 
@@ -30,16 +31,18 @@ from senpai.tools.schemas import TOOLS
 # A single OpenAI-compatible client. `timeout`/`max_retries` keep a slow or down
 # inference server (vLLM/ollama) from hanging the API — callers fall back to the
 # deterministic render on any error.
+_API_KEY = os.environ.get("LLM_API_KEY") or os.environ.get("HF_TOKEN") or "dummy"
+
 client = OpenAI(
     base_url=config.BASE_URL,
-    api_key="dummy",
+    api_key=_API_KEY,
     timeout=config.LLM_TIMEOUT,
     max_retries=0,
 )
 
 fallback_client = OpenAI(
     base_url=config.FALLBACK_BASE_URL,
-    api_key="dummy",
+    api_key=os.environ.get("FALLBACK_LLM_API_KEY") or _API_KEY,
     timeout=config.LLM_TIMEOUT,
     max_retries=0,
 )
@@ -98,13 +101,15 @@ def _parse_xlam(content: str | None):
 # degenerates into repetition loops on long output. `_gen_kwargs` carries both
 # into every create() call; `no_think=True` disables the reasoning phase.
 def _gen_kwargs(no_think: bool) -> dict:
-    return {
-        "top_p": config.LLM_TOP_P,
-        "extra_body": {
+    kw = {"top_p": config.LLM_TOP_P}
+    # SENPAI_LLM_EXTRA_BODY=0 drops the vLLM/llama-server-only extras for hosted
+    # OpenAI-compatible routers (e.g. Hugging Face) that may reject them.
+    if os.environ.get("SENPAI_LLM_EXTRA_BODY", "1").lower() not in ("0", "false", "no", ""):
+        kw["extra_body"] = {
             "chat_template_kwargs": {"enable_thinking": not no_think},
             "top_k": config.LLM_TOP_K,
-        },
-    }
+        }
+    return kw
 
 
 def _prep(messages: list[dict], no_think: bool) -> list[dict]:

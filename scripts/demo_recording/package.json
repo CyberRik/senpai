@@ -1,0 +1,15 @@
+{
+  "name": "senpai-demo-recording",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Automated Playwright recording of the Senpai portfolio demo.",
+  "scripts": {
+    "record": "node record.mjs",
+    "gif": "node make_gif.mjs",
+    "demo": "node record.mjs && node make_gif.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.1"
+  }
+}
