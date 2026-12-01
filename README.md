@@ -1,9 +1,12 @@
-# Senpai — Sales Knowledge & Onboarding Copilot (Otsuka, Phase 2)
+# Senpai — Sales Knowledge & Onboarding Copilot
 
-Senpai makes the knowledge that lives in Otsuka's best salespeople available to every rep —
+**Live demo:** [huggingface.co/spaces/Rik0411/senpai](https://huggingface.co/spaces/Rik0411/senpai)
+
+Senpai makes the knowledge that lives in a sales team's best reps available to every rep —
 on demand and in context — while giving managers one place to read deal health and catch
-dying deals early. It is a **fine-tuned, tool-calling assistant (exp3)** anchored to Otsuka's
-real SPR data, not a generic sales chatbot.
+dying deals early. It is a **tool-calling assistant** grounded in a sales-pipeline database
+(an SPR-style schema populated with **synthetic** seed data), not a generic sales chatbot.
+Built during an internship at Otsuka Corporation.
 
 The pitch in one line: **onboarding is the relatable face; pipeline reliability — "nobody
 knows if a deal is real" — is the engine underneath.** The same deterministic deal-health
@@ -15,8 +18,8 @@ read that briefs a junior before a call also flags a manager's dying deal.
 
 | Path | What it is | Owner |
 |---|---|---|
-| **`senpai/`** | **Our pipeline** — the deterministic deal-health engine on Otsuka's real SPR schema, plus the junior chat, manager chat, and manager dashboard. **Start here.** | this team |
-| `Schema.md` | The real Otsuka SPR schema (4 tables) + how our pipeline maps to it | this team |
+| **`senpai/`** | **Our pipeline** — the deterministic deal-health engine on an SPR-style schema (synthetic seed data), plus the junior chat, manager chat, and manager dashboard. **Start here.** | this team |
+| `Schema.md` | The SPR-style schema the pipeline is modelled on (4 tables) + how the pipeline maps to it | this team |
 | `senpai/api/`, `web/`, `senpai/coach/`, `senpai/knowledge/` | A separate, in-progress **web-app experiment** (FastAPI + Next.js frontend, Sales Review Coach, Knowledge Explorer) | another team member |
 | `demo/` | Phase-1 tool-calling demo (the exp3 Gradio showcase that proved the model) | this team |
 | `tests/` | pytest suite for the engine, tools and retrieval | this team |
@@ -46,10 +49,11 @@ need precision. This mirror lives under [@CyberRik](https://github.com/CyberRik)
 Ritankar can point to his own work; the upstream team repository is
 [abhaychandra123/OtsukaPhase2](https://github.com/abhaychandra123/OtsukaPhase2).
 
-No customer records, personal data, or credentials are committed here. The knowledge
+No customer records, personal data, internal documents or credentials are committed here. The knowledge
 index under `senpai/data/index/` is built from a crawl of the **public**
 [otsuka-shokai.co.jp](https://www.otsuka-shokai.co.jp/) website; every chunk carries its
-source URL. Pipeline seed data is synthetic.
+source URL. **All pipeline data (customers, deals, reps, activities) is synthetic**, generated
+by `senpai/data/gen_seed.py`.
 
 ---
 
@@ -114,58 +118,29 @@ it on with one backend env var.
 
 Start three things, in order:
 
-### 1. Model server (GPU box) — `:8765`
+### 1. Model endpoint
 
-The model is served by `llama-server` on the GPU box and reached over an OpenAI-compatible
-endpoint. The bridge reads the endpoint + model name from the **repo-root `.env`** (loaded
-automatically by `senpai/config.py`):
-
-```bash
-# E:\my_stuff\OtsukaPhase2\.env
-BASE_URL="http://127.0.0.1:8765/v1"                          # via SSH tunnel (see below)
-MODEL="Qwen3.6-27B-Claude-Opus-Reasoning-Distilled"          # llama-server ignores this field; label only
-```
-
-**Connectivity (from this Windows box):** the direct Tailscale URL
-`http://gpu-host:8765/v1` is **firewalled** — the host pings but the port refuses. Reach
-the server through an SSH tunnel instead, then point `BASE_URL` at `127.0.0.1:8765` (as above):
+Any OpenAI-compatible chat endpoint works: a local `llama-server` (llama.cpp) serving a GGUF,
+vLLM, or a hosted router such as the Hugging Face Inference router. The bridge reads the
+endpoint, model and key from the **repo-root `.env`** (loaded automatically by `senpai/config.py`):
 
 ```bash
-ssh -N -L 8765:127.0.0.1:8765 user@gpu-host     # leave running in its own terminal
+# .env  (local llama-server example)
+BASE_URL="http://127.0.0.1:8765/v1"
+MODEL="exp3"                       # llama-server ignores this field; label only
+
+# .env  (hosted example: Hugging Face router)
+# BASE_URL="https://router.huggingface.co/v1"
+# MODEL="Qwen/Qwen3.6-35B-A3B"
+# LLM_API_KEY="hf_..."             # or HF_TOKEN; never commit this file
+# SENPAI_LLM_EXTRA_BODY=0          # drop llama-server/vLLM-only request params
 ```
 
-**Starting / restarting the model** (the 27B GGUF is periodically **OOM-killed** on the shared
-GB10 — when the Assistant shows "Couldn't reach the server", relaunch it):
+Sanity check: `curl $BASE_URL/models`.
 
-```bash
-# from anywhere — launches detached on the GPU box
-ssh user@gpu-host 'cd ~/Desktop/toolcallLM/qwen3 && \
-  setsid bash -c "./serve_gguf.sh > llama-server.log 2>&1" </dev/null &'
-```
-
-Sanity check it's up (needs the tunnel): `curl http://127.0.0.1:8765/v1/models`.
-Check it's alive on the box: `ssh user@gpu-host 'pgrep -af llama-server'`.
-> A `couldn't bind … 0.0.0.0:8765` line in the llama-server log just means a **second** launch
-> hit an already-running instance — the first one is fine.
-
-### 1.5 Remote Atlas Container (35B) & Model Config
-
-The fallback/primary synthesis model is hosted in the `atlas` Docker container on the same shared GB10 box (`gpu-host`).
-
-**To view the Atlas container logs locally:**
-
-```bash
-# Option 1: Direct SSH command
-ssh user@gpu-host "docker logs -f atlas"
-
-# Option 2: Using Docker over SSH (requires local Docker CLI)
-# Windows (PowerShell): $env:DOCKER_HOST="ssh://user@gpu-host"
-# macOS/Linux: export DOCKER_HOST="ssh://user@gpu-host"
-docker logs -f atlas
-```
-
-**To view or modify the model configuration:**
-All model configuration, tuning knobs, and inference parameters (such as `LLM_TIMEOUT`, `LLM_MAX_TOKENS`, and `SENPAI_SYNTH_ALL_8B`) are centralized in [`senpai/config.py`](senpai/config.py). You can adjust them there or via environment variables in the repo-root `.env` file.
+All model configuration, tuning knobs and inference parameters (`LLM_TIMEOUT`,
+`LLM_MAX_TOKENS`, `SENPAI_SYNTH_ALL_8B`, ...) live in [`senpai/config.py`](senpai/config.py)
+and can be overridden from `.env`.
 
 ### 2. Backend bridge (FastAPI) — `:8000`  
 
@@ -221,11 +196,11 @@ sections (Situation Summary / What an Experienced Rep Would Focus On / Likely Cu
 
 | Property | Value |
 |---|---|
-| **Active model** | `Qwen3.6-27B-Claude-Opus-Reasoning-Distilled` (GGUF Q4_K_M, llama-server) — shown in the UI's `start`/`Generated by` badge |
-| **Endpoint** | pinned to `BASE_URL` from `.env` (`http://gpu-host:8765/v1`). The request sets `allow_fallback=False` — it **never** silently switches to another model. |
+| **Active model** | whatever `MODEL` names at `BASE_URL` — shown in the UI's `start`/`Generated by` badge |
+| **Endpoint** | pinned to `BASE_URL` from `.env`. The request sets `allow_fallback=False` — it **never** silently switches to another model. |
 | **Latency** | Reasoning is **disabled** (empty-`<think>` prefill) and output is capped at `LLM_NARRATE_MAX_TOKENS` (default 260) → ~15–22s, vs ~60–90s with reasoning on. |
 | **Fallback behaviour** | If the endpoint is down/empty, the stream emits `unavailable` and the UI shows **"Senior commentary unavailable — the deterministic coaching above still stands."** No second model is used. |
-| **Grounding** | Only real store records are used. If the note names no known customer, the UI shows no "Grounded in …" badge and the model is told to read from the note alone and invent nothing. |
+| **Grounding** | Only records from the (synthetic) store are used. If the note names no known customer, the UI shows no "Grounded in …" badge and the model is told to read from the note alone and invent nothing. |
 
 Tunables (env): `LLM_NARRATE_MAX_TOKENS` (length/latency trade-off), `LLM_TIMEOUT` (per-read
 stream timeout). The model name is a label only — llama-server serves whatever GGUF is loaded.
@@ -234,9 +209,8 @@ stream timeout). The model name is a label only — llama-server serves whatever
 
 ## What's inside the pipeline (at a glance)
 
-- **Real SPR schema.** `senpai/data/gen_seed.py` generates byte-stable synthetic data in
-  Otsuka's production shape (`deals`, `orders`, `quotes`, `sales_activities`), so the real
-  data is a drop-in when we get access. `order_rank` (`1_Confirmed … 8_Cancelled`) is the spine.
+- **SPR-style schema, synthetic data.** `senpai/data/gen_seed.py` generates byte-stable
+  synthetic data in a sales-pipeline shape (`deals`, `orders`, `quotes`, `sales_activities`). `order_rank` (`1_Confirmed … 8_Cancelled`) is the spine.
 - **Deterministic deal-health engine.** Seven rank-aware signals (staleness, rank stagnation,
   order-date passed, rank regression, missing decision-maker, stall language, low activity) →
   a 🔴🟡🟢 score with a Japanese reason for every signal. No number is ever invented by a model.

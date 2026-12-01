@@ -1,8 +1,8 @@
 # Senpai — Sales Knowledge & Deal-Health Pipeline
 
 Senpai turns the Phase-1 fine-tuned tool-calling model (**exp3**) into a usable product for
-a Japanese B2B IT sales org. One shared, deterministic engine — built **directly on
-Otsuka's real SPR schema** (see [`../Schema.md`](../Schema.md)) — serves **three front
+a Japanese B2B IT sales org. One shared, deterministic engine — built on a schema
+**modelled on the SPR (sales-pipeline) table structure** (see [`../Schema.md`](../Schema.md)) — serves **three front
 ends** and two audiences:
 
 | Front end | Who | What | Needs GPU? |
@@ -28,7 +28,7 @@ scoring/flags/dashboard are unaffected.
 ## Architecture
 
 ```
-data/store.py  ── single source of truth (committed seed JSON, real SPR schema)
+data/store.py  ── single source of truth (committed synthetic seed JSON, SPR-style schema)
    │
    ├─ health/scoring.py   ── deterministic 0–100 risk score + JP reasons   ┐
    ├─ health/flags.py     ── report-reliability flags                      │
@@ -55,10 +55,10 @@ narration/chat needs the model server.
 
 ---
 
-## Data — the real SPR schema
+## Data — synthetic seed in an SPR-style schema
 
-`data/gen_seed.py` deterministically generates byte-stable synthetic data **in Otsuka's
-production shape**, so swapping in the real SPR export later is a drop-in. The four canonical
+`data/gen_seed.py` deterministically generates byte-stable synthetic data **in an SPR-style
+shape** (no real customer, deal or employee data is included). The four canonical
 tables mirror [`../Schema.md`](../Schema.md) field-for-field:
 
 | Seed file | Rows | Notes |
@@ -90,7 +90,7 @@ load.
 ## Deal-health engine
 
 `health/scoring.py` → `score_deal(deal, activities)` returns `HealthResult(score, band,
-signals)`. Seven rank-aware signals, **each reading only real SPR fields**:
+signals)`. Seven rank-aware signals, **each reading only schema fields**:
 
 | Signal | Source field(s) |
 |---|---|

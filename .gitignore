@@ -237,9 +237,8 @@ __marimo__/
 # Documents the chatbot generates (PPTX/DOCX); demo-only output, not committed
 senpai/data/generated/
 
-# Raw source deck used to derive the brand template — large, not needed at runtime.
-# Only the slimmed-down derived template (otsuka_template.pptx) is committed.
-# senpai/data/templates/otsuka_source.pptx
+# Slide templates are not committed; the renderer falls back to a blank deck.
+senpai/data/templates/*.pptx
 
 # Node.js dependencies
 node_modules/
@@ -258,3 +257,12 @@ projectOTS-*.md
 repomix-output.md
 repomix.config.json
 .repomixignore
+
+# Runtime account store (demo logins are seeded at startup, never committed)
+senpai/data/ingested/users.json
+# Internal documents / office lock files / repo dumps
+docs/*.pdf
+docs/*.pptx
+~$*
+.~lock.*
+repomix-output.*
