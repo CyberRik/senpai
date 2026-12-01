@@ -1,0 +1,157 @@
+{
+ "role": "manager",
+ "question": "How is junior rep R05's pipeline looking? Are there deals I should step in on?",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "steps": [
+  {
+   "name": "team_pipeline_overview",
+   "args": {
+    "rep_id": "R05"
+   },
+   "result": "伊藤翔 のパイプライン概況:\n- オープン案件: 4件 / 想定金額: ¥900,000\n- 健全度: 🔴2 / 🟡2 / 🟢0\n- ランク別: 2_A+:1、3_A:1、4_B:1、5_C:1\n- 信頼性フラグの立った案件: 4件",
+   "ms": 1
+  },
+  {
+   "name": "list_at_risk_deals",
+   "args": {
+    "rep_id": "R05",
+    "band": "red",
+    "limit": 10
+   },
+   "result": "要注意案件 2件中 上位2件:\n- 🔴 D042 ひかり印刷 / 担当伊藤翔 / リスク78 / 44日間接触なし(目安10日の2倍超)\n- 🔴 D005 株式会社松田サービス / 担当伊藤翔 / リスク70 / 26日間接触なし(目安7日の2倍超)",
+   "ms": 0
+  },
+  {
+   "name": "rep_coaching_focus",
+   "args": {},
+   "result": "コーチング優先度（要注意の多い担当順）:\n- 山田彩: 案件10 / 🔴5 / フラグ8 / 平均リスク59\n- 森田圭吾: 案件9 / 🔴5 / フラグ8 / 平均リスク52\n- 松本千尋: 案件7 / 🔴5 / フラグ6 / 平均リスク64\n- 加藤美穂: 案件10 / 🔴4 / フラグ10 / 平均リスク51\n- 清水あかね: 案件8 / 🔴4 / フラグ7 / 平均リスク57\n- 山口美月: 案件9 / 🔴4 / フラグ7 / 平均リスク50\n- 田中健太: 案件6 / 🔴4 / フラグ6 / 平均リスク52\n- 池田結衣: 案件6 / 🔴4 / フラグ6 / 平均リスク63\n- 林大地: 案件8 / 🔴3 / フラグ8 / 平均リスク42\n- 井上海斗: 案件7 / 🔴3 / フラグ6 / 平均リスク54\n- 鈴木大輔: 案件6 / 🔴3 / フラグ6 / 平均リスク56\n- 橋本悠真: 案件6 / 🔴3 / フラグ6 / 平均リスク49\n- 高橋由美: 案件7 / 🔴3 / フラグ6 / 平均リスク42\n- 石川さやか: 案件5 / 🔴3 / フラグ5 / 平均リスク57\n- 小林直樹: 案件4 / 🔴3 / フラグ4 / 平均リスク60\n- 伊藤翔: 案件4 / 🔴2 / フラグ4 / 平均リスク58\n- 木村奈々: 案件5 / 🔴2 / フラグ4 / 平均リスク44\n- 中村優子: 案件4 / 🔴2 / フラグ4 / 平均リスク52\n- 斎藤陽介: 案件5 / 🔴1 / フラグ5 / 平均リスク33\n- 渡辺さくら: 案件4 / 🔴1 / フラグ4 / 平均リスク44\n- 吉田亮: 案件3 / 🔴1 / フラグ3 / 平均リスク42\n- 佐々木拓海: 案件1 / 🔴1 / フラグ1 / 平均リスク75\n- 佐藤美咲: 案件5 / 🔴0 / フラグ5 / 平均リスク37\n- 山本健一: 案件1 / 🔴0 / フラグ0 / 平均リスク25",
+   "ms": 6
+  }
+ ],
+ "answer": "R05 (伊藤翔) has a **concerning pipeline** that warrants your attention:\n\n**Pipeline Snapshot:**\n- 4 open deals totaling ¥900,000\n- **Health split:** 🔴2 red / 🟡2 yellow / 🟢0 green — no healthy deals\n- **All 4 deals are flagged** for reliability issues\n- Average risk score: 58 (moderate-high)\n\n**🚨 Deals requiring immediate intervention:**\n\n| Deal | Customer | Risk | Issue |\n|------|----------|------|-------|\n| **D042** | ひかり印刷 | 78 | 44 days no contact (expected: 10 days) |\n| **D005** | 株式会社松田サービス | 70 | 26 days no contact (expected: 7 days) |\n\nBoth red deals show **extended radio silence** — well beyond expected touchpoint cadences. This suggests either the rep isn't following up or the customers are disengaging.\n\n**Recommendation:** Step in immediately on **D042** (highest risk at 78). Schedule a joint call or review with R05 to understand why contact was lost and re-engage these accounts before they slip further down the pipeline.",
+ "latency_s": 6.6,
+ "tokens": {
+  "prompt": 5576,
+  "completion": 779
+ },
+ "trace": [
+  {
+   "t": 1.758,
+   "type": "tool_call",
+   "name": "team_pipeline_overview",
+   "args": {
+    "rep_id": "R05"
+   }
+  },
+  {
+   "t": 1.759,
+   "type": "tool_result",
+   "i": 0
+  },
+  {
+   "t": 1.759,
+   "type": "tool_call",
+   "name": "list_at_risk_deals",
+   "args": {
+    "rep_id": "R05",
+    "band": "red",
+    "limit": 10
+   }
+  },
+  {
+   "t": 1.759,
+   "type": "tool_result",
+   "i": 1
+  },
+  {
+   "t": 1.759,
+   "type": "tool_call",
+   "name": "rep_coaching_focus",
+   "args": {}
+  },
+  {
+   "t": 1.765,
+   "type": "tool_result",
+   "i": 2
+  },
+  {
+   "t": 5.821,
+   "type": "text",
+   "d": "\n\nR05 (伊藤翔) has a **concerning pipeline"
+  },
+  {
+   "t": 5.884,
+   "type": "text",
+   "d": "** that warrants your attention:\n\n**Pipeline Snapshot:**\n- 4 open deals totaling ¥900"
+  },
+  {
+   "t": 5.955,
+   "type": "text",
+   "d": ",000\n- **Health split:** 🔴2 red / 🟡2 yellow /"
+  },
+  {
+   "t": 5.996,
+   "type": "text",
+   "d": " 🟢0 green — no healthy deals\n- **All 4 deals are flagged** for reliability issues"
+  },
+  {
+   "t": 6.059,
+   "type": "text",
+   "d": "\n- Average risk score: 58 (moderate-high)\n\n**🚨 Deals"
+  },
+  {
+   "t": 6.109,
+   "type": "text",
+   "d": " requiring immediate intervention:**\n\n| Deal | Customer | Risk | Issue |\n|------|----------|------"
+  },
+  {
+   "t": 6.148,
+   "type": "text",
+   "d": "|-------|\n| **D042** | ひかり印刷 | 78 | "
+  },
+  {
+   "t": 6.191,
+   "type": "text",
+   "d": "44 days no contact (expected: 10 days) |\n| **D00"
+  },
+  {
+   "t": 6.236,
+   "type": "text",
+   "d": "5** | 株式会社松田サービス | 70 | 26 days no contact ("
+  },
+  {
+   "t": 6.3,
+   "type": "text",
+   "d": "expected: 7 days) |\n\nBoth red deals show **extended radio silence** — well beyond expected"
+  },
+  {
+   "t": 6.387,
+   "type": "text",
+   "d": " touchpoint cadences. This suggests either the rep isn't following up or the customers are disengaging.\n\n"
+  },
+  {
+   "t": 6.433,
+   "type": "text",
+   "d": "**Recommendation:** Step in immediately on **D042** (highest risk at 78)."
+  },
+  {
+   "t": 6.522,
+   "type": "text",
+   "d": " Schedule a joint call or review with R05 to understand why contact was lost and re-engage these"
+  },
+  {
+   "t": 6.558,
+   "type": "text",
+   "d": " accounts before they slip further down the pipeline."
+  },
+  {
+   "t": 6.629,
+   "type": "done"
+  }
+ ],
+ "finish": "stop",
+ "recorded_at": "2026-12-01T19:37:23+00:00",
+ "id": "manager-rep-r05",
+ "title": "How is R05 doing?",
+ "source": "recorded from Rik0411/senpai via /run_scenario"
+}

@@ -1,0 +1,91 @@
+{
+ "role": "junior",
+ "question": "Draft today's daily report: I visited C70, demoed the network switch, and their IT manager asked for a quote by Friday.",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "steps": [
+  {
+   "name": "draft_daily_report",
+   "args": {
+    "activity": "Visited C70, demoed the network switch, and their IT manager asked for a quote by Friday."
+   },
+   "result": "【日報ドラフト】\n顧客: (顧客未指定)\n案件: - / 受注ランク: -\n活動内容: Visited C70, demoed the network switch, and their IT manager asked for a quote by Friday.\n次アクション: 次回アクションを記入してください",
+   "ms": 0
+  },
+  {
+   "name": "query_spr",
+   "args": {
+    "customer": "C70"
+   },
+   "result": "有限会社近藤印刷 の案件 7件:\n- D034 有限会社近藤印刷 複合機案件（OA機器） / 担当林大地 / 5_C / ¥540,000 / 完了予定2026-08-25\n- D035 有限会社近藤印刷 無線案件（ネットワーク機器） / 担当鈴木大輔 / 3_A / ¥78,000 / 完了予定2026-06-26\n- D079 有限会社近藤印刷 業務ソフト案件（ソフトウェア） / 担当加藤美穂 / 5_C / ¥82,800 / 完了予定2026-07-08\n- D114 有限会社近藤印刷 セキュリティ機器案件（ネットワーク機器） / 担当橋本悠真 / 3_A / ¥725,000 / 完了予定2026-06-28\n- D266 有限会社近藤印刷 ルーター案件（ネットワーク機器） / 担当清水あかね / 1_Confirmed / ¥228,000 / 完了予定2026-03-13\n- D440 有限会社近藤印刷 無線案件（ネットワーク機器） / 担当加藤美穂 / 7_Lost / ¥156,000 / 完了予定2026-06-11\n- D520 有限会社近藤印刷 ルーター案件（ネットワーク機器） / 担当中村優子 / 8_Cancelled / ¥190,000 / 完了予定2026-05-05",
+   "ms": 0
+  }
+ ],
+ "answer": "Here is the updated daily report draft:\n\n**Daily Report Draft**\n*   **Customer:** C70 (有限会社近藤印刷)\n*   **Deal ID:** D035 (Wireless/Network Equipment Deal)\n*   **Activity:** Visited customer and demoed the network switch. The IT manager requested a formal quote by this Friday.\n*   **Next Action:** Prepare and send the quote to the IT manager by Friday.",
+ "latency_s": 4.3,
+ "tokens": {
+  "prompt": 7086,
+  "completion": 1259
+ },
+ "trace": [
+  {
+   "t": 0.953,
+   "type": "tool_call",
+   "name": "draft_daily_report",
+   "args": {
+    "activity": "Visited C70, demoed the network switch, and their IT manager asked for a quote by Friday."
+   }
+  },
+  {
+   "t": 0.953,
+   "type": "tool_result",
+   "i": 0
+  },
+  {
+   "t": 3.588,
+   "type": "tool_call",
+   "name": "query_spr",
+   "args": {
+    "customer": "C70"
+   }
+  },
+  {
+   "t": 3.588,
+   "type": "tool_result",
+   "i": 1
+  },
+  {
+   "t": 4.167,
+   "type": "text",
+   "d": "\n\nHere is the updated daily report draft:\n\n**Daily Report Draft**\n*   **Customer"
+  },
+  {
+   "t": 4.196,
+   "type": "text",
+   "d": ":** C70 (有限会社近藤印刷)\n*   **Deal ID:** D03"
+  },
+  {
+   "t": 4.338,
+   "type": "text",
+   "d": "5 (Wireless/Network Equipment Deal)\n*   **Activity:** Visited customer and demo"
+  },
+  {
+   "t": 4.343,
+   "type": "text",
+   "d": "ed the network switch. The IT manager requested a formal quote by this Friday.\n*   **Next Action"
+  },
+  {
+   "t": 4.344,
+   "type": "text",
+   "d": ":** Prepare and send the quote to the IT manager by Friday."
+  },
+  {
+   "t": 4.345,
+   "type": "done"
+  }
+ ],
+ "finish": "stop",
+ "recorded_at": "2026-12-01T19:41:23+00:00",
+ "id": "junior-daily-report",
+ "title": "Draft my daily report",
+ "source": "recorded from Rik0411/senpai via /run_scenario"
+}

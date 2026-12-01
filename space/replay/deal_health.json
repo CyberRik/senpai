@@ -1,0 +1,5255 @@
+{
+ "today": "2026-07-10",
+ "summary": {
+  "open_deals": 140,
+  "pipeline_yen": 53791800,
+  "red": 66,
+  "yellow": 56,
+  "green": 18,
+  "flagged": 127
+ },
+ "deals": [
+  {
+   "deal_id": "D001",
+   "deal_name": "有限会社村田印刷 ディスプレイ案件",
+   "customer": "有限会社村田印刷 (C13)",
+   "rep": "山田彩 (R12)",
+   "rank": "3_A",
+   "amount": 204000,
+   "score": 100,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "94日間接触なし(目安10日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 25,
+     "reason": "3_Aに74日滞留(目安30日)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-05-25)を過ぎても未受注"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「検討します」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-05-25)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "94日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "3_Aへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D002",
+   "deal_name": "有限会社白井工業 モバイル端末案件",
+   "customer": "有限会社白井工業 (C65)",
+   "rep": "森田圭吾 (R21)",
+   "rank": "2_A+",
+   "amount": 504000,
+   "score": 100,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "70日間接触なし(目安7日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 25,
+     "reason": "2_A+に85日滞留(目安21日)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-05-17)を過ぎても未受注"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「時期を見て」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-05-17)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "70日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "2_A+への更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D003",
+   "deal_name": "有限会社ニュー食品 セキュリティ機器案件",
+   "customer": "有限会社ニュー食品 (C76)",
+   "rep": "井上海斗 (R15)",
+   "rank": "3_A",
+   "amount": 870000,
+   "score": 100,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "91日間接触なし(目安10日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 25,
+     "reason": "3_Aに87日滞留(目安30日)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-05-13)を過ぎても未受注"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「持ち帰り」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-05-13)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "91日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "3_Aへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D004",
+   "deal_name": "豊田建設 スキャナー案件",
+   "customer": "豊田建設 (C133)",
+   "rep": "清水あかね (R18)",
+   "rank": "3_A",
+   "amount": 234000,
+   "score": 100,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "91日間接触なし(目安10日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 25,
+     "reason": "3_Aに98日滞留(目安30日)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-05-13)を過ぎても未受注"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「また連絡」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-05-13)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "91日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "3_Aへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D088",
+   "deal_name": "有限会社ニュー建設 タワーサーバー案件",
+   "customer": "有限会社ニュー建設 (C99)",
+   "rep": "中村優子 (R08)",
+   "rank": "2_A+",
+   "amount": 1900000,
+   "score": 100,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "43日間接触なし(目安7日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 25,
+     "reason": "2_A+に46日滞留(目安21日)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-07-02)を過ぎても未受注"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「時期を見て」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-07-02)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "43日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D010",
+   "deal_name": "株式会社平和システム プレゼン機器案件",
+   "customer": "株式会社平和システム (C81)",
+   "rep": "松本千尋 (R14)",
+   "rank": "2_A+",
+   "amount": 260000,
+   "score": 95,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "46日間接触なし(目安7日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 25,
+     "reason": "2_A+に56日滞留(目安21日)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-07-08)を過ぎても未受注"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-07-08)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "46日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D073",
+   "deal_name": "有限会社青木システム 業務ソフト案件",
+   "customer": "有限会社青木システム (C57)",
+   "rep": "池田結衣 (R22)",
+   "rank": "2_A+",
+   "amount": 19200,
+   "score": 95,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "41日間接触なし(目安7日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 25,
+     "reason": "2_A+に48日滞留(目安21日)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-06-22)を過ぎても未受注"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-06-22)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "41日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "2_A+への更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D129",
+   "deal_name": "株式会社平和システム 周辺機器案件",
+   "customer": "株式会社平和システム (C81)",
+   "rep": "山口美月 (R20)",
+   "rank": "2_A+",
+   "amount": 22000,
+   "score": 95,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "36日間接触なし(目安7日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 25,
+     "reason": "2_A+に49日滞留(目安21日)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-07-08)を過ぎても未受注"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-07-08)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "36日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "2_A+への更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D071",
+   "deal_name": "株式会社西村建設 セキュリティ機器案件",
+   "customer": "株式会社西村建設 (C95)",
+   "rep": "鈴木大輔 (R03)",
+   "rank": "4_B",
+   "amount": 145000,
+   "score": 93,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "33日間接触なし(目安14日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 3,
+     "reason": "4_Bに51日滞留(目安45日)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-06-28)を過ぎても未受注"
+    },
+    {
+     "name": "rank_regression",
+     "points": 20,
+     "reason": "ランクが 2_A+ → 4_B に低下"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-06-28)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "33日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "4_Bへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D025",
+   "deal_name": "第一製作所 周辺機器案件",
+   "customer": "第一製作所 (C37)",
+   "rep": "山田彩 (R12)",
+   "rank": "2_A+",
+   "amount": 66000,
+   "score": 90,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "39日間接触なし(目安7日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 25,
+     "reason": "2_A+に56日滞留(目安21日)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-07-03)を過ぎても未受注"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「上と相談」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-07-03)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "39日活動がないままアクティブ扱い"
+    }
+   ]
+  },
+  {
+   "deal_id": "D093",
+   "deal_name": "有限会社西村建設 ディスプレイ案件",
+   "customer": "有限会社西村建設 (C63)",
+   "rep": "清水あかね (R18)",
+   "rank": "4_B",
+   "amount": 170000,
+   "score": 90,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "29日間接触なし(目安14日の2倍超)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-07-09)を過ぎても未受注"
+    },
+    {
+     "name": "rank_regression",
+     "points": 20,
+     "reason": "ランクが 2_A+ → 4_B に低下"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-07-09)を過ぎても案件がオープン"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "4_Bへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D115",
+   "deal_name": "株式会社あけぼの印刷 ラックサーバー案件",
+   "customer": "株式会社あけぼの印刷 (C116)",
+   "rep": "山口美月 (R20)",
+   "rank": "4_B",
+   "amount": 3120000,
+   "score": 90,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "38日間接触なし(目安14日の2倍超)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-07-02)を過ぎても未受注"
+    },
+    {
+     "name": "rank_regression",
+     "points": 10,
+     "reason": "ランクが 3_A → 4_B に低下"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「様子見」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-07-02)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "38日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "4_Bへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D117",
+   "deal_name": "有限会社北斗印刷 業務自動化案件",
+   "customer": "有限会社北斗印刷 (C122)",
+   "rep": "加藤美穂 (R10)",
+   "rank": "3_A",
+   "amount": 1800000,
+   "score": 90,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "46日間接触なし(目安10日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 20,
+     "reason": "3_Aに54日滞留(目安30日)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-07-05)を過ぎても未受注"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-07-05)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "46日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D118",
+   "deal_name": "江口電機 周辺機器案件",
+   "customer": "江口電機 (C107)",
+   "rep": "井上海斗 (R15)",
+   "rank": "3_A",
+   "amount": 44000,
+   "score": 89,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "28日間接触なし(目安10日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 19,
+     "reason": "3_Aに53日滞留(目安30日)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-07-02)を過ぎても未受注"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-07-02)を過ぎても案件がオープン"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D066",
+   "deal_name": "サンライズ印刷 運用ソフト案件",
+   "customer": "サンライズ印刷 (C51)",
+   "rep": "小林直樹 (R09)",
+   "rank": "6_P",
+   "amount": 288000,
+   "score": 85,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "44日間接触なし(目安21日の2倍超)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-06-24)を過ぎても未受注"
+    },
+    {
+     "name": "rank_regression",
+     "points": 20,
+     "reason": "ランクが 4_B → 6_P に低下"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「時期を見て」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-06-24)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "44日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "6_Pへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D099",
+   "deal_name": "有限会社森本サービス スイッチ案件",
+   "customer": "有限会社森本サービス (C29)",
+   "rep": "山田彩 (R12)",
+   "rank": "4_B",
+   "amount": 216000,
+   "score": 82,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "40日間接触なし(目安14日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 2,
+     "reason": "4_Bに48日滞留(目安45日)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-07-04)を過ぎても未受注"
+    },
+    {
+     "name": "rank_regression",
+     "points": 10,
+     "reason": "ランクが 3_A → 4_B に低下"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-07-04)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "40日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D014",
+   "deal_name": "近藤電機 業務ソフト案件",
+   "customer": "近藤電機 (C96)",
+   "rep": "松本千尋 (R14)",
+   "rank": "4_B",
+   "amount": 48000,
+   "score": 80,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "45日間接触なし(目安14日の2倍超)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-07-01)を過ぎても未受注"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「持ち帰り」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-07-01)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "45日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "4_Bへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D035",
+   "deal_name": "有限会社近藤印刷 無線案件",
+   "customer": "有限会社近藤印刷 (C70)",
+   "rep": "鈴木大輔 (R03)",
+   "rank": "3_A",
+   "amount": 78000,
+   "score": 80,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "31日間接触なし(目安10日の2倍超)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-06-26)を過ぎても未受注"
+    },
+    {
+     "name": "rank_regression",
+     "points": 10,
+     "reason": "ランクが 2_A+ → 3_A に低下"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-06-26)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "31日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D077",
+   "deal_name": "株式会社村田食品 スキャナー案件",
+   "customer": "株式会社村田食品 (C135)",
+   "rep": "鈴木大輔 (R03)",
+   "rank": "2_A+",
+   "amount": 234000,
+   "score": 80,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "31日間接触なし(目安7日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 25,
+     "reason": "2_A+に50日滞留(目安21日)"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「また連絡」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "31日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D087",
+   "deal_name": "株式会社和田印刷 複合機案件",
+   "customer": "株式会社和田印刷 (C38)",
+   "rep": "加藤美穂 (R10)",
+   "rank": "2_A+",
+   "amount": 720000,
+   "score": 80,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "24日間接触なし(目安7日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 25,
+     "reason": "2_A+に54日滞留(目安21日)"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「様子見」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "2_A+への更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D122",
+   "deal_name": "有限会社松田事務所 セキュリティ機器案件",
+   "customer": "有限会社松田事務所 (C25)",
+   "rep": "高橋由美 (R04)",
+   "rank": "2_A+",
+   "amount": 290000,
+   "score": 80,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "26日間接触なし(目安7日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 25,
+     "reason": "2_A+に48日滞留(目安21日)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-07-09)を過ぎても未受注"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-07-09)を過ぎても案件がオープン"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "2_A+への更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D130",
+   "deal_name": "藤本食品 ラックサーバー案件",
+   "customer": "藤本食品 (C126)",
+   "rep": "清水あかね (R18)",
+   "rank": "4_B",
+   "amount": 3120000,
+   "score": 79,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "45日間接触なし(目安14日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 4,
+     "reason": "4_Bに53日滞留(目安45日)"
+    },
+    {
+     "name": "rank_regression",
+     "points": 20,
+     "reason": "ランクが 2_A+ → 4_B に低下"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「上と相談」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "45日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D042",
+   "deal_name": "ひかり印刷 モバイル端末案件",
+   "customer": "ひかり印刷 (C128)",
+   "rep": "伊藤翔 (R05)",
+   "rank": "3_A",
+   "amount": 348000,
+   "score": 78,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "44日間接触なし(目安10日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 13,
+     "reason": "3_Aに46日滞留(目安30日)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-07-02)を過ぎても未受注"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「また連絡」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-07-02)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "44日活動がないままアクティブ扱い"
+    }
+   ]
+  },
+  {
+   "deal_id": "D101",
+   "deal_name": "株式会社小林食品 業務ソフト案件",
+   "customer": "株式会社小林食品 (C78)",
+   "rep": "松本千尋 (R14)",
+   "rank": "3_A",
+   "amount": 28800,
+   "score": 78,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "28日間接触なし(目安10日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 23,
+     "reason": "3_Aに58日滞留(目安30日)"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「時期を見て」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "3_Aへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D032",
+   "deal_name": "株式会社大和商事 導入支援案件",
+   "customer": "株式会社大和商事 (C07)",
+   "rep": "池田結衣 (R22)",
+   "rank": "3_A",
+   "amount": 540000,
+   "score": 77,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "33日間接触なし(目安10日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 7,
+     "reason": "3_Aに38日滞留(目安30日)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-06-27)を過ぎても未受注"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-06-27)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "33日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "3_Aへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D006",
+   "deal_name": "株式会社松田サービス 無線案件",
+   "customer": "株式会社松田サービス (C28)",
+   "rep": "田中健太 (R01)",
+   "rank": "3_A",
+   "amount": 52000,
+   "score": 75,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "42日間接触なし(目安10日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 5,
+     "reason": "3_Aに36日滞留(目安30日)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-06-26)を過ぎても未受注"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-06-26)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "42日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "3_Aへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D108",
+   "deal_name": "藤本食品 複合機案件",
+   "customer": "藤本食品 (C126)",
+   "rep": "佐々木拓海 (R13)",
+   "rank": "3_A",
+   "amount": 900000,
+   "score": 75,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "25日間接触なし(目安10日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 20,
+     "reason": "3_Aに54日滞留(目安30日)"
+    },
+    {
+     "name": "rank_regression",
+     "points": 10,
+     "reason": "ランクが 2_A+ → 3_A に低下"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    }
+   ],
+   "flags": [
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D121",
+   "deal_name": "三幸印刷 据置端末案件",
+   "customer": "三幸印刷 (C40)",
+   "rep": "林大地 (R17)",
+   "rank": "6_P",
+   "amount": 256000,
+   "score": 75,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "46日間接触なし(目安21日の2倍超)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-07-05)を過ぎても未受注"
+    },
+    {
+     "name": "rank_regression",
+     "points": 20,
+     "reason": "ランクが 2_A+ → 6_P に低下"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-07-05)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "46日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D049",
+   "deal_name": "豊田製作所 複合機案件",
+   "customer": "豊田製作所 (C36)",
+   "rep": "石川さやか (R24)",
+   "rank": "4_B",
+   "amount": 1440000,
+   "score": 74,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "36日間接触なし(目安14日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 4,
+     "reason": "4_Bに52日滞留(目安45日)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-06-25)を過ぎても未受注"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-06-25)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "36日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "4_Bへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D011",
+   "deal_name": "株式会社オカモトエレクトロニクス 複合機案件",
+   "customer": "株式会社岡本電機 (C71)",
+   "rep": "加藤美穂 (R10)",
+   "rank": "4_B",
+   "amount": 390000,
+   "score": 73,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "48日間接触なし(目安14日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 3,
+     "reason": "4_Bに51日滞留(目安45日)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-07-09)を過ぎても未受注"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-07-09)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "48日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D005",
+   "deal_name": "株式会社松田サービス セキュリティ案件",
+   "customer": "株式会社松田サービス (C28)",
+   "rep": "伊藤翔 (R05)",
+   "rank": "2_A+",
+   "amount": 24000,
+   "score": 70,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "26日間接触なし(目安7日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 15,
+     "reason": "2_A+に34日滞留(目安21日)"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「様子見」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D019",
+   "deal_name": "丸越工業 モバイル端末案件",
+   "customer": "丸越工業 (C39)",
+   "rep": "田中健太 (R01)",
+   "rank": "6_P",
+   "amount": 840000,
+   "score": 70,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "24日間接触なし(目安21日超)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-06-21)を過ぎても未受注"
+    },
+    {
+     "name": "rank_regression",
+     "points": 20,
+     "reason": "ランクが 4_B → 6_P に低下"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「持ち帰り」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-06-21)を過ぎても案件がオープン"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D022",
+   "deal_name": "青木商事 電源案件",
+   "customer": "青木商事 (C48)",
+   "rep": "松本千尋 (R14)",
+   "rank": "5_C",
+   "amount": 230000,
+   "score": 70,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "35日間接触なし(目安21日超)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-07-02)を過ぎても未受注"
+    },
+    {
+     "name": "rank_regression",
+     "points": 20,
+     "reason": "ランクが 2_A+ → 5_C に低下"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「検討します」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-07-02)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "35日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "5_Cへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D054",
+   "deal_name": "宝興業 据置端末案件",
+   "customer": "宝興業 (C66)",
+   "rep": "森田圭吾 (R21)",
+   "rank": "2_A+",
+   "amount": 512000,
+   "score": 70,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "27日間接触なし(目安7日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 25,
+     "reason": "2_A+に55日滞留(目安21日)"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    }
+   ],
+   "flags": [
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "2_A+への更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D055",
+   "deal_name": "株式会社東和電機 複合機案件",
+   "customer": "株式会社東和電機 (C92)",
+   "rep": "山口美月 (R20)",
+   "rank": "5_C",
+   "amount": 1440000,
+   "score": 70,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "39日間接触なし(目安21日超)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-07-05)を過ぎても未受注"
+    },
+    {
+     "name": "rank_regression",
+     "points": 20,
+     "reason": "ランクが 3_A → 5_C に低下"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「予算が」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-07-05)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "39日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "5_Cへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D074",
+   "deal_name": "株式会社藤本事務所 スイッチ案件",
+   "customer": "株式会社藤本事務所 (C148)",
+   "rep": "小林直樹 (R09)",
+   "rank": "4_B",
+   "amount": 108000,
+   "score": 70,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "31日間接触なし(目安14日の2倍超)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-07-07)を過ぎても未受注"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-07-07)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "31日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "4_Bへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D098",
+   "deal_name": "小林興業 セキュリティ機器案件",
+   "customer": "小林興業 (C46)",
+   "rep": "橋本悠真 (R23)",
+   "rank": "4_B",
+   "amount": 725000,
+   "score": 70,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "33日間接触なし(目安14日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 5,
+     "reason": "4_Bに54日滞留(目安45日)"
+    },
+    {
+     "name": "rank_regression",
+     "points": 10,
+     "reason": "ランクが 3_A → 4_B に低下"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「様子見」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "33日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D109",
+   "deal_name": "遠藤興業 セキュリティ案件",
+   "customer": "遠藤興業 (C87)",
+   "rep": "石川さやか (R24)",
+   "rank": "2_A+",
+   "amount": 27200,
+   "score": 70,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "28日間接触なし(目安7日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 25,
+     "reason": "2_A+に62日滞留(目安21日)"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    }
+   ],
+   "flags": [
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D016",
+   "deal_name": "豊田製作所 周辺機器案件",
+   "customer": "豊田製作所 (C36)",
+   "rep": "林大地 (R17)",
+   "rank": "3_A",
+   "amount": 44000,
+   "score": 68,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "31日間接触なし(目安10日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 13,
+     "reason": "3_Aに46日滞留(目安30日)"
+    },
+    {
+     "name": "rank_regression",
+     "points": 10,
+     "reason": "ランクが 2_A+ → 3_A に低下"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "31日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "3_Aへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D106",
+   "deal_name": "株式会社緑川精工 導入支援案件",
+   "customer": "株式会社緑川精工 (C145)",
+   "rep": "渡辺さくら (R06)",
+   "rank": "3_A",
+   "amount": 180000,
+   "score": 66,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "44日間接触なし(目安10日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 21,
+     "reason": "3_Aに55日滞留(目安30日)"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "44日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D114",
+   "deal_name": "有限会社近藤印刷 セキュリティ機器案件",
+   "customer": "有限会社近藤印刷 (C70)",
+   "rep": "橋本悠真 (R23)",
+   "rank": "3_A",
+   "amount": 725000,
+   "score": 66,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "47日間接触なし(目安10日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 1,
+     "reason": "3_Aに31日滞留(目安30日)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-06-28)を過ぎても未受注"
+    },
+    {
+     "name": "rank_regression",
+     "points": 10,
+     "reason": "ランクが 2_A+ → 3_A に低下"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-06-28)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "47日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "3_Aへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D027",
+   "deal_name": "丸三食品 複合機案件",
+   "customer": "丸三食品 (C14)",
+   "rep": "山田彩 (R12)",
+   "rank": "3_A",
+   "amount": 960000,
+   "score": 65,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "44日間接触なし(目安10日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 25,
+     "reason": "3_Aに61日滞留(目安30日)"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「予算が」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "44日活動がないままアクティブ扱い"
+    }
+   ]
+  },
+  {
+   "deal_id": "D047",
+   "deal_name": "小林興業 無線案件",
+   "customer": "小林興業 (C46)",
+   "rep": "木村奈々 (R16)",
+   "rank": "4_B",
+   "amount": 130000,
+   "score": 65,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "33日間接触なし(目安14日の2倍超)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-06-24)を過ぎても未受注"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「上と相談」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-06-24)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "33日活動がないままアクティブ扱い"
+    }
+   ]
+  },
+  {
+   "deal_id": "D075",
+   "deal_name": "有限会社和田運輸 保守案件",
+   "customer": "有限会社和田運輸 (C143)",
+   "rep": "松本千尋 (R14)",
+   "rank": "5_C",
+   "amount": 480000,
+   "score": 65,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "49日間接触なし(目安21日の2倍超)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-06-22)を過ぎても未受注"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「持ち帰り」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-06-22)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "49日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "5_Cへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D133",
+   "deal_name": "昭和産業 セキュリティ案件",
+   "customer": "昭和産業 (C73)",
+   "rep": "石川さやか (R24)",
+   "rank": "4_B",
+   "amount": 13600,
+   "score": 65,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "33日間接触なし(目安14日の2倍超)"
+    },
+    {
+     "name": "rank_regression",
+     "points": 20,
+     "reason": "ランクが 2_A+ → 4_B に低下"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "33日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D102",
+   "deal_name": "江口電機 導入支援案件",
+   "customer": "江口電機 (C107)",
+   "rep": "井上海斗 (R15)",
+   "rank": "2_A+",
+   "amount": 1080000,
+   "score": 64,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "40日間接触なし(目安7日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 19,
+     "reason": "2_A+に37日滞留(目安21日)"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "40日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D037",
+   "deal_name": "株式会社富士産業 導入支援案件",
+   "customer": "株式会社富士産業 (C101)",
+   "rep": "橋本悠真 (R23)",
+   "rank": "3_A",
+   "amount": 48000,
+   "score": 63,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "30日間接触なし(目安10日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 8,
+     "reason": "3_Aに40日滞留(目安30日)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-07-08)を過ぎても未受注"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-07-08)を過ぎても案件がオープン"
+    }
+   ]
+  },
+  {
+   "deal_id": "D111",
+   "deal_name": "丸越工業 保守案件",
+   "customer": "丸越工業 (C39)",
+   "rep": "池田結衣 (R22)",
+   "rank": "2_A+",
+   "amount": 480000,
+   "score": 63,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "44日間接触なし(目安7日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 8,
+     "reason": "2_A+に28日滞留(目安21日)"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「様子見」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "44日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "2_A+への更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D024",
+   "deal_name": "有限会社みどり印刷 スイッチ案件",
+   "customer": "有限会社みどり印刷 (C105)",
+   "rep": "池田結衣 (R22)",
+   "rank": "2_A+",
+   "amount": 108000,
+   "score": 62,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "49日間接触なし(目安7日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 17,
+     "reason": "2_A+に35日滞留(目安21日)"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "49日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "2_A+への更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D043",
+   "deal_name": "株式会社中島運輸 導入支援案件",
+   "customer": "株式会社中島運輸 (C20)",
+   "rep": "清水あかね (R18)",
+   "rank": "3_A",
+   "amount": 180000,
+   "score": 62,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "37日間接触なし(目安10日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 22,
+     "reason": "3_Aに56日滞留(目安30日)"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「検討します」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "37日活動がないままアクティブ扱い"
+    }
+   ]
+  },
+  {
+   "deal_id": "D131",
+   "deal_name": "株式会社小島システム NAS案件",
+   "customer": "株式会社小島システム (C82)",
+   "rep": "森田圭吾 (R21)",
+   "rank": "6_P",
+   "amount": 240000,
+   "score": 60,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "47日間接触なし(目安21日の2倍超)"
+    },
+    {
+     "name": "rank_regression",
+     "points": 20,
+     "reason": "ランクが 3_A → 6_P に低下"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「持ち帰り」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "47日活動がないままアクティブ扱い"
+    }
+   ]
+  },
+  {
+   "deal_id": "D086",
+   "deal_name": "株式会社宝商事 複合機案件",
+   "customer": "株式会社宝商事 (C34)",
+   "rep": "吉田亮 (R11)",
+   "rank": "3_A",
+   "amount": 720000,
+   "score": 58,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "26日間接触なし(目安10日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 18,
+     "reason": "3_Aに51日滞留(目安30日)"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「検討します」"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "deal_id": "D123",
+   "deal_name": "株式会社平和システム 電源案件",
+   "customer": "株式会社平和システム (C81)",
+   "rep": "高橋由美 (R04)",
+   "rank": "4_B",
+   "amount": 46000,
+   "score": 57,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "41日間接触なし(目安14日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 2,
+     "reason": "4_Bに49日滞留(目安45日)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-06-26)を過ぎても未受注"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-06-26)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "41日活動がないままアクティブ扱い"
+    }
+   ]
+  },
+  {
+   "deal_id": "D072",
+   "deal_name": "新栄興業 ラックサーバー案件",
+   "customer": "新栄興業 (C144)",
+   "rep": "斎藤陽介 (R19)",
+   "rank": "4_B",
+   "amount": 1560000,
+   "score": 56,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "38日間接触なし(目安14日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 11,
+     "reason": "4_Bに64日滞留(目安45日)"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "38日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "4_Bへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D013",
+   "deal_name": "株式会社村田食品 導入支援案件",
+   "customer": "株式会社村田食品 (C135)",
+   "rep": "木村奈々 (R16)",
+   "rank": "4_B",
+   "amount": 360000,
+   "score": 55,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "34日間接触なし(目安14日の2倍超)"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「持ち帰り」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "34日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D026",
+   "deal_name": "藤本食品 業務ソフト案件",
+   "customer": "藤本食品 (C126)",
+   "rep": "林大地 (R17)",
+   "rank": "2_A+",
+   "amount": 41400,
+   "score": 55,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "35日間接触なし(目安7日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 25,
+     "reason": "2_A+に63日滞留(目安21日)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "35日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "2_A+への更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D045",
+   "deal_name": "株式会社和田印刷 ディスプレイ案件",
+   "customer": "株式会社和田印刷 (C38)",
+   "rep": "山口美月 (R20)",
+   "rank": "4_B",
+   "amount": 102000,
+   "score": 55,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "36日間接触なし(目安14日の2倍超)"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「また連絡」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "36日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "4_Bへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D053",
+   "deal_name": "有限会社富士精工 スイッチ案件",
+   "customer": "有限会社富士精工 (C141)",
+   "rep": "小林直樹 (R09)",
+   "rank": "4_B",
+   "amount": 324000,
+   "score": 55,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "37日間接触なし(目安14日の2倍超)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-07-03)を過ぎても未受注"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-07-03)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "37日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "4_Bへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D067",
+   "deal_name": "豊田建設 タワーサーバー案件",
+   "customer": "豊田建設 (C133)",
+   "rep": "山田彩 (R12)",
+   "rank": "3_A",
+   "amount": 1520000,
+   "score": 55,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "27日間接触なし(目安10日の2倍超)"
+    },
+    {
+     "name": "rank_regression",
+     "points": 10,
+     "reason": "ランクが 2_A+ → 3_A に低下"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    }
+   ],
+   "flags": [
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D078",
+   "deal_name": "株式会社旭商事 スイッチ案件",
+   "customer": "株式会社旭商事 (C03)",
+   "rep": "田中健太 (R01)",
+   "rank": "4_B",
+   "amount": 256000,
+   "score": 55,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "48日間接触なし(目安14日の2倍超)"
+    },
+    {
+     "name": "rank_regression",
+     "points": 10,
+     "reason": "ランクが 3_A → 4_B に低下"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "48日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "4_Bへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D083",
+   "deal_name": "石川商事 複合機案件",
+   "customer": "石川商事 (C120)",
+   "rep": "森田圭吾 (R21)",
+   "rank": "6_P",
+   "amount": 288000,
+   "score": 55,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "49日間接触なし(目安21日の2倍超)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-06-28)を過ぎても未受注"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-06-28)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "49日活動がないままアクティブ扱い"
+    }
+   ]
+  },
+  {
+   "deal_id": "D107",
+   "deal_name": "株式会社藤本事務所 スイッチ案件",
+   "customer": "株式会社藤本事務所 (C148)",
+   "rep": "田中健太 (R01)",
+   "rank": "5_C",
+   "amount": 768000,
+   "score": 55,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "47日間接触なし(目安21日の2倍超)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-06-29)を過ぎても未受注"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-06-29)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "47日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D119",
+   "deal_name": "有限会社明光精工 業務ソフト案件",
+   "customer": "有限会社明光精工 (C68)",
+   "rep": "加藤美穂 (R10)",
+   "rank": "2_A+",
+   "amount": 82800,
+   "score": 55,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "29日間接触なし(目安7日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 25,
+     "reason": "2_A+に44日滞留(目安21日)"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "deal_id": "D124",
+   "deal_name": "有限会社村田工業 導入支援案件",
+   "customer": "有限会社村田工業 (C32)",
+   "rep": "中村優子 (R08)",
+   "rank": "4_B",
+   "amount": 32000,
+   "score": 55,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "48日間接触なし(目安14日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 10,
+     "reason": "4_Bに63日滞留(目安45日)"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "48日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D126",
+   "deal_name": "中央電機 周辺機器案件",
+   "customer": "中央電機 (C61)",
+   "rep": "森田圭吾 (R21)",
+   "rank": "2_A+",
+   "amount": 110000,
+   "score": 55,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "34日間接触なし(目安7日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 25,
+     "reason": "2_A+に45日滞留(目安21日)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "34日活動がないままアクティブ扱い"
+    }
+   ]
+  },
+  {
+   "deal_id": "D135",
+   "deal_name": "ヤマト建設 導入支援案件",
+   "customer": "ヤマト建設 (C112)",
+   "rep": "高橋由美 (R04)",
+   "rank": "3_A",
+   "amount": 720000,
+   "score": 55,
+   "band": "red",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "38日間接触なし(目安10日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 25,
+     "reason": "3_Aに61日滞留(目安30日)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "38日活動がないままアクティブ扱い"
+    }
+   ]
+  },
+  {
+   "deal_id": "D051",
+   "deal_name": "株式会社藤本事務所 スイッチ案件",
+   "customer": "株式会社藤本事務所 (C148)",
+   "rep": "渡辺さくら (R06)",
+   "rank": "4_B",
+   "amount": 54000,
+   "score": 54,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "37日間接触なし(目安14日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 4,
+     "reason": "4_Bに53日滞留(目安45日)"
+    },
+    {
+     "name": "rank_regression",
+     "points": 20,
+     "reason": "ランクが 2_A+ → 4_B に低下"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "37日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "4_Bへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D120",
+   "deal_name": "株式会社東和電機 周辺機器案件",
+   "customer": "株式会社東和電機 (C92)",
+   "rep": "佐藤美咲 (R02)",
+   "rank": "3_A",
+   "amount": 66000,
+   "score": 53,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "48日間接触なし(目安10日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 23,
+     "reason": "3_Aに58日滞留(目安30日)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "48日活動がないままアクティブ扱い"
+    }
+   ]
+  },
+  {
+   "deal_id": "D104",
+   "deal_name": "株式会社ヤマト食品 複合機案件",
+   "customer": "株式会社ヤマト食品 (C09)",
+   "rep": "吉田亮 (R11)",
+   "rank": "3_A",
+   "amount": 360000,
+   "score": 52,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "48日間接触なし(目安10日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 22,
+     "reason": "3_Aに57日滞留(目安30日)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "48日活動がないままアクティブ扱い"
+    }
+   ]
+  },
+  {
+   "deal_id": "D127",
+   "deal_name": "豊田サービス 運用ソフト案件",
+   "customer": "豊田サービス (C58)",
+   "rep": "山口美月 (R20)",
+   "rank": "6_P",
+   "amount": 48000,
+   "score": 51,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "32日間接触なし(目安21日超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 1,
+     "reason": "6_Pに63日滞留(目安60日)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-06-29)を過ぎても未受注"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「検討します」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-06-29)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "32日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D008",
+   "deal_name": "株式会社松田サービス 複合機案件",
+   "customer": "株式会社松田サービス (C28)",
+   "rep": "伊藤翔 (R05)",
+   "rank": "5_C",
+   "amount": 288000,
+   "score": 50,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "33日間接触なし(目安21日超)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-06-22)を過ぎても未受注"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「様子見」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-06-22)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "33日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D036",
+   "deal_name": "株式会社丸三クリニック 導入支援案件",
+   "customer": "株式会社丸三クリニック (C89)",
+   "rep": "森田圭吾 (R21)",
+   "rank": "6_P",
+   "amount": 48000,
+   "score": 50,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "47日間接触なし(目安21日の2倍超)"
+    },
+    {
+     "name": "rank_regression",
+     "points": 20,
+     "reason": "ランクが 4_B → 6_P に低下"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "47日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "6_Pへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D039",
+   "deal_name": "サンライズ運輸 モバイル端末案件",
+   "customer": "サンライズ運輸 (C45)",
+   "rep": "山田彩 (R12)",
+   "rank": "2_A+",
+   "amount": 336000,
+   "score": 47,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "43日間接触なし(目安7日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 17,
+     "reason": "2_A+に35日滞留(目安21日)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "43日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "2_A+への更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D018",
+   "deal_name": "有限会社新栄建設 スイッチ案件",
+   "customer": "有限会社新栄建設 (C67)",
+   "rep": "山田彩 (R12)",
+   "rank": "4_B",
+   "amount": 512000,
+   "score": 46,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "30日間接触なし(目安14日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 6,
+     "reason": "4_Bに56日滞留(目安45日)"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「持ち帰り」"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "deal_id": "D084",
+   "deal_name": "有限会社旭商事 導入支援案件",
+   "customer": "有限会社旭商事 (C114)",
+   "rep": "山田彩 (R12)",
+   "rank": "3_A",
+   "amount": 540000,
+   "score": 46,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "48日間接触なし(目安10日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 16,
+     "reason": "3_Aに49日滞留(目安30日)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "48日活動がないままアクティブ扱い"
+    }
+   ]
+  },
+  {
+   "deal_id": "D012",
+   "deal_name": "有限会社あけぼの印刷 業務自動化案件",
+   "customer": "有限会社あけぼの印刷 (C26)",
+   "rep": "池田結衣 (R22)",
+   "rank": "4_B",
+   "amount": 720000,
+   "score": 45,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "44日間接触なし(目安14日の2倍超)"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "44日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "4_Bへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D020",
+   "deal_name": "青木事務所 保守案件",
+   "customer": "青木事務所 (C85)",
+   "rep": "斎藤陽介 (R19)",
+   "rank": "4_B",
+   "amount": 120000,
+   "score": 45,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "46日間接触なし(目安14日の2倍超)"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "46日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "4_Bへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D056",
+   "deal_name": "西村物産 複合機案件",
+   "customer": "西村物産 (C147)",
+   "rep": "井上海斗 (R15)",
+   "rank": "5_C",
+   "amount": 720000,
+   "score": 45,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "27日間接触なし(目安21日超)"
+    },
+    {
+     "name": "rank_regression",
+     "points": 20,
+     "reason": "ランクが 3_A → 5_C に低下"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「持ち帰り」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "5_Cへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D080",
+   "deal_name": "ひかり印刷 電源案件",
+   "customer": "ひかり印刷 (C128)",
+   "rep": "山田彩 (R12)",
+   "rank": "4_B",
+   "amount": 276000,
+   "score": 45,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "32日間接触なし(目安14日の2倍超)"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "32日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D139",
+   "deal_name": "サンライズ産業 セキュリティ機器案件",
+   "customer": "サンライズ産業 (C125)",
+   "rep": "加藤美穂 (R10)",
+   "rank": "4_B",
+   "amount": 725000,
+   "score": 43,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "26日間接触なし(目安14日超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 3,
+     "reason": "4_Bに51日滞留(目安45日)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-07-07)を過ぎても未受注"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-07-07)を過ぎても案件がオープン"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "4_Bへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D031",
+   "deal_name": "株式会社北斗サービス 業務ソフト案件",
+   "customer": "株式会社北斗サービス (C31)",
+   "rep": "松本千尋 (R14)",
+   "rank": "2_A+",
+   "amount": 19200,
+   "score": 42,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "27日間接触なし(目安7日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 12,
+     "reason": "2_A+に31日滞留(目安21日)"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "deal_id": "D007",
+   "deal_name": "株式会社松田サービス モバイル端末案件",
+   "customer": "株式会社松田サービス (C28)",
+   "rep": "佐藤美咲 (R02)",
+   "rank": "4_B",
+   "amount": 504000,
+   "score": 41,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "34日間接触なし(目安14日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 11,
+     "reason": "4_Bに64日滞留(目安45日)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "34日活動がないままアクティブ扱い"
+    }
+   ]
+  },
+  {
+   "deal_id": "D132",
+   "deal_name": "サンライズ印刷 NAS案件",
+   "customer": "サンライズ印刷 (C51)",
+   "rep": "鈴木大輔 (R03)",
+   "rank": "5_C",
+   "amount": 720000,
+   "score": 41,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "24日間接触なし(目安21日超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 1,
+     "reason": "5_Cに62日滞留(目安60日)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-06-23)を過ぎても未受注"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-06-23)を過ぎても案件がオープン"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "5_Cへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D030",
+   "deal_name": "有限会社遠藤製作所 業務ソフト案件",
+   "customer": "有限会社遠藤製作所 (C12)",
+   "rep": "高橋由美 (R04)",
+   "rank": "6_P",
+   "amount": 55200,
+   "score": 40,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "38日間接触なし(目安21日超)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-06-21)を過ぎても未受注"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-06-21)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "38日活動がないままアクティブ扱い"
+    }
+   ]
+  },
+  {
+   "deal_id": "D044",
+   "deal_name": "有限会社白井興業 ディスプレイ案件",
+   "customer": "有限会社白井興業 (C115)",
+   "rep": "佐藤美咲 (R02)",
+   "rank": "6_P",
+   "amount": 136000,
+   "score": 40,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "28日間接触なし(目安21日超)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-07-03)を過ぎても未受注"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-07-03)を過ぎても案件がオープン"
+    }
+   ]
+  },
+  {
+   "deal_id": "D064",
+   "deal_name": "石川建設 業務ソフト案件",
+   "customer": "石川建設 (C140)",
+   "rep": "加藤美穂 (R10)",
+   "rank": "5_C",
+   "amount": 27600,
+   "score": 40,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "41日間接触なし(目安21日超)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-07-09)を過ぎても未受注"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-07-09)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "41日活動がないままアクティブ扱い"
+    }
+   ]
+  },
+  {
+   "deal_id": "D070",
+   "deal_name": "株式会社藤本事務所 スキャナー案件",
+   "customer": "株式会社藤本事務所 (C148)",
+   "rep": "林大地 (R17)",
+   "rank": "5_C",
+   "amount": 390000,
+   "score": 40,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "35日間接触なし(目安21日超)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-07-04)を過ぎても未受注"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-07-04)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "35日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "5_Cへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D079",
+   "deal_name": "有限会社近藤印刷 業務ソフト案件",
+   "customer": "有限会社近藤印刷 (C70)",
+   "rep": "加藤美穂 (R10)",
+   "rank": "5_C",
+   "amount": 82800,
+   "score": 40,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "29日間接触なし(目安21日超)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-07-08)を過ぎても未受注"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-07-08)を過ぎても案件がオープン"
+    }
+   ]
+  },
+  {
+   "deal_id": "D082",
+   "deal_name": "協和工業 複合機案件",
+   "customer": "協和工業 (C142)",
+   "rep": "渡辺さくら (R06)",
+   "rank": "3_A",
+   "amount": 900000,
+   "score": 40,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "35日間接触なし(目安10日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 10,
+     "reason": "3_Aに42日滞留(目安30日)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "35日活動がないままアクティブ扱い"
+    }
+   ]
+  },
+  {
+   "deal_id": "D097",
+   "deal_name": "豊田工業 複合機案件",
+   "customer": "豊田工業 (C02)",
+   "rep": "加藤美穂 (R10)",
+   "rank": "5_C",
+   "amount": 576000,
+   "score": 40,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "25日間接触なし(目安21日超)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-07-04)を過ぎても未受注"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-07-04)を過ぎても案件がオープン"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D103",
+   "deal_name": "有限会社緑川運輸 無線案件",
+   "customer": "有限会社緑川運輸 (C132)",
+   "rep": "木村奈々 (R16)",
+   "rank": "5_C",
+   "amount": 156000,
+   "score": 40,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "29日間接触なし(目安21日超)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-06-25)を過ぎても未受注"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-06-25)を過ぎても案件がオープン"
+    }
+   ]
+  },
+  {
+   "deal_id": "D105",
+   "deal_name": "小島クリニック セキュリティ案件",
+   "customer": "小島クリニック (C62)",
+   "rep": "石川さやか (R24)",
+   "rank": "5_C",
+   "amount": 34000,
+   "score": 40,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "41日間接触なし(目安21日超)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-06-22)を過ぎても未受注"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-06-22)を過ぎても案件がオープン"
+    },
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "41日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "5_Cへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D137",
+   "deal_name": "株式会社村田工業 保守案件",
+   "customer": "株式会社村田工業 (C23)",
+   "rep": "田中健太 (R01)",
+   "rank": "4_B",
+   "amount": 240000,
+   "score": 40,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "27日間接触なし(目安14日超)"
+    },
+    {
+     "name": "rank_regression",
+     "points": 10,
+     "reason": "ランクが 3_A → 4_B に低下"
+    },
+    {
+     "name": "missing_dm",
+     "points": 15,
+     "reason": "決裁者が未特定"
+    }
+   ],
+   "flags": [
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D140",
+   "deal_name": "株式会社昭和工業 モバイル端末案件",
+   "customer": "株式会社昭和工業 (C150)",
+   "rep": "中村優子 (R08)",
+   "rank": "4_B",
+   "amount": 504000,
+   "score": 40,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "24日間接触なし(目安14日超)"
+    },
+    {
+     "name": "order_date_past",
+     "points": 25,
+     "reason": "完了予定日(2026-07-04)を過ぎても未受注"
+    }
+   ],
+   "flags": [
+    {
+     "name": "close_date_passed",
+     "severity": "high",
+     "message": "完了予定日(2026-07-04)を過ぎても案件がオープン"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "4_Bへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D076",
+   "deal_name": "有限会社第一精工 セキュリティ案件",
+   "customer": "有限会社第一精工 (C43)",
+   "rep": "森田圭吾 (R21)",
+   "rank": "4_B",
+   "amount": 14400,
+   "score": 38,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "26日間接触なし(目安14日超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 3,
+     "reason": "4_Bに51日滞留(目安45日)"
+    },
+    {
+     "name": "rank_regression",
+     "points": 20,
+     "reason": "ランクが 2_A+ → 4_B に低下"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "deal_id": "D094",
+   "deal_name": "株式会社今井サービス 複合機案件",
+   "customer": "株式会社今井サービス (C54)",
+   "rep": "山口美月 (R20)",
+   "rank": "4_B",
+   "amount": 96000,
+   "score": 38,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "39日間接触なし(目安14日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 8,
+     "reason": "4_Bに59日滞留(目安45日)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "39日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "4_Bへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D033",
+   "deal_name": "株式会社緑川製作所 セキュリティ機器案件",
+   "customer": "株式会社緑川製作所 (C138)",
+   "rep": "清水あかね (R18)",
+   "rank": "4_B",
+   "amount": 290000,
+   "score": 37,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "49日間接触なし(目安14日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 7,
+     "reason": "4_Bに58日滞留(目安45日)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "49日活動がないままアクティブ扱い"
+    }
+   ]
+  },
+  {
+   "deal_id": "D058",
+   "deal_name": "豊田工業 運用ソフト案件",
+   "customer": "豊田工業 (C02)",
+   "rep": "林大地 (R17)",
+   "rank": "6_P",
+   "amount": 48000,
+   "score": 36,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "40日間接触なし(目安21日超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 1,
+     "reason": "6_Pに63日滞留(目安60日)"
+    },
+    {
+     "name": "rank_regression",
+     "points": 20,
+     "reason": "ランクが 3_A → 6_P に低下"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "40日活動がないままアクティブ扱い"
+    }
+   ]
+  },
+  {
+   "deal_id": "D089",
+   "deal_name": "有限会社藤本運輸 セキュリティ機器案件",
+   "customer": "有限会社藤本運輸 (C134)",
+   "rep": "池田結衣 (R22)",
+   "rank": "5_C",
+   "amount": 870000,
+   "score": 36,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "37日間接触なし(目安21日超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 1,
+     "reason": "5_Cに62日滞留(目安60日)"
+    },
+    {
+     "name": "rank_regression",
+     "points": 20,
+     "reason": "ランクが 3_A → 5_C に低下"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "37日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "5_Cへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D136",
+   "deal_name": "和田食品 複合機案件",
+   "customer": "和田食品 (C83)",
+   "rep": "伊藤翔 (R05)",
+   "rank": "4_B",
+   "amount": 240000,
+   "score": 36,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "44日間接触なし(目安14日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 6,
+     "reason": "4_Bに56日滞留(目安45日)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "44日活動がないままアクティブ扱い"
+    }
+   ]
+  },
+  {
+   "deal_id": "D015",
+   "deal_name": "株式会社ヤマト食品 NAS案件",
+   "customer": "株式会社ヤマト食品 (C09)",
+   "rep": "加藤美穂 (R10)",
+   "rank": "6_P",
+   "amount": 480000,
+   "score": 35,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "36日間接触なし(目安21日超)"
+    },
+    {
+     "name": "rank_regression",
+     "points": 20,
+     "reason": "ランクが 3_A → 6_P に低下"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "36日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "6_Pへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D034",
+   "deal_name": "有限会社近藤印刷 複合機案件",
+   "customer": "有限会社近藤印刷 (C70)",
+   "rep": "林大地 (R17)",
+   "rank": "5_C",
+   "amount": 540000,
+   "score": 35,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "38日間接触なし(目安21日超)"
+    },
+    {
+     "name": "rank_regression",
+     "points": 20,
+     "reason": "ランクが 3_A → 5_C に低下"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "38日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "5_Cへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D091",
+   "deal_name": "有限会社あおぞら産業 複合機案件",
+   "customer": "有限会社あおぞら産業 (C102)",
+   "rep": "石川さやか (R24)",
+   "rank": "6_P",
+   "amount": 480000,
+   "score": 35,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "33日間接触なし(目安21日超)"
+    },
+    {
+     "name": "rank_regression",
+     "points": 20,
+     "reason": "ランクが 4_B → 6_P に低下"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "33日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "6_Pへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D100",
+   "deal_name": "西村物産 スキャナー案件",
+   "customer": "西村物産 (C147)",
+   "rep": "木村奈々 (R16)",
+   "rank": "5_C",
+   "amount": 390000,
+   "score": 35,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "29日間接触なし(目安21日超)"
+    },
+    {
+     "name": "rank_regression",
+     "points": 10,
+     "reason": "ランクが 4_B → 5_C に低下"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「検討します」"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "deal_id": "D110",
+   "deal_name": "有限会社北斗印刷 プレゼン機器案件",
+   "customer": "有限会社北斗印刷 (C122)",
+   "rep": "橋本悠真 (R23)",
+   "rank": "4_B",
+   "amount": 130000,
+   "score": 35,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "31日間接触なし(目安14日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 5,
+     "reason": "4_Bに54日滞留(目安45日)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "31日活動がないままアクティブ扱い"
+    }
+   ]
+  },
+  {
+   "deal_id": "D116",
+   "deal_name": "あけぼの食品 プレゼン機器案件",
+   "customer": "あけぼの食品 (C74)",
+   "rep": "佐藤美咲 (R02)",
+   "rank": "3_A",
+   "amount": 195000,
+   "score": 35,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "33日間接触なし(目安10日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 5,
+     "reason": "3_Aに36日滞留(目安30日)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "33日活動がないままアクティブ扱い"
+    }
+   ]
+  },
+  {
+   "deal_id": "D134",
+   "deal_name": "遠藤興業 プレゼン機器案件",
+   "customer": "遠藤興業 (C87)",
+   "rep": "井上海斗 (R15)",
+   "rank": "3_A",
+   "amount": 65000,
+   "score": 34,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "27日間接触なし(目安10日の2倍超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 4,
+     "reason": "3_Aに35日滞留(目安30日)"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "deal_id": "D021",
+   "deal_name": "豊田製作所 運用ソフト案件",
+   "customer": "豊田製作所 (C36)",
+   "rep": "橋本悠真 (R23)",
+   "rank": "3_A",
+   "amount": 48000,
+   "score": 30,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "37日間接触なし(目安10日の2倍超)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "37日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "3_Aへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D059",
+   "deal_name": "株式会社宝商事 業務ソフト案件",
+   "customer": "株式会社宝商事 (C34)",
+   "rep": "橋本悠真 (R23)",
+   "rank": "5_C",
+   "amount": 27600,
+   "score": 30,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "48日間接触なし(目安21日の2倍超)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "48日活動がないままアクティブ扱い"
+    }
+   ]
+  },
+  {
+   "deal_id": "D060",
+   "deal_name": "株式会社平和システム 複合機案件",
+   "customer": "株式会社平和システム (C81)",
+   "rep": "清水あかね (R18)",
+   "rank": "6_P",
+   "amount": 96000,
+   "score": 30,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "44日間接触なし(目安21日の2倍超)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "44日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D065",
+   "deal_name": "丸三食品 電源案件",
+   "customer": "丸三食品 (C14)",
+   "rep": "清水あかね (R18)",
+   "rank": "3_A",
+   "amount": 276000,
+   "score": 30,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "27日間接触なし(目安10日の2倍超)"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "deal_id": "D085",
+   "deal_name": "ひかり物産 セキュリティ案件",
+   "customer": "ひかり物産 (C60)",
+   "rep": "小林直樹 (R09)",
+   "rank": "4_B",
+   "amount": 14400,
+   "score": 30,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "47日間接触なし(目安14日の2倍超)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "47日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "4_Bへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D095",
+   "deal_name": "豊田工業 セキュリティ案件",
+   "customer": "豊田工業 (C02)",
+   "rep": "高橋由美 (R04)",
+   "rank": "3_A",
+   "amount": 20400,
+   "score": 30,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "30日間接触なし(目安10日の2倍超)"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "deal_id": "D112",
+   "deal_name": "有限会社青木システム スイッチ案件",
+   "customer": "有限会社青木システム (C57)",
+   "rep": "鈴木大輔 (R03)",
+   "rank": "6_P",
+   "amount": 270000,
+   "score": 30,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "43日間接触なし(目安21日の2倍超)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "43日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "6_Pへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D125",
+   "deal_name": "有限会社山田物産 電源案件",
+   "customer": "有限会社山田物産 (C97)",
+   "rep": "井上海斗 (R15)",
+   "rank": "4_B",
+   "amount": 46000,
+   "score": 30,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 30,
+     "reason": "39日間接触なし(目安14日の2倍超)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "39日活動がないままアクティブ扱い"
+    }
+   ]
+  },
+  {
+   "deal_id": "D068",
+   "deal_name": "光運輸 導入支援案件",
+   "customer": "光運輸 (C42)",
+   "rep": "森田圭吾 (R21)",
+   "rank": "5_C",
+   "amount": 32000,
+   "score": 26,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "28日間接触なし(目安21日超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 1,
+     "reason": "5_Cに62日滞留(目安60日)"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「検討します」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "5_Cへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D017",
+   "deal_name": "江口電機 スイッチ案件",
+   "customer": "江口電機 (C107)",
+   "rep": "清水あかね (R18)",
+   "rank": "6_P",
+   "amount": 256000,
+   "score": 25,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "38日間接触なし(目安21日超)"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「予算が」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "38日活動がないままアクティブ扱い"
+    }
+   ]
+  },
+  {
+   "deal_id": "D061",
+   "deal_name": "株式会社小林食品 セキュリティ案件",
+   "customer": "株式会社小林食品 (C78)",
+   "rep": "木村奈々 (R16)",
+   "rank": "5_C",
+   "amount": 24000,
+   "score": 25,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "31日間接触なし(目安21日超)"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「上と相談」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "31日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "5_Cへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D069",
+   "deal_name": "株式会社富士精工 無線案件",
+   "customer": "株式会社富士精工 (C117)",
+   "rep": "山口美月 (R20)",
+   "rank": "5_C",
+   "amount": 26000,
+   "score": 25,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "30日間接触なし(目安21日超)"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「様子見」"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "deal_id": "D096",
+   "deal_name": "株式会社小林食品 スイッチ案件",
+   "customer": "株式会社小林食品 (C78)",
+   "rep": "山本健一 (R07)",
+   "rank": "4_B",
+   "amount": 384000,
+   "score": 25,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "26日間接触なし(目安14日超)"
+    },
+    {
+     "name": "rank_regression",
+     "points": 10,
+     "reason": "ランクが 3_A → 4_B に低下"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "deal_id": "D113",
+   "deal_name": "丸越工業 導入支援案件",
+   "customer": "丸越工業 (C39)",
+   "rep": "斎藤陽介 (R19)",
+   "rank": "6_P",
+   "amount": 180000,
+   "score": 25,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "25日間接触なし(目安21日超)"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「検討します」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "6_Pへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D138",
+   "deal_name": "有限会社ニュー食品 複合機案件",
+   "customer": "有限会社ニュー食品 (C76)",
+   "rep": "斎藤陽介 (R19)",
+   "rank": "6_P",
+   "amount": 480000,
+   "score": 25,
+   "band": "yellow",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "37日間接触なし(目安21日超)"
+    },
+    {
+     "name": "stall_language",
+     "points": 10,
+     "reason": "直近の日報に停滞サイン「検討します」"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "37日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "6_Pへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D023",
+   "deal_name": "青木事務所 モバイル端末案件",
+   "customer": "青木事務所 (C85)",
+   "rep": "井上海斗 (R15)",
+   "rank": "6_P",
+   "amount": 232000,
+   "score": 17,
+   "band": "green",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "33日間接触なし(目安21日超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 2,
+     "reason": "6_Pに64日滞留(目安60日)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "33日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "6_Pへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D050",
+   "deal_name": "有限会社新栄建設 周辺機器案件",
+   "customer": "有限会社新栄建設 (C67)",
+   "rep": "斎藤陽介 (R19)",
+   "rank": "5_C",
+   "amount": 88000,
+   "score": 16,
+   "band": "green",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "39日間接触なし(目安21日超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 1,
+     "reason": "5_Cに63日滞留(目安60日)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "39日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D081",
+   "deal_name": "三幸印刷 業務自動化案件",
+   "customer": "三幸印刷 (C40)",
+   "rep": "山田彩 (R12)",
+   "rank": "4_B",
+   "amount": 360000,
+   "score": 16,
+   "band": "green",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "25日間接触なし(目安14日超)"
+    },
+    {
+     "name": "rank_age",
+     "points": 1,
+     "reason": "4_Bに47日滞留(目安45日)"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "deal_id": "D009",
+   "deal_name": "株式会社松田サービス モバイル端末案件",
+   "customer": "株式会社松田サービス (C28)",
+   "rep": "鈴木大輔 (R03)",
+   "rank": "6_P",
+   "amount": 290000,
+   "score": 15,
+   "band": "green",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "36日間接触なし(目安21日超)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "36日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D028",
+   "deal_name": "株式会社近藤建設 セキュリティ機器案件",
+   "customer": "株式会社近藤建設 (C110)",
+   "rep": "渡辺さくら (R06)",
+   "rank": "6_P",
+   "amount": 290000,
+   "score": 15,
+   "band": "green",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "41日間接触なし(目安21日超)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "41日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "6_Pへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D029",
+   "deal_name": "株式会社中島運輸 セキュリティ案件",
+   "customer": "株式会社中島運輸 (C20)",
+   "rep": "森田圭吾 (R21)",
+   "rank": "5_C",
+   "amount": 4800,
+   "score": 15,
+   "band": "green",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "39日間接触なし(目安21日超)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "39日活動がないままアクティブ扱い"
+    }
+   ]
+  },
+  {
+   "deal_id": "D038",
+   "deal_name": "有限会社あおぞら産業 複合機案件",
+   "customer": "有限会社あおぞら産業 (C102)",
+   "rep": "林大地 (R17)",
+   "rank": "5_C",
+   "amount": 576000,
+   "score": 15,
+   "band": "green",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "36日間接触なし(目安21日超)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "36日活動がないままアクティブ扱い"
+    }
+   ]
+  },
+  {
+   "deal_id": "D040",
+   "deal_name": "有限会社近藤工業 据置端末案件",
+   "customer": "有限会社近藤工業 (C41)",
+   "rep": "高橋由美 (R04)",
+   "rank": "5_C",
+   "amount": 768000,
+   "score": 15,
+   "band": "green",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "42日間接触なし(目安21日超)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "42日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "5_Cへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D041",
+   "deal_name": "小林興業 複合機案件",
+   "customer": "小林興業 (C46)",
+   "rep": "吉田亮 (R11)",
+   "rank": "5_C",
+   "amount": 96000,
+   "score": 15,
+   "band": "green",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "40日間接触なし(目安21日超)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "40日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "5_Cへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D046",
+   "deal_name": "近藤電機 モバイル端末案件",
+   "customer": "近藤電機 (C96)",
+   "rep": "田中健太 (R01)",
+   "rank": "5_C",
+   "amount": 174000,
+   "score": 15,
+   "band": "green",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "28日間接触なし(目安21日超)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "5_Cへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D048",
+   "deal_name": "株式会社岡本電機 導入支援案件",
+   "customer": "株式会社岡本電機 (C71)",
+   "rep": "松本千尋 (R14)",
+   "rank": "5_C",
+   "amount": 720000,
+   "score": 15,
+   "band": "green",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "33日間接触なし(目安21日超)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "33日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    }
+   ]
+  },
+  {
+   "deal_id": "D052",
+   "deal_name": "有限会社藤本運輸 スイッチ案件",
+   "customer": "有限会社藤本運輸 (C134)",
+   "rep": "山口美月 (R20)",
+   "rank": "6_P",
+   "amount": 384000,
+   "score": 15,
+   "band": "green",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "39日間接触なし(目安21日超)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "39日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "6_Pへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D057",
+   "deal_name": "株式会社あけぼの印刷 スキャナー案件",
+   "customer": "株式会社あけぼの印刷 (C116)",
+   "rep": "高橋由美 (R04)",
+   "rank": "5_C",
+   "amount": 468000,
+   "score": 15,
+   "band": "green",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "40日間接触なし(目安21日超)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "40日活動がないままアクティブ扱い"
+    }
+   ]
+  },
+  {
+   "deal_id": "D062",
+   "deal_name": "有限会社西村建設 セキュリティ案件",
+   "customer": "有限会社西村建設 (C63)",
+   "rep": "佐藤美咲 (R02)",
+   "rank": "5_C",
+   "amount": 20400,
+   "score": 15,
+   "band": "green",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "32日間接触なし(目安21日超)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "32日活動がないままアクティブ扱い"
+    }
+   ]
+  },
+  {
+   "deal_id": "D063",
+   "deal_name": "株式会社藤本事務所 ディスプレイ案件",
+   "customer": "株式会社藤本事務所 (C148)",
+   "rep": "中村優子 (R08)",
+   "rank": "5_C",
+   "amount": 136000,
+   "score": 15,
+   "band": "green",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "24日間接触なし(目安21日超)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "5_Cへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D090",
+   "deal_name": "旭産業 無線案件",
+   "customer": "旭産業 (C69)",
+   "rep": "山口美月 (R20)",
+   "rank": "5_C",
+   "amount": 130000,
+   "score": 15,
+   "band": "green",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "26日間接触なし(目安21日超)"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "deal_id": "D092",
+   "deal_name": "有限会社丸三商事 業務ソフト案件",
+   "customer": "有限会社丸三商事 (C22)",
+   "rep": "林大地 (R17)",
+   "rank": "5_C",
+   "amount": 38400,
+   "score": 15,
+   "band": "green",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "41日間接触なし(目安21日超)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "stale_active",
+     "severity": "high",
+     "message": "41日活動がないままアクティブ扱い"
+    },
+    {
+     "name": "missing_fields",
+     "severity": "medium",
+     "message": "必須項目が未入力: 決裁者"
+    },
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "5_Cへの更新を裏づける日報がない"
+    }
+   ]
+  },
+  {
+   "deal_id": "D128",
+   "deal_name": "旭産業 業務ソフト案件",
+   "customer": "旭産業 (C69)",
+   "rep": "加藤美穂 (R10)",
+   "rank": "5_C",
+   "amount": 27600,
+   "score": 15,
+   "band": "green",
+   "signals": [
+    {
+     "name": "staleness",
+     "points": 15,
+     "reason": "27日間接触なし(目安21日超)"
+    }
+   ],
+   "flags": [
+    {
+     "name": "unsupported_rank",
+     "severity": "low",
+     "message": "5_Cへの更新を裏づける日報がない"
+    }
+   ]
+  }
+ ]
+}

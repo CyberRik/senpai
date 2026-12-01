@@ -1,0 +1,258 @@
+{
+ "role": "junior",
+ "question": "Find past deals similar to customer C28 that we won, and tell me which senior tactics from the playbook I should reuse.",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "steps": [
+  {
+   "name": "find_similar_deals",
+   "args": {
+    "customer": "C28"
+   },
+   "result": "類似案件:\n- D451 株式会社旭商事 セキュリティ機器案件（ネットワーク機器） / 担当山田彩 / 7_Lost / ¥870,000 / 完了予定2026-03-23\n- D331 株式会社旭商事 プレゼン機器案件（OA機器） / 担当高橋由美 / 1_Confirmed / ¥390,000 / 完了予定2025-09-01\n- D078 株式会社旭商事 スイッチ案件（ネットワーク機器） / 担当田中健太 / 4_B / ¥256,000 / 完了予定2026-08-21",
+   "ms": 4
+  },
+  {
+   "name": "find_deals",
+   "args": {
+    "limit": 10,
+    "outcome": "won"
+   },
+   "result": "該当案件【won】280件 (受注280／失注0／進行中0):\n- D313 石川建設（飲食/中規模） サーバー / 1_Confirmed / ¥3,120,000\n- D270 豊田運輸（IT/中規模） サーバー / 1_Confirmed / ¥3,120,000\n- D255 石川商事（飲食/小規模） サーバー / 1_Confirmed / ¥3,120,000\n- D312 株式会社関東運輸（製造/小規模） サーバー / 1_Confirmed / ¥2,280,000\n- D406 株式会社緑川製作所（飲食/中規模） ソフトウェア / 1_Confirmed / ¥2,160,000\n- D260 小林興業（飲食/小規模） ソフトウェア / 1_Confirmed / ¥2,160,000\n- D188 株式会社藤本電機（製造/小規模） ソフトウェア / 1_Confirmed / ¥2,160,000\n- D168 株式会社松田興業（小売/小規模） ソフトウェア / 1_Confirmed / ¥2,160,000\n- D233 有限会社みどり印刷（飲食/小規模） サーバー / 1_Confirmed / ¥2,080,000\n- D366 有限会社村田印刷（小売/小規模） サーバー / 1_Confirmed / ¥1,900,000",
+   "ms": 3
+  },
+  {
+   "name": "query_spr",
+   "args": {
+    "customer": "C28"
+   },
+   "result": "株式会社松田サービス の案件 10件:\n- D005 株式会社松田サービス セキュリティ案件（ソフトウェア） / 担当伊藤翔 / 2_A+ / ¥24,000 / 完了予定2026-07-30\n- D006 株式会社松田サービス 無線案件（ネットワーク機器） / 担当田中健太 / 3_A / ¥52,000 / 完了予定2026-06-26\n- D007 株式会社松田サービス モバイル端末案件（PC周辺機器） / 担当佐藤美咲 / 4_B / ¥504,000 / 完了予定2026-07-31\n- D008 株式会社松田サービス 複合機案件（OA機器） / 担当伊藤翔 / 5_C / ¥288,000 / 完了予定2026-06-22\n- D009 株式会社松田サービス モバイル端末案件（PC周辺機器） / 担当鈴木大輔 / 6_P / ¥290,000 / 完了予定2026-07-29\n- D187 株式会社松田サービス セキュリティ案件（ソフトウェア） / 担当井上海斗 / 1_Confirmed / ¥27,200 / 完了予定2025-05-22\n- D210 株式会社松田サービス タワーサーバー案件（サーバー） / 担当山口美月 / 1_Confirmed / ¥1,520,000 / 完了予定2025-05-25\n- D335 株式会社松田サービス 無線案件（ネットワーク機器） / 担当小林直樹 / 1_Confirmed / ¥78,000 / 完了予定2024-12-06\n- D394 株式会社松田サービス NAS案件（ストレージ） / 担当鈴木大輔 / 1_Confirmed / ¥240,000 / 完了予定2024-07-12\n- D404 株式会社松田サービス 無線案件（ネットワーク機器） / 担当木村奈々 / 1_Confirmed / ¥130,000 / 完了予定2025-01-16",
+   "ms": 0
+  },
+  {
+   "name": "lookup_customer_environment",
+   "args": {
+    "customer": "C28"
+   },
+   "result": "株式会社松田サービス の環境: PC=ノートPC15台/タブレット5台 / OS=Windows 10 / ネットワーク=光回線/無線LAN / 備考: 前任者からの引継ぎ情報。",
+   "ms": 0
+  },
+  {
+   "name": "retrieve_playbook",
+   "args": {
+    "query": "won deals OA機器 プレゼン機器 小規模 値引き交渉",
+    "tags": [
+     "OA機器",
+     "プレゼン",
+     "受注",
+     "値引き"
+    ]
+   },
+   "result": "プレイブック:\n- [値引き/交渉] 値引き要求には台数増やオプション追加とセットで条件を返す。(出典: Playbook PB12)\n- [小売/提案] 小売はPOS連携と複数店舗の一括管理を切り口にする。(出典: Playbook PB18)\n- [複合機/提案] 複合機はランニングコスト(トナー・保守)込みの総額で比較表を作ると刺さる。(出典: Playbook PB05)",
+   "ms": 29
+  }
+ ],
+ "answer": "## Past Deals Similar to C28 (株式会社松田サービス)\n\n**Similar deals found:**\n- **D451** — 株式会社旭商事 / セキュリティ機器 (ネットワーク機器) / ¥870K / *Lost* (山田彩)\n- **D331** — 株式会社旭商事 / プレゼン機器 (OA機器) / ¥390K / *Confirmed* (高橋由美) ✅\n- **D078** — 株式会社旭商事 / スイッチ (ネットワーク機器) / ¥256K / *In-progress B* (田中健太)\n\nOnly **D331** was won among the similar-profile matches. It was an OA機器 (プレゼン) deal at a small company.\n\n**C28's current active deals (won/Confirmed):**\n- D187 — セキュリティ (ソフトウェア) / ¥27.2K\n- D210 — タワーサーバー / ¥1.52M\n- D335 — 無線 (ネットワーク機器) / ¥78K\n- D394 — NAS (ストレージ) / ¥240K\n- D404 — 無線 (ネットワーク機器) / ¥130K\n\n---\n\n## Senior Playbook Tactics to Reuse\n\nBased on your product mix (OA機器, プレゼン, ネットワーク機器):\n\n- **値引き交渉**: When asked for discounts, counter with volume increases or add-on options instead of lowering price alone *(PB12)*\n- **複合機提案**: Build a total-cost comparison table including running costs (toner, maintenance) — this resonates strongly *(PB05)*\n- **小売切り口**: If the customer is retail-focused, lead with POS integration and multi-store management capabilities *(PB18)*\n\n---\n\n## C28 Environment Snapshot (for your visit)\n- **PCs**: 15 laptops + 5 tablets\n- **OS**: Windows 10\n- **Network**: Fiber optic line + Wireless LAN\n- **Note**: Handover info from previous rep\n\n**Recommendation**: Focus on bundling network/security upgrades with existing OA equipment discussions, using the total-cost-of-ownership angle from the playbook.",
+ "latency_s": 7.4,
+ "tokens": {
+  "prompt": 11485,
+  "completion": 1894
+ },
+ "trace": [
+  {
+   "t": 0.967,
+   "type": "tool_call",
+   "name": "find_similar_deals",
+   "args": {
+    "customer": "C28"
+   }
+  },
+  {
+   "t": 0.971,
+   "type": "tool_result",
+   "i": 0
+  },
+  {
+   "t": 1.834,
+   "type": "tool_call",
+   "name": "find_deals",
+   "args": {
+    "limit": 10,
+    "outcome": "won"
+   }
+  },
+  {
+   "t": 1.837,
+   "type": "tool_result",
+   "i": 1
+  },
+  {
+   "t": 1.837,
+   "type": "tool_call",
+   "name": "query_spr",
+   "args": {
+    "customer": "C28"
+   }
+  },
+  {
+   "t": 1.838,
+   "type": "tool_result",
+   "i": 2
+  },
+  {
+   "t": 4.881,
+   "type": "tool_call",
+   "name": "lookup_customer_environment",
+   "args": {
+    "customer": "C28"
+   }
+  },
+  {
+   "t": 4.881,
+   "type": "tool_result",
+   "i": 3
+  },
+  {
+   "t": 4.881,
+   "type": "tool_call",
+   "name": "retrieve_playbook",
+   "args": {
+    "query": "won deals OA機器 プレゼン機器 小規模 値引き交渉",
+    "tags": [
+     "OA機器",
+     "プレゼン",
+     "受注",
+     "値引き"
+    ]
+   }
+  },
+  {
+   "t": 4.91,
+   "type": "tool_result",
+   "i": 4
+  },
+  {
+   "t": 6.093,
+   "type": "text",
+   "d": "\n\n## Past Deals Similar to C28 (株式会社松田サービス)\n\n**Similar deals found:**"
+  },
+  {
+   "t": 6.132,
+   "type": "text",
+   "d": "\n- **D451** — 株式会社旭商事 / セキュリティ機器 (ネットワーク"
+  },
+  {
+   "t": 6.183,
+   "type": "text",
+   "d": "機器) / ¥870K / *Lost* (山田彩)\n- **"
+  },
+  {
+   "t": 6.23,
+   "type": "text",
+   "d": "D331** — 株式会社旭商事 / プレゼン機器 (OA機器) / ¥"
+  },
+  {
+   "t": 6.268,
+   "type": "text",
+   "d": "390K / *Confirmed* (高橋由美) ✅\n- **D078**"
+  },
+  {
+   "t": 6.316,
+   "type": "text",
+   "d": " — 株式会社旭商事 / スイッチ (ネットワーク機器) / ¥256K / *In"
+  },
+  {
+   "t": 6.617,
+   "type": "text",
+   "d": "-progress B* (田中健太)\n\nOnly **D331** was won among"
+  },
+  {
+   "t": 6.675,
+   "type": "text",
+   "d": " the similar-profile matches. It was an OA機器 (プレゼン) deal at a small company.\n\n**"
+  },
+  {
+   "t": 6.75,
+   "type": "text",
+   "d": "C28's current active deals (won/Confirmed):**\n- D187 — セキュリティ ("
+  },
+  {
+   "t": 6.766,
+   "type": "text",
+   "d": "ソフトウェア) / ¥27.2K\n- D210 — タワーサーバー /"
+  },
+  {
+   "t": 6.917,
+   "type": "text",
+   "d": " ¥1.52M\n- D335 — 無線 (ネットワーク機器) / ¥7"
+  },
+  {
+   "t": 6.918,
+   "type": "text",
+   "d": "8K\n- D394 — NAS (ストレージ) / ¥240K\n-"
+  },
+  {
+   "t": 6.918,
+   "type": "text",
+   "d": " D404 — 無線 (ネットワーク機器) / ¥130K\n\n---\n\n"
+  },
+  {
+   "t": 6.918,
+   "type": "text",
+   "d": "## Senior Playbook Tactics to Reuse\n\nBased on your product mix (OA機器, プレゼン"
+  },
+  {
+   "t": 7.135,
+   "type": "text",
+   "d": ", ネットワーク機器):\n\n- **値引き交渉**: When asked for discounts, counter with volume increases"
+  },
+  {
+   "t": 7.135,
+   "type": "text",
+   "d": " or add-on options instead of lowering price alone *(PB12)*\n- **複合機提案"
+  },
+  {
+   "t": 7.136,
+   "type": "text",
+   "d": "**: Build a total-cost comparison table including running costs (toner, maintenance) — this resonates strongly"
+  },
+  {
+   "t": 7.136,
+   "type": "text",
+   "d": " *(PB05)*\n- **小売切り口**: If the customer is retail-focused, lead"
+  },
+  {
+   "t": 7.326,
+   "type": "text",
+   "d": " with POS integration and multi-store management capabilities *(PB18)*\n\n---\n\n## C28 Environment"
+  },
+  {
+   "t": 7.327,
+   "type": "text",
+   "d": " Snapshot (for your visit)\n- **PCs**: 15 laptops + 5 tablets\n"
+  },
+  {
+   "t": 7.327,
+   "type": "text",
+   "d": "- **OS**: Windows 10\n- **Network**: Fiber optic line + Wireless LAN\n"
+  },
+  {
+   "t": 7.327,
+   "type": "text",
+   "d": "- **Note**: Handover info from previous rep\n\n**Recommendation**: Focus on bundling network"
+  },
+  {
+   "t": 7.418,
+   "type": "text",
+   "d": "/security upgrades with existing OA equipment discussions, using the total-cost-of-ownership angle from the playbook."
+  },
+  {
+   "t": 7.422,
+   "type": "done"
+  }
+ ],
+ "finish": "stop",
+ "recorded_at": "2026-12-01T19:36:21+00:00",
+ "id": "junior-similar",
+ "title": "How did seniors win similar deals?",
+ "source": "recorded from Rik0411/senpai via /run_scenario"
+}

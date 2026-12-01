@@ -1,0 +1,324 @@
+{
+ "role": "manager",
+ "question": "Who on the team wins server deals most often, and after what kind of activity?",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "steps": [
+  {
+   "name": "query_graph",
+   "args": {
+    "intent": "reps_who_win",
+    "category": "サーバー",
+    "limit": 10
+   },
+   "result": "勝ちパターン分析【サーバー】:\n- 山口美月（R20）勝率100% （2/2件）例: D210, D254\n- 吉田亮（R11）勝率100% （2/2件）例: D334, D375\n- 森田圭吾（R21）勝率100% （1/1件）例: D233\n- 渡辺さくら（R06）勝率100% （1/1件）例: D313\n- 井上海斗（R15）勝率100% （1/1件）例: D341\n- 山田彩（R12）勝率100% （1/1件）例: D368\n- 鈴木大輔（R03）勝率75% （3/4件）例: D255, D312, D366\n- 松本千尋（R14）勝率67% （2/3件）例: D163, D270, D428\n- 池田結衣（R22）勝率50% （1/2件）例: D282, D429\n- 斎藤陽介（R19）勝率50% （1/2件）例: D348, D469",
+   "ms": 232
+  },
+  {
+   "name": "query_spr",
+   "args": {
+    "deal_id": "D210"
+   },
+   "result": "D210 株式会社松田サービス タワーサーバー案件（サーバー） / 担当山口美月 / 1_Confirmed / ¥1,520,000 / 完了予定2025-05-25\n直近の活動:\n  ・2025-05-21 [001_Scheduled] 担当者と仕様を確認。反応は前向き。決裁者は情報システム部の部長と確認できた。導入時期は月末までに決めたい意向。次回はデモ資料を持参する宿題を設定した。費用感をすり合わせ、概算費用を提示した。「持ち帰り」で社内調整するとのこと。以降の連絡が滞りがち。\n  ・2025-05-13 [001_Scheduled] 既存環境を確認し、課題の当たりをつけた。決裁者は情報システム部の部長と確認できた。比較の決め手はサポート品質との由。次回はデモ資料を持参する宿題を設定した。費用感をすり合わせ、概算費用を提示した。他の優先案件が入り、今回は様子見との回答。停滞気味。\n  ・2025-05-03 [003_Deal] 既存環境を確認し、課題の当たりをつけた。稟議は部長決裁で進むと伺った。社内検討は来週中にまとまる見込みと伺った。判断基準は価格と保守体制を重視とのこと。次回はデモ資料を持参する宿題を設定した。予算は確保済みで規模感も伺えた。",
+   "ms": 0
+  },
+  {
+   "name": "query_spr",
+   "args": {
+    "deal_id": "D254"
+   },
+   "result": "D254 株式会社東和印刷 タワーサーバー案件（サーバー） / 担当山口美月 / 1_Confirmed / ¥1,900,000 / 完了予定2025-01-04\n直近の活動:\n  ・2025-01-01 [003_Deal] 担当者と仕様を確認。反応は前向き。稟議は部長決裁で進むと伺った。社内検討は来週中にまとまる見込みと伺った。評価のポイントは運用負荷の軽さと実績。提案書を送付し再訪のアポを取得した。費用感をすり合わせ、概算費用を提示した。決裁は「上と相談」してから、と先送りに。決裁者は不明のまま。\n  ・2024-12-26 [001_Scheduled] 現場の状況をヒアリングし、論点を整理した。決裁者は情報システム部の部長と確認できた。次回は来月初旬に再訪予定で日程を仮押さえした。評価のポイントは運用負荷の軽さと実績。見積を提出し、次回打ち合わせを設定。今期予算で対応可能か金額を確認した。\n  ・2024-12-08 [002_Daily Report] 既存環境を確認し、課題の当たりをつけた。意思決定は役員会で行うとのこと。判断基準は価格と保守体制を重視とのこと。提案書を送付し再訪のアポを取得した。予算は確保済みで規模感も伺えた。",
+   "ms": 0
+  },
+  {
+   "name": "query_spr",
+   "args": {
+    "deal_id": "D334"
+   },
+   "result": "D334 協和サービス ラックサーバー案件（サーバー） / 担当吉田亮 / 1_Confirmed / ¥520,000 / 完了予定2025-01-12\n直近の活動:\n  ・2025-01-08 [002_Daily Report] 現場の状況をヒアリングし、論点を整理した。稟議は部長決裁で進むと伺った。社内検討は来週中にまとまる見込みと伺った。次回はデモ資料を持参する宿題を設定した。予算は確保済みで規模感も伺えた。\n  ・2024-12-28 [004_Quote] 現場の状況をヒアリングし、論点を整理した。決裁者は情報システム部の部長と確認できた。社内検討は来週中にまとまる見込みと伺った。評価のポイントは運用負荷の軽さと実績。見積を提出し、次回打ち合わせを設定。今期予算で対応可能か金額を確認した。\n  ・2024-12-27 [002_Daily Report] 担当者と仕様を確認。反応は前向き。稟議は部長決裁で進むと伺った。社内検討は来週中にまとまる見込みと伺った。評価のポイントは運用負荷の軽さと実績。費用感をすり合わせ、概算費用を提示した。",
+   "ms": 0
+  },
+  {
+   "name": "query_spr",
+   "args": {
+    "deal_id": "D233"
+   },
+   "result": "D233 有限会社みどり印刷 ラックサーバー案件（サーバー） / 担当森田圭吾 / 1_Confirmed / ¥2,080,000 / 完了予定2025-07-27\n直近の活動:\n  ・2025-07-30 [003_Deal] 既存環境を確認し、課題の当たりをつけた。社内検討は来週中にまとまる見込みと伺った。比較の決め手はサポート品質との由。提案書を送付し再訪のアポを取得した。\n  ・2025-07-20 [004_Quote] 製品の概要を説明し、関心を得た。社内検討は来週中にまとまる見込みと伺った。見積を提出し、次回打ち合わせを設定。費用感をすり合わせ、概算費用を提示した。\n  ・2025-07-14 [002_Daily Report] 製品の概要を説明し、関心を得た。社内検討は来週中にまとまる見込みと伺った。判断基準は価格と保守体制を重視とのこと。提案書を送付し再訪のアポを取得した。費用感をすり合わせ、概算費用を提示した。",
+   "ms": 0
+  },
+  {
+   "name": "query_graph",
+   "args": {
+    "intent": "reps_who_win",
+    "category": "サーバー",
+    "after_activity_type": "001_Scheduled",
+    "limit": 5
+   },
+   "result": "勝ちパターン分析【サーバー／001_Scheduled】:\n- 鈴木大輔（R03）勝率100% （3/3件）例: D255, D312, D366\n- 山口美月（R20）勝率100% （2/2件）例: D210, D254\n- 渡辺さくら（R06）勝率100% （1/1件）例: D313\n- 井上海斗（R15）勝率100% （1/1件）例: D341\n- 吉田亮（R11）勝率100% （1/1件）例: D375",
+   "ms": 0
+  },
+  {
+   "name": "query_graph",
+   "args": {
+    "intent": "reps_who_win",
+    "category": "サーバー",
+    "after_activity_type": "003_Deal",
+    "limit": 5
+   },
+   "result": "勝ちパターン分析【サーバー／003_Deal】:\n- 山口美月（R20）勝率100% （2/2件）例: D210, D254\n- 鈴木大輔（R03）勝率100% （2/2件）例: D255, D366\n- 森田圭吾（R21）勝率100% （1/1件）例: D233\n- 池田結衣（R22）勝率100% （1/1件）例: D282\n- 渡辺さくら（R06）勝率100% （1/1件）例: D313",
+   "ms": 0
+  },
+  {
+   "name": "query_graph",
+   "args": {
+    "intent": "reps_who_win",
+    "category": "サーバー",
+    "after_activity_type": "004_Quote",
+    "limit": 5
+   },
+   "result": "勝ちパターン分析【サーバー／004_Quote】:\n- 森田圭吾（R21）勝率100% （1/1件）例: D233\n- 山口美月（R20）勝率100% （1/1件）例: D254\n- 渡辺さくら（R06）勝率100% （1/1件）例: D313\n- 吉田亮（R11）勝率100% （1/1件）例: D334\n- 池田結衣（R22）勝率50% （1/2件）例: D282, D429",
+   "ms": 0
+  }
+ ],
+ "answer": "Based on the pipeline data, here's the breakdown for **server (サーバー)** deals:\n\n**Top Performers (by volume & consistency):**\n- **鈴木大輔 (R03)** — 75% win rate (3/4 deals). Most active winner in this category.\n- **松本千尋 (R14)** — 67% win rate (2/3 deals).\n- Several reps show 100% win rates but with tiny samples (1–2 deals each): 山口美月 (R20), 吉田亮 (R11), 森田圭吾 (R21), 渡辺さくら (R06), 井上海斗 (R15), 山田彩 (R12).\n\n**Winning Activity Patterns:**\n- **After `001_Scheduled` (site visits/meetings):** 鈴木大輔 (R03) — 100% (3/3); 山口美月 (R20) — 100% (2/2). This is the strongest signal.\n- **After `003_Deal` (deal discussions/negotiations):** 山口美月 (R20) — 100% (2/2); 鈴木大輔 (R03) — 100% (2/2).\n- **After `004_Quote` (quotation sent):** Smaller sample, but winners include 森田圭吾 (R21) and 山口美月 (R20), both 100%.\n\n**Key takeaway:** The reps who consistently win server deals do so primarily after **face-to-face site visits (`001_Scheduled`)** and **deal negotiation meetings (`003_Deal`)**. These activities seem to be the critical conversion triggers.\n\n**Next step:** Review 鈴木大輔's recent server deal notes (e.g., D255, D312, D366) to extract his post-visit follow-up playbook and share it as a template with the wider team.",
+ "latency_s": 13.0,
+ "tokens": {
+  "prompt": 17196,
+  "completion": 3079
+ },
+ "trace": [
+  {
+   "t": 2.876,
+   "type": "tool_call",
+   "name": "query_graph",
+   "args": {
+    "intent": "reps_who_win",
+    "category": "サーバー",
+    "limit": 10
+   }
+  },
+  {
+   "t": 3.108,
+   "type": "tool_result",
+   "i": 0
+  },
+  {
+   "t": 4.937,
+   "type": "tool_call",
+   "name": "query_spr",
+   "args": {
+    "deal_id": "D210"
+   }
+  },
+  {
+   "t": 4.937,
+   "type": "tool_result",
+   "i": 1
+  },
+  {
+   "t": 5.856,
+   "type": "tool_call",
+   "name": "query_spr",
+   "args": {
+    "deal_id": "D254"
+   }
+  },
+  {
+   "t": 5.856,
+   "type": "tool_result",
+   "i": 2
+  },
+  {
+   "t": 5.856,
+   "type": "tool_call",
+   "name": "query_spr",
+   "args": {
+    "deal_id": "D334"
+   }
+  },
+  {
+   "t": 5.856,
+   "type": "tool_result",
+   "i": 3
+  },
+  {
+   "t": 5.856,
+   "type": "tool_call",
+   "name": "query_spr",
+   "args": {
+    "deal_id": "D233"
+   }
+  },
+  {
+   "t": 5.856,
+   "type": "tool_result",
+   "i": 4
+  },
+  {
+   "t": 9.999,
+   "type": "tool_call",
+   "name": "query_graph",
+   "args": {
+    "intent": "reps_who_win",
+    "category": "サーバー",
+    "after_activity_type": "001_Scheduled",
+    "limit": 5
+   }
+  },
+  {
+   "t": 10.0,
+   "type": "tool_result",
+   "i": 5
+  },
+  {
+   "t": 10.0,
+   "type": "tool_call",
+   "name": "query_graph",
+   "args": {
+    "intent": "reps_who_win",
+    "category": "サーバー",
+    "after_activity_type": "003_Deal",
+    "limit": 5
+   }
+  },
+  {
+   "t": 10.0,
+   "type": "tool_result",
+   "i": 6
+  },
+  {
+   "t": 10.0,
+   "type": "tool_call",
+   "name": "query_graph",
+   "args": {
+    "intent": "reps_who_win",
+    "category": "サーバー",
+    "after_activity_type": "004_Quote",
+    "limit": 5
+   }
+  },
+  {
+   "t": 10.0,
+   "type": "tool_result",
+   "i": 7
+  },
+  {
+   "t": 11.735,
+   "type": "text",
+   "d": "\n\nBased on the pipeline data, here's the breakdown for"
+  },
+  {
+   "t": 11.967,
+   "type": "text",
+   "d": " **server (サーバー)** deals:\n\n**Top Performers (by volume & consistency):**\n- **鈴木"
+  },
+  {
+   "t": 11.967,
+   "type": "text",
+   "d": "大輔 (R03)** — 75% win rate (3/4 deals)."
+  },
+  {
+   "t": 11.967,
+   "type": "text",
+   "d": " Most active winner in this category.\n- **松本千尋 (R14)** — 67"
+  },
+  {
+   "t": 11.968,
+   "type": "text",
+   "d": "% win rate (2/3 deals).\n- Several reps show 100% win rates but"
+  },
+  {
+   "t": 12.191,
+   "type": "text",
+   "d": " with tiny samples (1–2 deals each): 山口美月 (R20), 吉"
+  },
+  {
+   "t": 12.192,
+   "type": "text",
+   "d": "田亮 (R11), 森田圭吾 (R21), 渡辺"
+  },
+  {
+   "t": 12.192,
+   "type": "text",
+   "d": "さくら (R06), 井上海斗 (R15), 山田彩"
+  },
+  {
+   "t": 12.192,
+   "type": "text",
+   "d": " (R12).\n\n**Winning Activity Patterns:**\n- **After `001"
+  },
+  {
+   "t": 12.369,
+   "type": "text",
+   "d": "_Scheduled` (site visits/meetings):** 鈴木大輔 (R03) —"
+  },
+  {
+   "t": 12.37,
+   "type": "text",
+   "d": " 100% (3/3); 山口美月 (R20) —"
+  },
+  {
+   "t": 12.37,
+   "type": "text",
+   "d": " 100% (2/2). This is the strongest signal.\n- **After `00"
+  },
+  {
+   "t": 12.37,
+   "type": "text",
+   "d": "3_Deal` (deal discussions/negotiations):** 山口美月 (R20)"
+  },
+  {
+   "t": 12.542,
+   "type": "text",
+   "d": " — 100% (2/2); 鈴木大輔 (R03)"
+  },
+  {
+   "t": 12.542,
+   "type": "text",
+   "d": " — 100% (2/2).\n- **After `004_"
+  },
+  {
+   "t": 12.543,
+   "type": "text",
+   "d": "Quote` (quotation sent):** Smaller sample, but winners include 森田圭吾 (R2"
+  },
+  {
+   "t": 12.543,
+   "type": "text",
+   "d": "1) and 山口美月 (R20), both 100%.\n\n**Key"
+  },
+  {
+   "t": 12.806,
+   "type": "text",
+   "d": " takeaway:** The reps who consistently win server deals do so primarily after **face-to-face site visits (`"
+  },
+  {
+   "t": 12.806,
+   "type": "text",
+   "d": "001_Scheduled`)** and **deal negotiation meetings (`003_Deal`)**."
+  },
+  {
+   "t": 12.806,
+   "type": "text",
+   "d": " These activities seem to be the critical conversion triggers.\n\n**Next step:** Review 鈴木大輔's"
+  },
+  {
+   "t": 12.806,
+   "type": "text",
+   "d": " recent server deal notes (e.g., D255, D312, D366"
+  },
+  {
+   "t": 12.953,
+   "type": "text",
+   "d": ") to extract his post-visit follow-up playbook and share it as a template with the wider team."
+  },
+  {
+   "t": 12.962,
+   "type": "done"
+  }
+ ],
+ "finish": "stop",
+ "recorded_at": "2026-12-01T19:39:02+00:00",
+ "id": "manager-graph-server",
+ "title": "Who wins server deals?",
+ "source": "recorded from Rik0411/senpai via /run_scenario"
+}

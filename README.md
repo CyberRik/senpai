@@ -14,6 +14,32 @@ read that briefs a junior before a call also flags a manager's dying deal.
 
 ---
 
+## Demo Space
+
+[`Rik0411/senpai`](https://huggingface.co/spaces/Rik0411/senpai) is a Gradio front end over the
+same pipeline (`space/`): preset scenarios replay **recorded real runs** of the model at the speed
+they happened (tool calls, results and streamed answer), "Ask live" sends your own question to
+`Qwen/Qwen3.6-35B-A3B` through the Hugging Face router with the same read-only tools, and the
+**Deal health** tab is the deterministic engine over the synthetic seed. Live use is rate-limited
+(per-session cap, cooldown, daily cap) and token-capped.
+
+| Mode | What runs | Hardware |
+|---|---|---|
+| `live` (default) | Gradio app, recordings + live questions via the HF router | cpu-upgrade, sleeps after 10 min |
+| `replay` | Gradio app, recordings only, no LLM calls | cpu-upgrade, sleeps after 10 min |
+| `static` | `space/static/index.html`: the same recordings replayed in the browser, no server | free |
+
+```bash
+# needs HF_TOKEN in the environment (stored on the Space as a secret, never in code)
+python space/deploy.py --mode live      # Gradio app + live model
+python space/deploy.py --mode static    # free static replay page
+python space/make_replay.py             # re-record the scenarios from the live Space (timed traces)
+python space/build_static.py            # rebuild space/static/index.html from space/replay/
+```
+
+To run it yourself: `pip install -r requirements.txt`, put `HF_TOKEN=...` in your environment,
+then `cd space && python app.py`.
+
 ## Repository map
 
 | Path | What it is | Owner |

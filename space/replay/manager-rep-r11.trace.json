@@ -1,0 +1,189 @@
+{
+ "role": "manager",
+ "question": "Show me R11's at-risk deals and draft a short coaching note I can use in our 1:1.",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "steps": [
+  {
+   "name": "list_at_risk_deals",
+   "args": {
+    "rep_id": "R11",
+    "limit": 10
+   },
+   "result": "要注意案件 1件中 上位1件:\n- 🔴 D086 株式会社宝商事 / 担当吉田亮 / リスク58 / 26日間接触なし(目安10日の2倍超)",
+   "ms": 0
+  },
+  {
+   "name": "query_spr",
+   "args": {
+    "customer": "株式会社宝商事",
+    "rep_id": "R11",
+    "deal_id": "D086"
+   },
+   "result": "D086 株式会社宝商事 複合機案件（OA機器） / 担当吉田亮 / 3_A / ¥720,000 / 完了予定2026-08-11\n直近の活動:\n  ・2026-06-14 [002_Daily Report] 担当者より「検討します」との返答。具体的な時期は未定。\n  ・2026-06-08 [004_Quote] 既存環境を確認し、課題の当たりをつけた。社内検討は来週中にまとまる見込みと伺った。判断基準は価格と保守体制を重視とのこと。見積を提出し、次回打ち合わせを設定。今期予算で対応可能か金額を確認した。\n  ・2026-05-27 [001_Scheduled] 現場の状況をヒアリングし、論点を整理した。意思決定は役員会で行うとのこと。次回は来月初旬に再訪予定で日程を仮押さえした。評価のポイントは運用負荷の軽さと実績。次回はデモ資料を持参する宿題を設定した。今期予算で対応可能か金額を確認した。",
+   "ms": 0
+  },
+  {
+   "name": "draft_message",
+   "args": {
+    "to": "吉田さん",
+    "about": "D086 株式会社宝商事の進捗確認と、次ステップの明確化について。",
+    "deal_id": "D086",
+    "purpose": "進捗確認"
+   },
+   "result": "【メッセージ下書き（送信はされません・編集してください）】\n吉田さん 様\n\nお疲れさまです。D086 株式会社宝商事の進捗確認と、次ステップの明確化について。 の件、現状を共有いただけますか。（D086 株式会社宝商事 / 3_A / 健全度🔴red）\n次回の意思決定事項と完了予定日のすり合わせができればと思います。\nよろしくお願いいたします。",
+   "ms": 0
+  }
+ ],
+ "answer": "R11 (Yoshida) has one at-risk deal:\n*   **D086 株式会社宝商事**: ¥720k, OA Equipment. Risk score 58. Stalled for 26 days (last contact June 14). The client said they would \"consider it\" without a specific timeline, despite a quote being sent on June 8.\n\nHere is a draft coaching note for your 1:1:\n\nR11 (Yoshida) has one at-risk deal:\n*   **D086 株式会社宝商事**: ¥720k, OA Equipment. Risk score 58. Stalled for 26 days (last contact June 14). The client said they would \"consider it\" without a specific timeline, despite a quote being sent on June 8.\n\nHere is a draft coaching note for your 1:1:\n\n**Draft Message to Yoshida-san:**\n> 吉田さん 様\n> \n> お疲れさまです。D086 株式会社宝商事の進捗確認と、次ステップの明確化について。 の件、現状を共有いただけますか。（D086 株式会社宝商事 / 3_A / 健全度🔴red）\n> 次回の意思決定事項と完了予定日のすり合わせができればと思います。\n> よろしくお願いいたします。\n\n**Next Step:** Review this draft with Yoshida during your 1:1 to agree on a concrete follow-up date or decision-maker engagement strategy for D086.",
+ "latency_s": 3.9,
+ "tokens": {
+  "prompt": 10576,
+  "completion": 1021
+ },
+ "trace": [
+  {
+   "t": 1.437,
+   "type": "tool_call",
+   "name": "list_at_risk_deals",
+   "args": {
+    "rep_id": "R11",
+    "limit": 10
+   }
+  },
+  {
+   "t": 1.438,
+   "type": "tool_result",
+   "i": 0
+  },
+  {
+   "t": 1.985,
+   "type": "tool_call",
+   "name": "query_spr",
+   "args": {
+    "customer": "株式会社宝商事",
+    "rep_id": "R11",
+    "deal_id": "D086"
+   }
+  },
+  {
+   "t": 1.985,
+   "type": "tool_result",
+   "i": 1
+  },
+  {
+   "t": 2.736,
+   "type": "text",
+   "d": "\n\nR11 (Yoshida) has one at-risk deal:\n*   **D"
+  },
+  {
+   "t": 2.736,
+   "type": "text",
+   "d": "086 株式会社宝商事**: ¥720k, OA Equipment. Risk score "
+  },
+  {
+   "t": 2.738,
+   "type": "text",
+   "d": "58. Stalled for 26 days (last contact June 14). The client"
+  },
+  {
+   "t": 2.739,
+   "type": "text",
+   "d": " said they would \"consider it\" without a specific timeline, despite a quote being sent on June 8"
+  },
+  {
+   "t": 2.782,
+   "type": "text",
+   "d": ".\n\nHere is a draft coaching note for your 1:1:\n\n"
+  },
+  {
+   "t": 2.863,
+   "type": "text",
+   "d": "\n\n"
+  },
+  {
+   "t": 2.863,
+   "type": "tool_call",
+   "name": "draft_message",
+   "args": {
+    "to": "吉田さん",
+    "about": "D086 株式会社宝商事の進捗確認と、次ステップの明確化について。",
+    "deal_id": "D086",
+    "purpose": "進捗確認"
+   }
+  },
+  {
+   "t": 2.864,
+   "type": "tool_result",
+   "i": 2
+  },
+  {
+   "t": 3.423,
+   "type": "text",
+   "d": "\n\nR11 (Yoshida) has one at-risk deal:\n*"
+  },
+  {
+   "t": 3.557,
+   "type": "text",
+   "d": "   **D086 株式会社宝商事**: ¥720k, OA Equipment."
+  },
+  {
+   "t": 3.557,
+   "type": "text",
+   "d": " Risk score 58. Stalled for 26 days (last contact June 14"
+  },
+  {
+   "t": 3.557,
+   "type": "text",
+   "d": "). The client said they would \"consider it\" without a specific timeline, despite a quote being sent"
+  },
+  {
+   "t": 3.558,
+   "type": "text",
+   "d": " on June 8.\n\nHere is a draft coaching note for your 1:1:\n\n**"
+  },
+  {
+   "t": 3.702,
+   "type": "text",
+   "d": "Draft Message to Yoshida-san:**\n> 吉田さん 様\n> \n> お疲れさま"
+  },
+  {
+   "t": 3.702,
+   "type": "text",
+   "d": "です。D086 株式会社宝商事の進捗確認と、次ステップの明確"
+  },
+  {
+   "t": 3.703,
+   "type": "text",
+   "d": "化について。 の件、現状を共有いただけますか。（D086 株式会社宝商事"
+  },
+  {
+   "t": 3.703,
+   "type": "text",
+   "d": " / 3_A / 健全度🔴red）\n> 次回の意思決定事項"
+  },
+  {
+   "t": 3.823,
+   "type": "text",
+   "d": "と完了予定日のすり合わせができればと思います。\n> よろしくお願いいたします。\n\n**Next"
+  },
+  {
+   "t": 3.823,
+   "type": "text",
+   "d": " Step:** Review this draft with Yoshida during your 1:1 to agree on a concrete follow"
+  },
+  {
+   "t": 3.823,
+   "type": "text",
+   "d": "-up date or decision-maker engagement strategy for D086."
+  },
+  {
+   "t": 3.851,
+   "type": "done"
+  }
+ ],
+ "finish": "stop",
+ "recorded_at": "2026-12-01T19:37:35+00:00",
+ "id": "manager-rep-r11",
+ "title": "1:1 prep for R11",
+ "source": "recorded from Rik0411/senpai via /run_scenario"
+}

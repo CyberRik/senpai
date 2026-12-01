@@ -1,0 +1,1417 @@
+{
+ "role": "manager",
+ "question": "Which deals are most at risk right now, and why? Give me the top 5.",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "steps": [
+  {
+   "name": "list_at_risk_deals",
+   "args": {
+    "band": "red",
+    "limit": 5
+   },
+   "result": "要注意案件 66件中 上位5件:\n- 🔴 D001 有限会社村田印刷 / 担当山田彩 / リスク100 / 94日間接触なし(目安10日の2倍超)\n- 🔴 D002 有限会社白井工業 / 担当森田圭吾 / リスク100 / 70日間接触なし(目安7日の2倍超)\n- 🔴 D003 有限会社ニュー食品 / 担当井上海斗 / リスク100 / 91日間接触なし(目安10日の2倍超)\n- 🔴 D004 豊田建設 / 担当清水あかね / リスク100 / 91日間接触なし(目安10日の2倍超)\n- 🔴 D088 有限会社ニュー建設 / 担当中村優子 / リスク100 / 43日間接触なし(目安7日の2倍超)",
+   "ms": 6
+  }
+ ],
+ "answer": "Here are the top 5 most at-risk deals:\n\n*   **D001 (Mura Print)** – Owner: Ayaka Yamada. **Risk Score: 100**. Last contact was 94 days ago, significantly exceeding the 10-day benchmark.\n*   **D002 (Shirai Kogyo)** – Owner: Keigo Morita. **Risk Score: 100**. Last contact was 70 days ago, well past the 7-day benchmark.\n*   **D003 (New Foods)** – Owner: Uto Inoue. **Risk Score: 100**. Last contact was 91 days ago, exceeding the 10-day benchmark.\n*   **D004 (Toyota Construction)** – Owner: Akane Shimizu. **Risk Score: 100**. Last contact was 91 days ago, exceeding the 10-day benchmark.\n*   **D088 (New Construction)** – Owner: Yuuka Nakamura. **Risk Score: 100**. Last contact was 43 days ago, exceeding the 7-day benchmark.\n\n**Next Step:** Schedule immediate check-in calls with reps Yamada, Morita, Inoue, Shimizu, and Nakamura to re-engage these stalled accounts.",
+ "latency_s": 11.2,
+ "tokens": {
+  "prompt": 4890,
+  "completion": 426
+ },
+ "trace": [
+  {
+   "t": 2.152,
+   "type": "tool_call",
+   "name": "list_at_risk_deals",
+   "args": {
+    "band": "red",
+    "limit": 5
+   }
+  },
+  {
+   "t": 2.158,
+   "type": "tool_result",
+   "i": 0
+  },
+  {
+   "t": 4.274,
+   "type": "text",
+   "d": "\n\nHere"
+  },
+  {
+   "t": 4.274,
+   "type": "text",
+   "d": " are"
+  },
+  {
+   "t": 4.274,
+   "type": "text",
+   "d": " the"
+  },
+  {
+   "t": 4.333,
+   "type": "text",
+   "d": " top"
+  },
+  {
+   "t": 4.334,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 4.334,
+   "type": "text",
+   "d": "5"
+  },
+  {
+   "t": 4.4,
+   "type": "text",
+   "d": " most"
+  },
+  {
+   "t": 4.401,
+   "type": "text",
+   "d": " at"
+  },
+  {
+   "t": 4.401,
+   "type": "text",
+   "d": "-risk"
+  },
+  {
+   "t": 4.472,
+   "type": "text",
+   "d": " deals"
+  },
+  {
+   "t": 4.473,
+   "type": "text",
+   "d": ":"
+  },
+  {
+   "t": 4.473,
+   "type": "text",
+   "d": "\n\n"
+  },
+  {
+   "t": 4.537,
+   "type": "text",
+   "d": "*"
+  },
+  {
+   "t": 4.538,
+   "type": "text",
+   "d": "  "
+  },
+  {
+   "t": 4.538,
+   "type": "text",
+   "d": " **"
+  },
+  {
+   "t": 4.607,
+   "type": "text",
+   "d": "D"
+  },
+  {
+   "t": 4.607,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 4.607,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 4.675,
+   "type": "text",
+   "d": "1"
+  },
+  {
+   "t": 4.675,
+   "type": "text",
+   "d": " ("
+  },
+  {
+   "t": 4.676,
+   "type": "text",
+   "d": "M"
+  },
+  {
+   "t": 4.745,
+   "type": "text",
+   "d": "ura"
+  },
+  {
+   "t": 4.745,
+   "type": "text",
+   "d": " Print"
+  },
+  {
+   "t": 4.745,
+   "type": "text",
+   "d": ")**"
+  },
+  {
+   "t": 4.821,
+   "type": "text",
+   "d": " –"
+  },
+  {
+   "t": 4.821,
+   "type": "text",
+   "d": " Owner"
+  },
+  {
+   "t": 4.821,
+   "type": "text",
+   "d": ":"
+  },
+  {
+   "t": 4.886,
+   "type": "text",
+   "d": " Ay"
+  },
+  {
+   "t": 4.886,
+   "type": "text",
+   "d": "aka"
+  },
+  {
+   "t": 4.888,
+   "type": "text",
+   "d": " Yam"
+  },
+  {
+   "t": 4.952,
+   "type": "text",
+   "d": "ada"
+  },
+  {
+   "t": 4.952,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 4.952,
+   "type": "text",
+   "d": " **"
+  },
+  {
+   "t": 5.021,
+   "type": "text",
+   "d": "Risk"
+  },
+  {
+   "t": 5.029,
+   "type": "text",
+   "d": " Score"
+  },
+  {
+   "t": 5.029,
+   "type": "text",
+   "d": ":"
+  },
+  {
+   "t": 5.093,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 5.093,
+   "type": "text",
+   "d": "1"
+  },
+  {
+   "t": 5.093,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 5.155,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 5.156,
+   "type": "text",
+   "d": "**."
+  },
+  {
+   "t": 5.156,
+   "type": "text",
+   "d": " Last"
+  },
+  {
+   "t": 5.225,
+   "type": "text",
+   "d": " contact"
+  },
+  {
+   "t": 5.226,
+   "type": "text",
+   "d": " was"
+  },
+  {
+   "t": 5.226,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 5.307,
+   "type": "text",
+   "d": "9"
+  },
+  {
+   "t": 5.307,
+   "type": "text",
+   "d": "4"
+  },
+  {
+   "t": 5.308,
+   "type": "text",
+   "d": " days"
+  },
+  {
+   "t": 5.36,
+   "type": "text",
+   "d": " ago"
+  },
+  {
+   "t": 5.36,
+   "type": "text",
+   "d": ","
+  },
+  {
+   "t": 5.36,
+   "type": "text",
+   "d": " significantly"
+  },
+  {
+   "t": 5.427,
+   "type": "text",
+   "d": " exceeding"
+  },
+  {
+   "t": 5.427,
+   "type": "text",
+   "d": " the"
+  },
+  {
+   "t": 5.428,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 5.491,
+   "type": "text",
+   "d": "1"
+  },
+  {
+   "t": 5.492,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 5.493,
+   "type": "text",
+   "d": "-day"
+  },
+  {
+   "t": 5.592,
+   "type": "text",
+   "d": " benchmark"
+  },
+  {
+   "t": 5.592,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 5.593,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 5.628,
+   "type": "text",
+   "d": "*"
+  },
+  {
+   "t": 5.628,
+   "type": "text",
+   "d": "  "
+  },
+  {
+   "t": 5.628,
+   "type": "text",
+   "d": " **"
+  },
+  {
+   "t": 5.692,
+   "type": "text",
+   "d": "D"
+  },
+  {
+   "t": 5.692,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 5.692,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 5.759,
+   "type": "text",
+   "d": "2"
+  },
+  {
+   "t": 5.759,
+   "type": "text",
+   "d": " ("
+  },
+  {
+   "t": 5.759,
+   "type": "text",
+   "d": "Sh"
+  },
+  {
+   "t": 5.83,
+   "type": "text",
+   "d": "ir"
+  },
+  {
+   "t": 5.845,
+   "type": "text",
+   "d": "ai"
+  },
+  {
+   "t": 5.846,
+   "type": "text",
+   "d": " K"
+  },
+  {
+   "t": 5.895,
+   "type": "text",
+   "d": "ogy"
+  },
+  {
+   "t": 5.895,
+   "type": "text",
+   "d": "o"
+  },
+  {
+   "t": 5.895,
+   "type": "text",
+   "d": ")**"
+  },
+  {
+   "t": 6.072,
+   "type": "text",
+   "d": " –"
+  },
+  {
+   "t": 6.073,
+   "type": "text",
+   "d": " Owner"
+  },
+  {
+   "t": 6.073,
+   "type": "text",
+   "d": ":"
+  },
+  {
+   "t": 6.073,
+   "type": "text",
+   "d": " Ke"
+  },
+  {
+   "t": 6.074,
+   "type": "text",
+   "d": "igo"
+  },
+  {
+   "t": 6.074,
+   "type": "text",
+   "d": " Mor"
+  },
+  {
+   "t": 6.074,
+   "type": "text",
+   "d": "ita"
+  },
+  {
+   "t": 6.118,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 6.119,
+   "type": "text",
+   "d": " **"
+  },
+  {
+   "t": 6.119,
+   "type": "text",
+   "d": "Risk"
+  },
+  {
+   "t": 6.186,
+   "type": "text",
+   "d": " Score"
+  },
+  {
+   "t": 6.186,
+   "type": "text",
+   "d": ":"
+  },
+  {
+   "t": 6.187,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 6.265,
+   "type": "text",
+   "d": "1"
+  },
+  {
+   "t": 6.265,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 6.265,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 6.32,
+   "type": "text",
+   "d": "**."
+  },
+  {
+   "t": 6.32,
+   "type": "text",
+   "d": " Last"
+  },
+  {
+   "t": 6.321,
+   "type": "text",
+   "d": " contact"
+  },
+  {
+   "t": 6.387,
+   "type": "text",
+   "d": " was"
+  },
+  {
+   "t": 6.387,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 6.387,
+   "type": "text",
+   "d": "7"
+  },
+  {
+   "t": 6.457,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 6.459,
+   "type": "text",
+   "d": " days"
+  },
+  {
+   "t": 6.459,
+   "type": "text",
+   "d": " ago"
+  },
+  {
+   "t": 6.522,
+   "type": "text",
+   "d": ","
+  },
+  {
+   "t": 6.522,
+   "type": "text",
+   "d": " well"
+  },
+  {
+   "t": 6.522,
+   "type": "text",
+   "d": " past"
+  },
+  {
+   "t": 6.721,
+   "type": "text",
+   "d": " the"
+  },
+  {
+   "t": 6.721,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 6.722,
+   "type": "text",
+   "d": "7-day benchmark.\n*"
+  },
+  {
+   "t": 6.759,
+   "type": "text",
+   "d": "  "
+  },
+  {
+   "t": 6.759,
+   "type": "text",
+   "d": " **"
+  },
+  {
+   "t": 6.759,
+   "type": "text",
+   "d": "D"
+  },
+  {
+   "t": 6.821,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 6.821,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 6.821,
+   "type": "text",
+   "d": "3"
+  },
+  {
+   "t": 6.888,
+   "type": "text",
+   "d": " ("
+  },
+  {
+   "t": 6.888,
+   "type": "text",
+   "d": "New"
+  },
+  {
+   "t": 6.888,
+   "type": "text",
+   "d": " Foods"
+  },
+  {
+   "t": 6.948,
+   "type": "text",
+   "d": ")**"
+  },
+  {
+   "t": 6.949,
+   "type": "text",
+   "d": " –"
+  },
+  {
+   "t": 6.949,
+   "type": "text",
+   "d": " Owner"
+  },
+  {
+   "t": 7.016,
+   "type": "text",
+   "d": ":"
+  },
+  {
+   "t": 7.016,
+   "type": "text",
+   "d": " U"
+  },
+  {
+   "t": 7.016,
+   "type": "text",
+   "d": "to"
+  },
+  {
+   "t": 7.083,
+   "type": "text",
+   "d": " In"
+  },
+  {
+   "t": 7.083,
+   "type": "text",
+   "d": "oue"
+  },
+  {
+   "t": 7.083,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 7.138,
+   "type": "text",
+   "d": " **"
+  },
+  {
+   "t": 7.138,
+   "type": "text",
+   "d": "Risk"
+  },
+  {
+   "t": 7.139,
+   "type": "text",
+   "d": " Score"
+  },
+  {
+   "t": 7.227,
+   "type": "text",
+   "d": ":"
+  },
+  {
+   "t": 7.228,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 7.23,
+   "type": "text",
+   "d": "1"
+  },
+  {
+   "t": 7.231,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 7.288,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 7.288,
+   "type": "text",
+   "d": "**."
+  },
+  {
+   "t": 7.323,
+   "type": "text",
+   "d": " Last"
+  },
+  {
+   "t": 7.355,
+   "type": "text",
+   "d": " contact"
+  },
+  {
+   "t": 7.355,
+   "type": "text",
+   "d": " was"
+  },
+  {
+   "t": 7.356,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 7.412,
+   "type": "text",
+   "d": "9"
+  },
+  {
+   "t": 7.412,
+   "type": "text",
+   "d": "1"
+  },
+  {
+   "t": 7.413,
+   "type": "text",
+   "d": " days"
+  },
+  {
+   "t": 7.469,
+   "type": "text",
+   "d": " ago"
+  },
+  {
+   "t": 7.469,
+   "type": "text",
+   "d": ","
+  },
+  {
+   "t": 7.47,
+   "type": "text",
+   "d": " exceeding"
+  },
+  {
+   "t": 7.534,
+   "type": "text",
+   "d": " the"
+  },
+  {
+   "t": 7.534,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 7.534,
+   "type": "text",
+   "d": "1"
+  },
+  {
+   "t": 7.597,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 7.599,
+   "type": "text",
+   "d": "-day"
+  },
+  {
+   "t": 7.6,
+   "type": "text",
+   "d": " benchmark"
+  },
+  {
+   "t": 7.661,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 7.661,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 7.662,
+   "type": "text",
+   "d": "*"
+  },
+  {
+   "t": 7.723,
+   "type": "text",
+   "d": "  "
+  },
+  {
+   "t": 7.729,
+   "type": "text",
+   "d": " **"
+  },
+  {
+   "t": 7.729,
+   "type": "text",
+   "d": "D"
+  },
+  {
+   "t": 7.781,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 7.781,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 7.782,
+   "type": "text",
+   "d": "4"
+  },
+  {
+   "t": 7.854,
+   "type": "text",
+   "d": " ("
+  },
+  {
+   "t": 7.856,
+   "type": "text",
+   "d": "Toyota"
+  },
+  {
+   "t": 7.908,
+   "type": "text",
+   "d": " Construction"
+  },
+  {
+   "t": 7.917,
+   "type": "text",
+   "d": ")**"
+  },
+  {
+   "t": 7.917,
+   "type": "text",
+   "d": " –"
+  },
+  {
+   "t": 7.917,
+   "type": "text",
+   "d": " Owner"
+  },
+  {
+   "t": 7.97,
+   "type": "text",
+   "d": ":"
+  },
+  {
+   "t": 7.97,
+   "type": "text",
+   "d": " Ak"
+  },
+  {
+   "t": 7.97,
+   "type": "text",
+   "d": "ane"
+  },
+  {
+   "t": 8.034,
+   "type": "text",
+   "d": " Shim"
+  },
+  {
+   "t": 8.034,
+   "type": "text",
+   "d": "izu"
+  },
+  {
+   "t": 8.034,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 8.095,
+   "type": "text",
+   "d": " **"
+  },
+  {
+   "t": 8.095,
+   "type": "text",
+   "d": "Risk"
+  },
+  {
+   "t": 8.095,
+   "type": "text",
+   "d": " Score"
+  },
+  {
+   "t": 8.163,
+   "type": "text",
+   "d": ":"
+  },
+  {
+   "t": 8.163,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 8.163,
+   "type": "text",
+   "d": "1"
+  },
+  {
+   "t": 8.221,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 8.221,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 8.221,
+   "type": "text",
+   "d": "**."
+  },
+  {
+   "t": 8.31,
+   "type": "text",
+   "d": " Last"
+  },
+  {
+   "t": 8.31,
+   "type": "text",
+   "d": " contact"
+  },
+  {
+   "t": 8.31,
+   "type": "text",
+   "d": " was"
+  },
+  {
+   "t": 8.346,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 8.346,
+   "type": "text",
+   "d": "9"
+  },
+  {
+   "t": 8.346,
+   "type": "text",
+   "d": "1"
+  },
+  {
+   "t": 8.409,
+   "type": "text",
+   "d": " days"
+  },
+  {
+   "t": 8.409,
+   "type": "text",
+   "d": " ago"
+  },
+  {
+   "t": 8.409,
+   "type": "text",
+   "d": ","
+  },
+  {
+   "t": 8.469,
+   "type": "text",
+   "d": " exceeding"
+  },
+  {
+   "t": 8.469,
+   "type": "text",
+   "d": " the"
+  },
+  {
+   "t": 8.469,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 8.619,
+   "type": "text",
+   "d": "1"
+  },
+  {
+   "t": 8.619,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 8.62,
+   "type": "text",
+   "d": "-day"
+  },
+  {
+   "t": 8.96,
+   "type": "text",
+   "d": " benchmark"
+  },
+  {
+   "t": 8.96,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 8.96,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 9.03,
+   "type": "text",
+   "d": "*"
+  },
+  {
+   "t": 9.03,
+   "type": "text",
+   "d": "   **"
+  },
+  {
+   "t": 9.031,
+   "type": "text",
+   "d": "D"
+  },
+  {
+   "t": 9.094,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 9.094,
+   "type": "text",
+   "d": "8"
+  },
+  {
+   "t": 9.095,
+   "type": "text",
+   "d": "8"
+  },
+  {
+   "t": 9.16,
+   "type": "text",
+   "d": " ("
+  },
+  {
+   "t": 9.161,
+   "type": "text",
+   "d": "New"
+  },
+  {
+   "t": 9.161,
+   "type": "text",
+   "d": " Construction"
+  },
+  {
+   "t": 9.227,
+   "type": "text",
+   "d": ")**"
+  },
+  {
+   "t": 9.227,
+   "type": "text",
+   "d": " –"
+  },
+  {
+   "t": 9.228,
+   "type": "text",
+   "d": " Owner"
+  },
+  {
+   "t": 9.29,
+   "type": "text",
+   "d": ":"
+  },
+  {
+   "t": 9.29,
+   "type": "text",
+   "d": " Yu"
+  },
+  {
+   "t": 9.29,
+   "type": "text",
+   "d": "uka"
+  },
+  {
+   "t": 9.357,
+   "type": "text",
+   "d": " Nak"
+  },
+  {
+   "t": 9.357,
+   "type": "text",
+   "d": "amura"
+  },
+  {
+   "t": 9.358,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 9.42,
+   "type": "text",
+   "d": " **"
+  },
+  {
+   "t": 9.42,
+   "type": "text",
+   "d": "Risk"
+  },
+  {
+   "t": 9.42,
+   "type": "text",
+   "d": " Score"
+  },
+  {
+   "t": 9.485,
+   "type": "text",
+   "d": ":"
+  },
+  {
+   "t": 9.485,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 9.486,
+   "type": "text",
+   "d": "1"
+  },
+  {
+   "t": 9.553,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 9.553,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 9.553,
+   "type": "text",
+   "d": "**."
+  },
+  {
+   "t": 9.616,
+   "type": "text",
+   "d": " Last"
+  },
+  {
+   "t": 9.616,
+   "type": "text",
+   "d": " contact"
+  },
+  {
+   "t": 9.616,
+   "type": "text",
+   "d": " was"
+  },
+  {
+   "t": 9.682,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 9.682,
+   "type": "text",
+   "d": "4"
+  },
+  {
+   "t": 9.682,
+   "type": "text",
+   "d": "3"
+  },
+  {
+   "t": 9.749,
+   "type": "text",
+   "d": " days"
+  },
+  {
+   "t": 9.749,
+   "type": "text",
+   "d": " ago"
+  },
+  {
+   "t": 9.749,
+   "type": "text",
+   "d": ","
+  },
+  {
+   "t": 9.904,
+   "type": "text",
+   "d": " exceeding"
+  },
+  {
+   "t": 9.904,
+   "type": "text",
+   "d": " the"
+  },
+  {
+   "t": 9.911,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 10.251,
+   "type": "text",
+   "d": "7"
+  },
+  {
+   "t": 10.252,
+   "type": "text",
+   "d": "-day"
+  },
+  {
+   "t": 10.255,
+   "type": "text",
+   "d": " benchmark"
+  },
+  {
+   "t": 10.381,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 10.438,
+   "type": "text",
+   "d": "\n\n"
+  },
+  {
+   "t": 10.48,
+   "type": "text",
+   "d": "**"
+  },
+  {
+   "t": 10.481,
+   "type": "text",
+   "d": "Next"
+  },
+  {
+   "t": 10.481,
+   "type": "text",
+   "d": " Step"
+  },
+  {
+   "t": 10.598,
+   "type": "text",
+   "d": ":**"
+  },
+  {
+   "t": 10.598,
+   "type": "text",
+   "d": " Schedule"
+  },
+  {
+   "t": 10.598,
+   "type": "text",
+   "d": " immediate"
+  },
+  {
+   "t": 10.633,
+   "type": "text",
+   "d": " check-in"
+  },
+  {
+   "t": 10.633,
+   "type": "text",
+   "d": " calls"
+  },
+  {
+   "t": 10.633,
+   "type": "text",
+   "d": " with"
+  },
+  {
+   "t": 10.695,
+   "type": "text",
+   "d": " reps"
+  },
+  {
+   "t": 10.695,
+   "type": "text",
+   "d": " Yam"
+  },
+  {
+   "t": 10.696,
+   "type": "text",
+   "d": "ada"
+  },
+  {
+   "t": 10.759,
+   "type": "text",
+   "d": ","
+  },
+  {
+   "t": 10.759,
+   "type": "text",
+   "d": " Mor"
+  },
+  {
+   "t": 10.76,
+   "type": "text",
+   "d": "ita"
+  },
+  {
+   "t": 10.893,
+   "type": "text",
+   "d": ","
+  },
+  {
+   "t": 10.893,
+   "type": "text",
+   "d": " In"
+  },
+  {
+   "t": 10.893,
+   "type": "text",
+   "d": "oue"
+  },
+  {
+   "t": 10.954,
+   "type": "text",
+   "d": ","
+  },
+  {
+   "t": 10.955,
+   "type": "text",
+   "d": " Shim"
+  },
+  {
+   "t": 10.955,
+   "type": "text",
+   "d": "izu"
+  },
+  {
+   "t": 11.018,
+   "type": "text",
+   "d": ","
+  },
+  {
+   "t": 11.018,
+   "type": "text",
+   "d": " and"
+  },
+  {
+   "t": 11.019,
+   "type": "text",
+   "d": " Nak"
+  },
+  {
+   "t": 11.085,
+   "type": "text",
+   "d": "amura"
+  },
+  {
+   "t": 11.086,
+   "type": "text",
+   "d": " to"
+  },
+  {
+   "t": 11.086,
+   "type": "text",
+   "d": " re"
+  },
+  {
+   "t": 11.144,
+   "type": "text",
+   "d": "-"
+  },
+  {
+   "t": 11.145,
+   "type": "text",
+   "d": "engage"
+  },
+  {
+   "t": 11.145,
+   "type": "text",
+   "d": " these"
+  },
+  {
+   "t": 11.208,
+   "type": "text",
+   "d": " stalled"
+  },
+  {
+   "t": 11.208,
+   "type": "text",
+   "d": " accounts"
+  },
+  {
+   "t": 11.208,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 11.25,
+   "type": "done"
+  }
+ ],
+ "finish": "stop",
+ "recorded_at": "2026-12-01T19:35:22+00:00",
+ "id": "manager-at-risk",
+ "title": "Which deals are dying?",
+ "source": "recorded from Rik0411/senpai via /run_scenario"
+}

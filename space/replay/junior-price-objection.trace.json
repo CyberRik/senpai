@@ -1,0 +1,710 @@
+{
+ "role": "junior",
+ "question": "A customer says our quote is too expensive compared with a competitor. What do senior reps do in that situation?",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "steps": [
+  {
+   "name": "retrieve_playbook",
+   "args": {
+    "query": "顧客が他社より高いと言われた場合の対応策",
+    "tags": [
+     "値引き",
+     "価格比較",
+     "競合"
+    ]
+   },
+   "result": "プレイブック:\n- [値引き/交渉] 値引き要求には台数増やオプション追加とセットで条件を返す。(出典: Playbook PB12)\n- [競合/差別化] 競合比較では保守体制と導入後のサポートを前面に。価格だけの勝負を避ける。(出典: Playbook PB04)\n- [紹介/拡大] 満足度の高い顧客には同業他社の紹介を依頼。紹介は決裁が早い。(出典: Playbook PB19)",
+   "ms": 57
+  }
+ ],
+ "answer": "Senior reps typically handle price objections by shifting the conversation from cost to value. Based on internal playbooks:\n\n*   **Bundle, don't just discount:** If a customer asks for a lower price, senior reps often counter by adding value (e.g., increasing the number of units or adding support options) rather than simply cutting the margin.\n*   **Differentiate on support:** Instead of engaging in a price war, they highlight the company's superior maintenance and post-implementation support.\n*   **Avoid \"price-only\" battles:** The goal is to move the discussion away from the sticker price and toward the long-term reliability and service included in the quote.",
+ "latency_s": 4.2,
+ "tokens": {
+  "prompt": 4448,
+  "completion": 362
+ },
+ "trace": [
+  {
+   "t": 0.878,
+   "type": "tool_call",
+   "name": "retrieve_playbook",
+   "args": {
+    "query": "顧客が他社より高いと言われた場合の対応策",
+    "tags": [
+     "値引き",
+     "価格比較",
+     "競合"
+    ]
+   }
+  },
+  {
+   "t": 0.935,
+   "type": "tool_result",
+   "i": 0
+  },
+  {
+   "t": 1.366,
+   "type": "text",
+   "d": "\n\nSenior"
+  },
+  {
+   "t": 1.366,
+   "type": "text",
+   "d": " reps"
+  },
+  {
+   "t": 1.414,
+   "type": "text",
+   "d": " typically"
+  },
+  {
+   "t": 1.414,
+   "type": "text",
+   "d": " handle"
+  },
+  {
+   "t": 1.414,
+   "type": "text",
+   "d": " price"
+  },
+  {
+   "t": 1.46,
+   "type": "text",
+   "d": " objections"
+  },
+  {
+   "t": 1.461,
+   "type": "text",
+   "d": " by"
+  },
+  {
+   "t": 1.461,
+   "type": "text",
+   "d": " shifting"
+  },
+  {
+   "t": 1.508,
+   "type": "text",
+   "d": " the"
+  },
+  {
+   "t": 1.508,
+   "type": "text",
+   "d": " conversation"
+  },
+  {
+   "t": 1.509,
+   "type": "text",
+   "d": " from"
+  },
+  {
+   "t": 1.552,
+   "type": "text",
+   "d": " cost"
+  },
+  {
+   "t": 1.552,
+   "type": "text",
+   "d": " to"
+  },
+  {
+   "t": 1.552,
+   "type": "text",
+   "d": " value"
+  },
+  {
+   "t": 1.601,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 1.601,
+   "type": "text",
+   "d": " Based"
+  },
+  {
+   "t": 1.601,
+   "type": "text",
+   "d": " on"
+  },
+  {
+   "t": 1.646,
+   "type": "text",
+   "d": " internal"
+  },
+  {
+   "t": 1.646,
+   "type": "text",
+   "d": " play"
+  },
+  {
+   "t": 1.646,
+   "type": "text",
+   "d": "books"
+  },
+  {
+   "t": 1.702,
+   "type": "text",
+   "d": ":"
+  },
+  {
+   "t": 1.702,
+   "type": "text",
+   "d": "\n\n"
+  },
+  {
+   "t": 1.702,
+   "type": "text",
+   "d": "*"
+  },
+  {
+   "t": 1.923,
+   "type": "text",
+   "d": "  "
+  },
+  {
+   "t": 1.927,
+   "type": "text",
+   "d": " **"
+  },
+  {
+   "t": 1.928,
+   "type": "text",
+   "d": "Bundle"
+  },
+  {
+   "t": 1.928,
+   "type": "text",
+   "d": ","
+  },
+  {
+   "t": 1.928,
+   "type": "text",
+   "d": " don"
+  },
+  {
+   "t": 1.928,
+   "type": "text",
+   "d": "'t"
+  },
+  {
+   "t": 1.929,
+   "type": "text",
+   "d": " just"
+  },
+  {
+   "t": 1.929,
+   "type": "text",
+   "d": " discount"
+  },
+  {
+   "t": 1.929,
+   "type": "text",
+   "d": ":**"
+  },
+  {
+   "t": 1.93,
+   "type": "text",
+   "d": " If"
+  },
+  {
+   "t": 1.958,
+   "type": "text",
+   "d": " a"
+  },
+  {
+   "t": 1.958,
+   "type": "text",
+   "d": " customer"
+  },
+  {
+   "t": 1.958,
+   "type": "text",
+   "d": " asks"
+  },
+  {
+   "t": 2.004,
+   "type": "text",
+   "d": " for"
+  },
+  {
+   "t": 2.004,
+   "type": "text",
+   "d": " a"
+  },
+  {
+   "t": 2.004,
+   "type": "text",
+   "d": " lower"
+  },
+  {
+   "t": 2.051,
+   "type": "text",
+   "d": " price"
+  },
+  {
+   "t": 2.051,
+   "type": "text",
+   "d": ","
+  },
+  {
+   "t": 2.051,
+   "type": "text",
+   "d": " senior"
+  },
+  {
+   "t": 2.098,
+   "type": "text",
+   "d": " reps"
+  },
+  {
+   "t": 2.098,
+   "type": "text",
+   "d": " often"
+  },
+  {
+   "t": 2.099,
+   "type": "text",
+   "d": " counter"
+  },
+  {
+   "t": 2.144,
+   "type": "text",
+   "d": " by"
+  },
+  {
+   "t": 2.144,
+   "type": "text",
+   "d": " adding"
+  },
+  {
+   "t": 2.144,
+   "type": "text",
+   "d": " value"
+  },
+  {
+   "t": 2.188,
+   "type": "text",
+   "d": " ("
+  },
+  {
+   "t": 2.188,
+   "type": "text",
+   "d": "e"
+  },
+  {
+   "t": 2.189,
+   "type": "text",
+   "d": ".g"
+  },
+  {
+   "t": 2.235,
+   "type": "text",
+   "d": ".,"
+  },
+  {
+   "t": 2.235,
+   "type": "text",
+   "d": " increasing"
+  },
+  {
+   "t": 2.235,
+   "type": "text",
+   "d": " the"
+  },
+  {
+   "t": 2.359,
+   "type": "text",
+   "d": " number"
+  },
+  {
+   "t": 2.36,
+   "type": "text",
+   "d": " of"
+  },
+  {
+   "t": 2.36,
+   "type": "text",
+   "d": " units"
+  },
+  {
+   "t": 2.384,
+   "type": "text",
+   "d": " or adding support options)"
+  },
+  {
+   "t": 2.385,
+   "type": "text",
+   "d": " rather"
+  },
+  {
+   "t": 2.385,
+   "type": "text",
+   "d": " than"
+  },
+  {
+   "t": 2.432,
+   "type": "text",
+   "d": " simply"
+  },
+  {
+   "t": 2.432,
+   "type": "text",
+   "d": " cutting"
+  },
+  {
+   "t": 2.432,
+   "type": "text",
+   "d": " the"
+  },
+  {
+   "t": 2.483,
+   "type": "text",
+   "d": " margin"
+  },
+  {
+   "t": 2.483,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 2.483,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 2.526,
+   "type": "text",
+   "d": "*"
+  },
+  {
+   "t": 2.526,
+   "type": "text",
+   "d": "  "
+  },
+  {
+   "t": 2.526,
+   "type": "text",
+   "d": " **"
+  },
+  {
+   "t": 2.57,
+   "type": "text",
+   "d": "Different"
+  },
+  {
+   "t": 2.571,
+   "type": "text",
+   "d": "iate"
+  },
+  {
+   "t": 2.571,
+   "type": "text",
+   "d": " on"
+  },
+  {
+   "t": 2.618,
+   "type": "text",
+   "d": " support"
+  },
+  {
+   "t": 2.618,
+   "type": "text",
+   "d": ":**"
+  },
+  {
+   "t": 2.618,
+   "type": "text",
+   "d": " Instead"
+  },
+  {
+   "t": 2.834,
+   "type": "text",
+   "d": " of"
+  },
+  {
+   "t": 2.835,
+   "type": "text",
+   "d": " engaging"
+  },
+  {
+   "t": 2.835,
+   "type": "text",
+   "d": " in"
+  },
+  {
+   "t": 3.199,
+   "type": "text",
+   "d": " a"
+  },
+  {
+   "t": 3.2,
+   "type": "text",
+   "d": " price"
+  },
+  {
+   "t": 3.236,
+   "type": "text",
+   "d": " war"
+  },
+  {
+   "t": 3.364,
+   "type": "text",
+   "d": ","
+  },
+  {
+   "t": 3.452,
+   "type": "text",
+   "d": " they"
+  },
+  {
+   "t": 3.487,
+   "type": "text",
+   "d": " highlight"
+  },
+  {
+   "t": 3.487,
+   "type": "text",
+   "d": " the"
+  },
+  {
+   "t": 3.488,
+   "type": "text",
+   "d": " company"
+  },
+  {
+   "t": 3.537,
+   "type": "text",
+   "d": "'s"
+  },
+  {
+   "t": 3.537,
+   "type": "text",
+   "d": " superior"
+  },
+  {
+   "t": 3.54,
+   "type": "text",
+   "d": " maintenance"
+  },
+  {
+   "t": 3.589,
+   "type": "text",
+   "d": " and"
+  },
+  {
+   "t": 3.589,
+   "type": "text",
+   "d": " post"
+  },
+  {
+   "t": 3.589,
+   "type": "text",
+   "d": "-"
+  },
+  {
+   "t": 3.634,
+   "type": "text",
+   "d": "implementation"
+  },
+  {
+   "t": 3.634,
+   "type": "text",
+   "d": " support"
+  },
+  {
+   "t": 3.635,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 3.703,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 3.703,
+   "type": "text",
+   "d": "*"
+  },
+  {
+   "t": 3.703,
+   "type": "text",
+   "d": "  "
+  },
+  {
+   "t": 3.734,
+   "type": "text",
+   "d": " **"
+  },
+  {
+   "t": 3.734,
+   "type": "text",
+   "d": "Avoid"
+  },
+  {
+   "t": 3.734,
+   "type": "text",
+   "d": " \""
+  },
+  {
+   "t": 3.779,
+   "type": "text",
+   "d": "price"
+  },
+  {
+   "t": 3.78,
+   "type": "text",
+   "d": "-only"
+  },
+  {
+   "t": 3.78,
+   "type": "text",
+   "d": "\""
+  },
+  {
+   "t": 3.826,
+   "type": "text",
+   "d": " battles"
+  },
+  {
+   "t": 3.827,
+   "type": "text",
+   "d": ":**"
+  },
+  {
+   "t": 3.827,
+   "type": "text",
+   "d": " The"
+  },
+  {
+   "t": 3.877,
+   "type": "text",
+   "d": " goal"
+  },
+  {
+   "t": 3.877,
+   "type": "text",
+   "d": " is"
+  },
+  {
+   "t": 3.877,
+   "type": "text",
+   "d": " to"
+  },
+  {
+   "t": 3.923,
+   "type": "text",
+   "d": " move"
+  },
+  {
+   "t": 3.923,
+   "type": "text",
+   "d": " the"
+  },
+  {
+   "t": 3.924,
+   "type": "text",
+   "d": " discussion"
+  },
+  {
+   "t": 3.973,
+   "type": "text",
+   "d": " away"
+  },
+  {
+   "t": 3.973,
+   "type": "text",
+   "d": " from"
+  },
+  {
+   "t": 3.973,
+   "type": "text",
+   "d": " the"
+  },
+  {
+   "t": 4.019,
+   "type": "text",
+   "d": " sticker"
+  },
+  {
+   "t": 4.019,
+   "type": "text",
+   "d": " price"
+  },
+  {
+   "t": 4.019,
+   "type": "text",
+   "d": " and"
+  },
+  {
+   "t": 4.064,
+   "type": "text",
+   "d": " toward"
+  },
+  {
+   "t": 4.064,
+   "type": "text",
+   "d": " the"
+  },
+  {
+   "t": 4.065,
+   "type": "text",
+   "d": " long"
+  },
+  {
+   "t": 4.111,
+   "type": "text",
+   "d": "-term"
+  },
+  {
+   "t": 4.112,
+   "type": "text",
+   "d": " reliability"
+  },
+  {
+   "t": 4.112,
+   "type": "text",
+   "d": " and"
+  },
+  {
+   "t": 4.155,
+   "type": "text",
+   "d": " service"
+  },
+  {
+   "t": 4.158,
+   "type": "text",
+   "d": " included"
+  },
+  {
+   "t": 4.158,
+   "type": "text",
+   "d": " in"
+  },
+  {
+   "t": 4.202,
+   "type": "text",
+   "d": " the"
+  },
+  {
+   "t": 4.202,
+   "type": "text",
+   "d": " quote"
+  },
+  {
+   "t": 4.202,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 4.241,
+   "type": "done"
+  }
+ ],
+ "finish": "stop",
+ "recorded_at": "2026-12-01T19:40:59+00:00",
+ "id": "junior-price-objection",
+ "title": "\"Too expensive\" objection",
+ "source": "recorded from Rik0411/senpai via /run_scenario"
+}

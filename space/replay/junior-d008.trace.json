@@ -1,0 +1,136 @@
+{
+ "role": "junior",
+ "question": "My deal D008 is past its expected order date. How bad is it, and what should I do next?",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "steps": [
+  {
+   "name": "score_deal_health",
+   "args": {
+    "deal_id": "D008"
+   },
+   "result": "🟡 yellow(リスク50/100): 完了予定日(2026-06-22)を過ぎても未受注／33日間接触なし(目安21日超)／直近の日報に停滞サイン「様子見」",
+   "ms": 0
+  },
+  {
+   "name": "query_spr",
+   "args": {
+    "deal_id": "D008"
+   },
+   "result": "D008 株式会社松田サービス 複合機案件（OA機器） / 担当伊藤翔 / 5_C / ¥288,000 / 完了予定2026-06-22\n直近の活動:\n  ・2026-06-07 [004_Quote] 他の優先案件が入り、今回は様子見との回答。停滞気味。\n  ・2026-05-26 [002_Daily Report] 製品の概要を説明し、関心を得た。次回は来月初旬に再訪予定で日程を仮押さえした。評価のポイントは運用負荷の軽さと実績。提案書を送付し再訪のアポを取得した。予算は確保済みで規模感も伺えた。\n  ・2026-05-24 [001_Scheduled] 担当者と仕様を確認。反応は前向き。社内検討は来週中にまとまる見込みと伺った。判断基準は価格と保守体制を重視とのこと。見積を提出し、次回打ち合わせを設定。費用感をすり合わせ、概算費用を提示した。",
+   "ms": 0
+  }
+ ],
+ "answer": "**Deal Health: 🟡 Yellow (Risk Score: 50/100)**\n\n*   **Status:** Past expected order date (2026-06-22) by 33 days.\n*   **Key Risks:** No contact for over 33 days (benchmark is 21 days); recent notes indicate the customer is \"waiting and seeing\" (*youshimi*).\n*   **Context:** The deal was stalled on 2026-06-07 because other priority projects took precedence, leading to a delay.\n\n**Recommended Next Steps:**\n\n1.  **Re-engage Immediately:** The lack of contact is the biggest red flag. Reach out to the decision-maker at **株式会社松田サービス** to break the silence.\n2.  **Address the Delay:** Acknowledge the gap in communication. Ask if their internal priorities have shifted or if they are still evaluating based on the previous quote (¥288,000).\n3.  **Check Budget/Timing:** Since the original target was late June, ask if they can close this month or if the timeline has pushed into Q4.\n4.  **Review Competitors:** Ensure no other vendors have stepped in during this 33-day gap.",
+ "latency_s": 2.2,
+ "tokens": {
+  "prompt": 4661,
+  "completion": 477
+ },
+ "trace": [
+  {
+   "t": 0.809,
+   "type": "tool_call",
+   "name": "score_deal_health",
+   "args": {
+    "deal_id": "D008"
+   }
+  },
+  {
+   "t": 0.809,
+   "type": "tool_result",
+   "i": 0
+  },
+  {
+   "t": 0.809,
+   "type": "tool_call",
+   "name": "query_spr",
+   "args": {
+    "deal_id": "D008"
+   }
+  },
+  {
+   "t": 0.809,
+   "type": "tool_result",
+   "i": 1
+  },
+  {
+   "t": 1.307,
+   "type": "text",
+   "d": "\n\n**Deal Health: 🟡 Yellow (Risk Score: 50/100"
+  },
+  {
+   "t": 1.497,
+   "type": "text",
+   "d": ")**\n\n*   **Status:** Past expected order date (2026-06-22"
+  },
+  {
+   "t": 1.497,
+   "type": "text",
+   "d": ") by 33 days.\n*   **Key Risks:** No contact for over 33 days"
+  },
+  {
+   "t": 1.498,
+   "type": "text",
+   "d": " (benchmark is 21 days); recent notes indicate the customer is \"waiting and seeing\" (*"
+  },
+  {
+   "t": 1.498,
+   "type": "text",
+   "d": "youshimi*).\n*   **Context:** The deal was stalled on 2026-"
+  },
+  {
+   "t": 1.816,
+   "type": "text",
+   "d": "06-07 because other priority projects took precedence, leading to a delay.\n\n**Recommended"
+  },
+  {
+   "t": 1.817,
+   "type": "text",
+   "d": " Next Steps:**\n\n1.  **Re-engage Immediately:** The lack of contact is the biggest"
+  },
+  {
+   "t": 1.87,
+   "type": "text",
+   "d": " red flag. Reach out to the decision-maker at **株式会社松田サービス** to break the silence"
+  },
+  {
+   "t": 1.903,
+   "type": "text",
+   "d": ".\n2.  **Address the Delay:** Acknowledge the gap in communication. Ask if their"
+  },
+  {
+   "t": 1.995,
+   "type": "text",
+   "d": " internal priorities have shifted or if they are still evaluating based on the previous quote (¥288"
+  },
+  {
+   "t": 2.033,
+   "type": "text",
+   "d": ",000).\n3.  **Check Budget/Timing:** Since the original target was late"
+  },
+  {
+   "t": 2.091,
+   "type": "text",
+   "d": " June, ask if they can close this month or if the timeline has pushed into Q4.\n4."
+  },
+  {
+   "t": 2.143,
+   "type": "text",
+   "d": "  **Review Competitors:** Ensure no other vendors have stepped in during this 33-day gap"
+  },
+  {
+   "t": 2.212,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 2.216,
+   "type": "done"
+  }
+ ],
+ "finish": "stop",
+ "recorded_at": "2026-12-01T19:41:33+00:00",
+ "id": "junior-d008",
+ "title": "My deal is past its date",
+ "source": "recorded from Rik0411/senpai via /run_scenario"
+}

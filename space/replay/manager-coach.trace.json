@@ -1,0 +1,2013 @@
+{
+ "role": "manager",
+ "question": "Give me a quick pipeline overview for the team, then tell me which rep I should coach first and on what.",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "steps": [
+  {
+   "name": "team_pipeline_overview",
+   "args": {},
+   "result": "チーム全体のパイプライン概況:\n- オープン案件: 140件 / 想定金額: ¥53,791,800\n- 健全度: 🔴66 / 🟡56 / 🟢18\n- ランク別: 2_A+:20、3_A:29、4_B:37、5_C:33、6_P:21\n- 信頼性フラグの立った案件: 129件",
+   "ms": 5
+  },
+  {
+   "name": "rep_coaching_focus",
+   "args": {},
+   "result": "コーチング優先度（要注意の多い担当順）:\n- 山田彩: 案件10 / 🔴5 / フラグ8 / 平均リスク59\n- 森田圭吾: 案件9 / 🔴5 / フラグ8 / 平均リスク52\n- 松本千尋: 案件7 / 🔴5 / フラグ6 / 平均リスク64\n- 加藤美穂: 案件10 / 🔴4 / フラグ10 / 平均リスク51\n- 清水あかね: 案件8 / 🔴4 / フラグ7 / 平均リスク57\n- 山口美月: 案件9 / 🔴4 / フラグ7 / 平均リスク50\n- 田中健太: 案件6 / 🔴4 / フラグ6 / 平均リスク52\n- 池田結衣: 案件6 / 🔴4 / フラグ6 / 平均リスク63\n- 林大地: 案件8 / 🔴3 / フラグ8 / 平均リスク42\n- 井上海斗: 案件7 / 🔴3 / フラグ6 / 平均リスク54\n- 鈴木大輔: 案件6 / 🔴3 / フラグ6 / 平均リスク56\n- 橋本悠真: 案件6 / 🔴3 / フラグ6 / 平均リスク49\n- 高橋由美: 案件7 / 🔴3 / フラグ6 / 平均リスク42\n- 石川さやか: 案件5 / 🔴3 / フラグ5 / 平均リスク57\n- 小林直樹: 案件4 / 🔴3 / フラグ4 / 平均リスク60\n- 伊藤翔: 案件4 / 🔴2 / フラグ4 / 平均リスク58\n- 木村奈々: 案件5 / 🔴2 / フラグ4 / 平均リスク44\n- 中村優子: 案件4 / 🔴2 / フラグ4 / 平均リスク52\n- 斎藤陽介: 案件5 / 🔴1 / フラグ5 / 平均リスク33\n- 渡辺さくら: 案件4 / 🔴1 / フラグ4 / 平均リスク44\n- 吉田亮: 案件3 / 🔴1 / フラグ3 / 平均リスク42\n- 佐々木拓海: 案件1 / 🔴1 / フラグ1 / 平均リスク75\n- 佐藤美咲: 案件5 / 🔴0 / フラグ5 / 平均リスク37\n- 山本健一: 案件1 / 🔴0 / フラグ0 / 平均リスク25",
+   "ms": 7
+  }
+ ],
+ "answer": "## Team Pipeline Overview\n\n- **Open Deals:** 140 | **Total Value:** ¥53.8M\n- **Health Split:** 🔴 66 (47%) / 🟡 56 (40%) / 🟢 18 (13%) — *only ~13% green is alarming*\n- **Flagged Reports:** 129 out of 140 deals (92%) are flagged/stale/optimistic\n\nThis team is heavily weighted toward at-risk deals with very low confidence in the pipeline.\n\n---\n\n## Who to Coach First\n\n**Priority #1: 松本千尋 (Matsumoto Chihiro)**\n- 7 open deals, **5 red**, 6 flagged\n- **Average risk score: 64** (highest among reps with multiple red deals)\n- She's carrying a disproportionate share of high-risk deals relative to her pipeline size. Her deals need immediate triage — determine which ones can be salvaged vs. written off.\n\n**Priority #2: 山田彩 (Yamada Ayaka)**\n- 10 open deals, **5 red**, 8 flagged\n- Average risk: 59\n- Largest portfolio with the most flagged cases. Needs help prioritizing which deals to push forward vs. drop.\n\n**Notable mention: 佐々木拓海 (Sasaki Takumi)**\n- Only 1 deal, but **risk score 75** — extremely high. Worth a quick check-in to understand if it's salvageable or needs to be closed as lost.\n\n### Concrete Next Step\nSchedule a 1-on-1 with **松本千尋** today. Pull her 5 red deals, review each one's health score and last activity, and decide together: advance, pause, or close. Then repeat with 山田彩 tomorrow.",
+ "latency_s": 9.3,
+ "tokens": {
+  "prompt": 5476,
+  "completion": 880
+ },
+ "trace": [
+  {
+   "t": 2.684,
+   "type": "tool_call",
+   "name": "team_pipeline_overview",
+   "args": {}
+  },
+  {
+   "t": 2.689,
+   "type": "tool_result",
+   "i": 0
+  },
+  {
+   "t": 2.689,
+   "type": "tool_call",
+   "name": "rep_coaching_focus",
+   "args": {}
+  },
+  {
+   "t": 2.696,
+   "type": "tool_result",
+   "i": 1
+  },
+  {
+   "t": 5.795,
+   "type": "text",
+   "d": "\n\n##"
+  },
+  {
+   "t": 5.868,
+   "type": "text",
+   "d": " Team"
+  },
+  {
+   "t": 5.868,
+   "type": "text",
+   "d": " Pipeline"
+  },
+  {
+   "t": 5.869,
+   "type": "text",
+   "d": " Overview"
+  },
+  {
+   "t": 5.869,
+   "type": "text",
+   "d": "\n\n"
+  },
+  {
+   "t": 5.869,
+   "type": "text",
+   "d": "-"
+  },
+  {
+   "t": 5.869,
+   "type": "text",
+   "d": " **"
+  },
+  {
+   "t": 5.869,
+   "type": "text",
+   "d": "Open"
+  },
+  {
+   "t": 5.899,
+   "type": "text",
+   "d": " Deals"
+  },
+  {
+   "t": 5.899,
+   "type": "text",
+   "d": ":**"
+  },
+  {
+   "t": 5.899,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 5.899,
+   "type": "text",
+   "d": "1"
+  },
+  {
+   "t": 5.899,
+   "type": "text",
+   "d": "4"
+  },
+  {
+   "t": 5.899,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 5.899,
+   "type": "text",
+   "d": " |"
+  },
+  {
+   "t": 5.939,
+   "type": "text",
+   "d": " **"
+  },
+  {
+   "t": 5.94,
+   "type": "text",
+   "d": "Total"
+  },
+  {
+   "t": 5.94,
+   "type": "text",
+   "d": " Value"
+  },
+  {
+   "t": 5.94,
+   "type": "text",
+   "d": ":**"
+  },
+  {
+   "t": 5.94,
+   "type": "text",
+   "d": " ¥"
+  },
+  {
+   "t": 5.94,
+   "type": "text",
+   "d": "5"
+  },
+  {
+   "t": 5.982,
+   "type": "text",
+   "d": "3"
+  },
+  {
+   "t": 5.982,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 5.982,
+   "type": "text",
+   "d": "8"
+  },
+  {
+   "t": 5.982,
+   "type": "text",
+   "d": "M"
+  },
+  {
+   "t": 5.982,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 5.983,
+   "type": "text",
+   "d": "-"
+  },
+  {
+   "t": 5.983,
+   "type": "text",
+   "d": " **"
+  },
+  {
+   "t": 5.983,
+   "type": "text",
+   "d": "Health"
+  },
+  {
+   "t": 5.983,
+   "type": "text",
+   "d": " Split"
+  },
+  {
+   "t": 6.04,
+   "type": "text",
+   "d": ":**"
+  },
+  {
+   "t": 6.04,
+   "type": "text",
+   "d": " 🔴"
+  },
+  {
+   "t": 6.04,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 6.04,
+   "type": "text",
+   "d": "6"
+  },
+  {
+   "t": 6.041,
+   "type": "text",
+   "d": "6"
+  },
+  {
+   "t": 6.041,
+   "type": "text",
+   "d": " ("
+  },
+  {
+   "t": 6.105,
+   "type": "text",
+   "d": "4"
+  },
+  {
+   "t": 6.105,
+   "type": "text",
+   "d": "7"
+  },
+  {
+   "t": 6.105,
+   "type": "text",
+   "d": "%)"
+  },
+  {
+   "t": 6.106,
+   "type": "text",
+   "d": " /"
+  },
+  {
+   "t": 6.106,
+   "type": "text",
+   "d": " 🟡"
+  },
+  {
+   "t": 6.106,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 6.106,
+   "type": "text",
+   "d": "5"
+  },
+  {
+   "t": 6.106,
+   "type": "text",
+   "d": "6"
+  },
+  {
+   "t": 6.106,
+   "type": "text",
+   "d": " ("
+  },
+  {
+   "t": 6.107,
+   "type": "text",
+   "d": "4"
+  },
+  {
+   "t": 6.107,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 6.161,
+   "type": "text",
+   "d": "%)"
+  },
+  {
+   "t": 6.161,
+   "type": "text",
+   "d": " /"
+  },
+  {
+   "t": 6.161,
+   "type": "text",
+   "d": " 🟢"
+  },
+  {
+   "t": 6.161,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 6.161,
+   "type": "text",
+   "d": "1"
+  },
+  {
+   "t": 6.161,
+   "type": "text",
+   "d": "8"
+  },
+  {
+   "t": 6.162,
+   "type": "text",
+   "d": " ("
+  },
+  {
+   "t": 6.162,
+   "type": "text",
+   "d": "1"
+  },
+  {
+   "t": 6.162,
+   "type": "text",
+   "d": "3"
+  },
+  {
+   "t": 6.227,
+   "type": "text",
+   "d": "%)"
+  },
+  {
+   "t": 6.228,
+   "type": "text",
+   "d": " —"
+  },
+  {
+   "t": 6.228,
+   "type": "text",
+   "d": " *"
+  },
+  {
+   "t": 6.228,
+   "type": "text",
+   "d": "only"
+  },
+  {
+   "t": 6.228,
+   "type": "text",
+   "d": " ~"
+  },
+  {
+   "t": 6.228,
+   "type": "text",
+   "d": "1"
+  },
+  {
+   "t": 6.313,
+   "type": "text",
+   "d": "3"
+  },
+  {
+   "t": 6.313,
+   "type": "text",
+   "d": "%"
+  },
+  {
+   "t": 6.313,
+   "type": "text",
+   "d": " green"
+  },
+  {
+   "t": 6.313,
+   "type": "text",
+   "d": " is"
+  },
+  {
+   "t": 6.313,
+   "type": "text",
+   "d": " alarming"
+  },
+  {
+   "t": 6.313,
+   "type": "text",
+   "d": "*"
+  },
+  {
+   "t": 6.314,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 6.314,
+   "type": "text",
+   "d": "-"
+  },
+  {
+   "t": 6.314,
+   "type": "text",
+   "d": " **"
+  },
+  {
+   "t": 6.314,
+   "type": "text",
+   "d": "Flag"
+  },
+  {
+   "t": 6.314,
+   "type": "text",
+   "d": "ged"
+  },
+  {
+   "t": 6.314,
+   "type": "text",
+   "d": " Reports"
+  },
+  {
+   "t": 6.352,
+   "type": "text",
+   "d": ":**"
+  },
+  {
+   "t": 6.353,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 6.353,
+   "type": "text",
+   "d": "1"
+  },
+  {
+   "t": 6.353,
+   "type": "text",
+   "d": "2"
+  },
+  {
+   "t": 6.353,
+   "type": "text",
+   "d": "9"
+  },
+  {
+   "t": 6.353,
+   "type": "text",
+   "d": " out"
+  },
+  {
+   "t": 6.353,
+   "type": "text",
+   "d": " of"
+  },
+  {
+   "t": 6.375,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 6.376,
+   "type": "text",
+   "d": "1"
+  },
+  {
+   "t": 6.376,
+   "type": "text",
+   "d": "4"
+  },
+  {
+   "t": 6.376,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 6.376,
+   "type": "text",
+   "d": " deals"
+  },
+  {
+   "t": 6.376,
+   "type": "text",
+   "d": " ("
+  },
+  {
+   "t": 6.433,
+   "type": "text",
+   "d": "9"
+  },
+  {
+   "t": 6.434,
+   "type": "text",
+   "d": "2"
+  },
+  {
+   "t": 6.434,
+   "type": "text",
+   "d": "%)"
+  },
+  {
+   "t": 6.434,
+   "type": "text",
+   "d": " are"
+  },
+  {
+   "t": 6.434,
+   "type": "text",
+   "d": " flagged"
+  },
+  {
+   "t": 6.434,
+   "type": "text",
+   "d": "/st"
+  },
+  {
+   "t": 6.494,
+   "type": "text",
+   "d": "ale"
+  },
+  {
+   "t": 6.495,
+   "type": "text",
+   "d": "/"
+  },
+  {
+   "t": 6.495,
+   "type": "text",
+   "d": "optim"
+  },
+  {
+   "t": 6.495,
+   "type": "text",
+   "d": "istic"
+  },
+  {
+   "t": 6.495,
+   "type": "text",
+   "d": "\n\n"
+  },
+  {
+   "t": 6.495,
+   "type": "text",
+   "d": "This"
+  },
+  {
+   "t": 6.595,
+   "type": "text",
+   "d": " team"
+  },
+  {
+   "t": 6.596,
+   "type": "text",
+   "d": " is"
+  },
+  {
+   "t": 6.596,
+   "type": "text",
+   "d": " heavily"
+  },
+  {
+   "t": 6.596,
+   "type": "text",
+   "d": " weighted"
+  },
+  {
+   "t": 6.596,
+   "type": "text",
+   "d": " toward"
+  },
+  {
+   "t": 6.596,
+   "type": "text",
+   "d": " at"
+  },
+  {
+   "t": 6.686,
+   "type": "text",
+   "d": "-risk"
+  },
+  {
+   "t": 6.686,
+   "type": "text",
+   "d": " deals"
+  },
+  {
+   "t": 6.687,
+   "type": "text",
+   "d": " with"
+  },
+  {
+   "t": 6.687,
+   "type": "text",
+   "d": " very"
+  },
+  {
+   "t": 6.687,
+   "type": "text",
+   "d": " low"
+  },
+  {
+   "t": 6.687,
+   "type": "text",
+   "d": " confidence"
+  },
+  {
+   "t": 6.721,
+   "type": "text",
+   "d": " in"
+  },
+  {
+   "t": 6.721,
+   "type": "text",
+   "d": " the"
+  },
+  {
+   "t": 6.722,
+   "type": "text",
+   "d": " pipeline"
+  },
+  {
+   "t": 6.722,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 6.722,
+   "type": "text",
+   "d": "\n\n"
+  },
+  {
+   "t": 6.722,
+   "type": "text",
+   "d": "---"
+  },
+  {
+   "t": 6.788,
+   "type": "text",
+   "d": "\n\n"
+  },
+  {
+   "t": 6.789,
+   "type": "text",
+   "d": "##"
+  },
+  {
+   "t": 6.789,
+   "type": "text",
+   "d": " Who"
+  },
+  {
+   "t": 6.789,
+   "type": "text",
+   "d": " to"
+  },
+  {
+   "t": 6.789,
+   "type": "text",
+   "d": " Coach"
+  },
+  {
+   "t": 6.789,
+   "type": "text",
+   "d": " First"
+  },
+  {
+   "t": 6.789,
+   "type": "text",
+   "d": "\n\n"
+  },
+  {
+   "t": 6.79,
+   "type": "text",
+   "d": "**"
+  },
+  {
+   "t": 6.79,
+   "type": "text",
+   "d": "Priority"
+  },
+  {
+   "t": 6.827,
+   "type": "text",
+   "d": " #"
+  },
+  {
+   "t": 6.827,
+   "type": "text",
+   "d": "1"
+  },
+  {
+   "t": 6.828,
+   "type": "text",
+   "d": ":"
+  },
+  {
+   "t": 6.828,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 6.828,
+   "type": "text",
+   "d": "松"
+  },
+  {
+   "t": 6.828,
+   "type": "text",
+   "d": "本"
+  },
+  {
+   "t": 6.828,
+   "type": "text",
+   "d": "千"
+  },
+  {
+   "t": 6.829,
+   "type": "text",
+   "d": "尋"
+  },
+  {
+   "t": 6.829,
+   "type": "text",
+   "d": " ("
+  },
+  {
+   "t": 6.829,
+   "type": "text",
+   "d": "Mat"
+  },
+  {
+   "t": 6.829,
+   "type": "text",
+   "d": "sum"
+  },
+  {
+   "t": 6.829,
+   "type": "text",
+   "d": "oto"
+  },
+  {
+   "t": 6.829,
+   "type": "text",
+   "d": " Chi"
+  },
+  {
+   "t": 6.83,
+   "type": "text",
+   "d": "hiro"
+  },
+  {
+   "t": 6.89,
+   "type": "text",
+   "d": ")**"
+  },
+  {
+   "t": 6.89,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 6.89,
+   "type": "text",
+   "d": "-"
+  },
+  {
+   "t": 6.891,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 6.891,
+   "type": "text",
+   "d": "7"
+  },
+  {
+   "t": 6.891,
+   "type": "text",
+   "d": " open"
+  },
+  {
+   "t": 6.932,
+   "type": "text",
+   "d": " deals"
+  },
+  {
+   "t": 6.932,
+   "type": "text",
+   "d": ","
+  },
+  {
+   "t": 6.932,
+   "type": "text",
+   "d": " **"
+  },
+  {
+   "t": 6.932,
+   "type": "text",
+   "d": "5"
+  },
+  {
+   "t": 6.932,
+   "type": "text",
+   "d": " red"
+  },
+  {
+   "t": 6.933,
+   "type": "text",
+   "d": "**,"
+  },
+  {
+   "t": 6.933,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 6.933,
+   "type": "text",
+   "d": "6"
+  },
+  {
+   "t": 6.933,
+   "type": "text",
+   "d": " flagged"
+  },
+  {
+   "t": 6.933,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 6.993,
+   "type": "text",
+   "d": "-"
+  },
+  {
+   "t": 6.993,
+   "type": "text",
+   "d": " **"
+  },
+  {
+   "t": 6.993,
+   "type": "text",
+   "d": "Average"
+  },
+  {
+   "t": 6.993,
+   "type": "text",
+   "d": " risk"
+  },
+  {
+   "t": 6.993,
+   "type": "text",
+   "d": " score"
+  },
+  {
+   "t": 6.993,
+   "type": "text",
+   "d": ":"
+  },
+  {
+   "t": 6.993,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 7.05,
+   "type": "text",
+   "d": "6"
+  },
+  {
+   "t": 7.05,
+   "type": "text",
+   "d": "4"
+  },
+  {
+   "t": 7.05,
+   "type": "text",
+   "d": "**"
+  },
+  {
+   "t": 7.05,
+   "type": "text",
+   "d": " ("
+  },
+  {
+   "t": 7.05,
+   "type": "text",
+   "d": "highest"
+  },
+  {
+   "t": 7.051,
+   "type": "text",
+   "d": " among"
+  },
+  {
+   "t": 7.051,
+   "type": "text",
+   "d": " reps"
+  },
+  {
+   "t": 7.072,
+   "type": "text",
+   "d": " with"
+  },
+  {
+   "t": 7.073,
+   "type": "text",
+   "d": " multiple"
+  },
+  {
+   "t": 7.073,
+   "type": "text",
+   "d": " red"
+  },
+  {
+   "t": 7.073,
+   "type": "text",
+   "d": " deals"
+  },
+  {
+   "t": 7.073,
+   "type": "text",
+   "d": ")"
+  },
+  {
+   "t": 7.073,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 7.073,
+   "type": "text",
+   "d": "-"
+  },
+  {
+   "t": 7.074,
+   "type": "text",
+   "d": " She"
+  },
+  {
+   "t": 7.272,
+   "type": "text",
+   "d": "'s"
+  },
+  {
+   "t": 7.272,
+   "type": "text",
+   "d": " carrying"
+  },
+  {
+   "t": 7.273,
+   "type": "text",
+   "d": " a"
+  },
+  {
+   "t": 7.273,
+   "type": "text",
+   "d": " disproportionate"
+  },
+  {
+   "t": 7.273,
+   "type": "text",
+   "d": " share"
+  },
+  {
+   "t": 7.273,
+   "type": "text",
+   "d": " of"
+  },
+  {
+   "t": 7.313,
+   "type": "text",
+   "d": " high"
+  },
+  {
+   "t": 7.313,
+   "type": "text",
+   "d": "-risk"
+  },
+  {
+   "t": 7.313,
+   "type": "text",
+   "d": " deals"
+  },
+  {
+   "t": 7.313,
+   "type": "text",
+   "d": " relative"
+  },
+  {
+   "t": 7.313,
+   "type": "text",
+   "d": " to"
+  },
+  {
+   "t": 7.313,
+   "type": "text",
+   "d": " her"
+  },
+  {
+   "t": 7.313,
+   "type": "text",
+   "d": " pipeline"
+  },
+  {
+   "t": 7.398,
+   "type": "text",
+   "d": " size"
+  },
+  {
+   "t": 7.398,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 7.398,
+   "type": "text",
+   "d": " Her"
+  },
+  {
+   "t": 7.399,
+   "type": "text",
+   "d": " deals"
+  },
+  {
+   "t": 7.399,
+   "type": "text",
+   "d": " need"
+  },
+  {
+   "t": 7.399,
+   "type": "text",
+   "d": " immediate"
+  },
+  {
+   "t": 7.515,
+   "type": "text",
+   "d": " tri"
+  },
+  {
+   "t": 7.515,
+   "type": "text",
+   "d": "age"
+  },
+  {
+   "t": 7.516,
+   "type": "text",
+   "d": " —"
+  },
+  {
+   "t": 7.516,
+   "type": "text",
+   "d": " determine"
+  },
+  {
+   "t": 7.516,
+   "type": "text",
+   "d": " which"
+  },
+  {
+   "t": 7.516,
+   "type": "text",
+   "d": " ones"
+  },
+  {
+   "t": 7.617,
+   "type": "text",
+   "d": " can"
+  },
+  {
+   "t": 7.617,
+   "type": "text",
+   "d": " be"
+  },
+  {
+   "t": 7.617,
+   "type": "text",
+   "d": " salv"
+  },
+  {
+   "t": 7.617,
+   "type": "text",
+   "d": "aged"
+  },
+  {
+   "t": 7.618,
+   "type": "text",
+   "d": " vs"
+  },
+  {
+   "t": 7.618,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 7.618,
+   "type": "text",
+   "d": " written"
+  },
+  {
+   "t": 7.681,
+   "type": "text",
+   "d": " off"
+  },
+  {
+   "t": 7.681,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 7.681,
+   "type": "text",
+   "d": "\n\n"
+  },
+  {
+   "t": 7.681,
+   "type": "text",
+   "d": "**"
+  },
+  {
+   "t": 7.681,
+   "type": "text",
+   "d": "Priority"
+  },
+  {
+   "t": 7.682,
+   "type": "text",
+   "d": " #"
+  },
+  {
+   "t": 7.682,
+   "type": "text",
+   "d": "2"
+  },
+  {
+   "t": 7.682,
+   "type": "text",
+   "d": ":"
+  },
+  {
+   "t": 7.682,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 7.682,
+   "type": "text",
+   "d": "山"
+  },
+  {
+   "t": 7.682,
+   "type": "text",
+   "d": "田"
+  },
+  {
+   "t": 7.683,
+   "type": "text",
+   "d": "彩"
+  },
+  {
+   "t": 7.683,
+   "type": "text",
+   "d": " ("
+  },
+  {
+   "t": 7.683,
+   "type": "text",
+   "d": "Y"
+  },
+  {
+   "t": 7.683,
+   "type": "text",
+   "d": "am"
+  },
+  {
+   "t": 7.703,
+   "type": "text",
+   "d": "ada"
+  },
+  {
+   "t": 7.704,
+   "type": "text",
+   "d": " Ay"
+  },
+  {
+   "t": 7.704,
+   "type": "text",
+   "d": "aka"
+  },
+  {
+   "t": 7.704,
+   "type": "text",
+   "d": ")**"
+  },
+  {
+   "t": 7.704,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 7.704,
+   "type": "text",
+   "d": "-"
+  },
+  {
+   "t": 7.705,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 7.705,
+   "type": "text",
+   "d": "1"
+  },
+  {
+   "t": 7.705,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 7.705,
+   "type": "text",
+   "d": " open"
+  },
+  {
+   "t": 7.705,
+   "type": "text",
+   "d": " deals"
+  },
+  {
+   "t": 7.706,
+   "type": "text",
+   "d": ","
+  },
+  {
+   "t": 7.706,
+   "type": "text",
+   "d": " **"
+  },
+  {
+   "t": 7.706,
+   "type": "text",
+   "d": "5"
+  },
+  {
+   "t": 7.706,
+   "type": "text",
+   "d": " red"
+  },
+  {
+   "t": 7.706,
+   "type": "text",
+   "d": "**,"
+  },
+  {
+   "t": 7.742,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 7.742,
+   "type": "text",
+   "d": "8"
+  },
+  {
+   "t": 7.742,
+   "type": "text",
+   "d": " flagged"
+  },
+  {
+   "t": 7.743,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 7.743,
+   "type": "text",
+   "d": "-"
+  },
+  {
+   "t": 7.743,
+   "type": "text",
+   "d": " Average"
+  },
+  {
+   "t": 7.786,
+   "type": "text",
+   "d": " risk"
+  },
+  {
+   "t": 7.786,
+   "type": "text",
+   "d": ":"
+  },
+  {
+   "t": 7.786,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 7.786,
+   "type": "text",
+   "d": "5"
+  },
+  {
+   "t": 7.786,
+   "type": "text",
+   "d": "9"
+  },
+  {
+   "t": 7.787,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 7.787,
+   "type": "text",
+   "d": "-"
+  },
+  {
+   "t": 7.787,
+   "type": "text",
+   "d": " Largest"
+  },
+  {
+   "t": 7.93,
+   "type": "text",
+   "d": " portfolio"
+  },
+  {
+   "t": 7.93,
+   "type": "text",
+   "d": " with"
+  },
+  {
+   "t": 7.93,
+   "type": "text",
+   "d": " the"
+  },
+  {
+   "t": 7.93,
+   "type": "text",
+   "d": " most"
+  },
+  {
+   "t": 7.931,
+   "type": "text",
+   "d": " flagged"
+  },
+  {
+   "t": 7.931,
+   "type": "text",
+   "d": " cases"
+  },
+  {
+   "t": 8.031,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 8.032,
+   "type": "text",
+   "d": " Needs"
+  },
+  {
+   "t": 8.032,
+   "type": "text",
+   "d": " help"
+  },
+  {
+   "t": 8.032,
+   "type": "text",
+   "d": " priorit"
+  },
+  {
+   "t": 8.032,
+   "type": "text",
+   "d": "izing"
+  },
+  {
+   "t": 8.032,
+   "type": "text",
+   "d": " which"
+  },
+  {
+   "t": 8.163,
+   "type": "text",
+   "d": " deals"
+  },
+  {
+   "t": 8.163,
+   "type": "text",
+   "d": " to"
+  },
+  {
+   "t": 8.163,
+   "type": "text",
+   "d": " push"
+  },
+  {
+   "t": 8.164,
+   "type": "text",
+   "d": " forward"
+  },
+  {
+   "t": 8.164,
+   "type": "text",
+   "d": " vs"
+  },
+  {
+   "t": 8.164,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 8.164,
+   "type": "text",
+   "d": " drop"
+  },
+  {
+   "t": 8.214,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 8.214,
+   "type": "text",
+   "d": "\n\n"
+  },
+  {
+   "t": 8.214,
+   "type": "text",
+   "d": "**"
+  },
+  {
+   "t": 8.215,
+   "type": "text",
+   "d": "Not"
+  },
+  {
+   "t": 8.215,
+   "type": "text",
+   "d": "able"
+  },
+  {
+   "t": 8.215,
+   "type": "text",
+   "d": " mention"
+  },
+  {
+   "t": 8.299,
+   "type": "text",
+   "d": ":"
+  },
+  {
+   "t": 8.299,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 8.299,
+   "type": "text",
+   "d": "佐"
+  },
+  {
+   "t": 8.299,
+   "type": "text",
+   "d": "々"
+  },
+  {
+   "t": 8.299,
+   "type": "text",
+   "d": "木"
+  },
+  {
+   "t": 8.3,
+   "type": "text",
+   "d": "拓"
+  },
+  {
+   "t": 8.3,
+   "type": "text",
+   "d": "海"
+  },
+  {
+   "t": 8.3,
+   "type": "text",
+   "d": " ("
+  },
+  {
+   "t": 8.3,
+   "type": "text",
+   "d": "S"
+  },
+  {
+   "t": 8.3,
+   "type": "text",
+   "d": "asaki"
+  },
+  {
+   "t": 8.3,
+   "type": "text",
+   "d": " Tak"
+  },
+  {
+   "t": 8.301,
+   "type": "text",
+   "d": "umi"
+  },
+  {
+   "t": 8.301,
+   "type": "text",
+   "d": ")**"
+  },
+  {
+   "t": 8.301,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 8.301,
+   "type": "text",
+   "d": "-"
+  },
+  {
+   "t": 8.302,
+   "type": "text",
+   "d": " Only"
+  },
+  {
+   "t": 8.318,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 8.318,
+   "type": "text",
+   "d": "1"
+  },
+  {
+   "t": 8.318,
+   "type": "text",
+   "d": " deal"
+  },
+  {
+   "t": 8.318,
+   "type": "text",
+   "d": ","
+  },
+  {
+   "t": 8.319,
+   "type": "text",
+   "d": " but"
+  },
+  {
+   "t": 8.319,
+   "type": "text",
+   "d": " **"
+  },
+  {
+   "t": 8.382,
+   "type": "text",
+   "d": "risk"
+  },
+  {
+   "t": 8.382,
+   "type": "text",
+   "d": " score"
+  },
+  {
+   "t": 8.382,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 8.382,
+   "type": "text",
+   "d": "7"
+  },
+  {
+   "t": 8.382,
+   "type": "text",
+   "d": "5"
+  },
+  {
+   "t": 8.382,
+   "type": "text",
+   "d": "**"
+  },
+  {
+   "t": 8.383,
+   "type": "text",
+   "d": " —"
+  },
+  {
+   "t": 8.383,
+   "type": "text",
+   "d": " extremely"
+  },
+  {
+   "t": 8.42,
+   "type": "text",
+   "d": " high"
+  },
+  {
+   "t": 8.42,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 8.42,
+   "type": "text",
+   "d": " Worth"
+  },
+  {
+   "t": 8.42,
+   "type": "text",
+   "d": " a"
+  },
+  {
+   "t": 8.42,
+   "type": "text",
+   "d": " quick"
+  },
+  {
+   "t": 8.42,
+   "type": "text",
+   "d": " check"
+  },
+  {
+   "t": 8.525,
+   "type": "text",
+   "d": "-in"
+  },
+  {
+   "t": 8.526,
+   "type": "text",
+   "d": " to"
+  },
+  {
+   "t": 8.526,
+   "type": "text",
+   "d": " understand"
+  },
+  {
+   "t": 8.526,
+   "type": "text",
+   "d": " if"
+  },
+  {
+   "t": 8.526,
+   "type": "text",
+   "d": " it"
+  },
+  {
+   "t": 8.526,
+   "type": "text",
+   "d": "'s"
+  },
+  {
+   "t": 8.527,
+   "type": "text",
+   "d": " salvage"
+  },
+  {
+   "t": 8.63,
+   "type": "text",
+   "d": "able"
+  },
+  {
+   "t": 8.63,
+   "type": "text",
+   "d": " or"
+  },
+  {
+   "t": 8.63,
+   "type": "text",
+   "d": " needs"
+  },
+  {
+   "t": 8.63,
+   "type": "text",
+   "d": " to"
+  },
+  {
+   "t": 8.63,
+   "type": "text",
+   "d": " be"
+  },
+  {
+   "t": 8.63,
+   "type": "text",
+   "d": " closed"
+  },
+  {
+   "t": 8.631,
+   "type": "text",
+   "d": " as"
+  },
+  {
+   "t": 8.694,
+   "type": "text",
+   "d": " lost"
+  },
+  {
+   "t": 8.694,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 8.694,
+   "type": "text",
+   "d": "\n\n"
+  },
+  {
+   "t": 8.694,
+   "type": "text",
+   "d": "###"
+  },
+  {
+   "t": 8.694,
+   "type": "text",
+   "d": " Concrete"
+  },
+  {
+   "t": 8.694,
+   "type": "text",
+   "d": " Next"
+  },
+  {
+   "t": 8.753,
+   "type": "text",
+   "d": " Step"
+  },
+  {
+   "t": 8.753,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 8.753,
+   "type": "text",
+   "d": "Schedule"
+  },
+  {
+   "t": 8.754,
+   "type": "text",
+   "d": " a"
+  },
+  {
+   "t": 8.754,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 8.754,
+   "type": "text",
+   "d": "1"
+  },
+  {
+   "t": 8.754,
+   "type": "text",
+   "d": "-on"
+  },
+  {
+   "t": 8.83,
+   "type": "text",
+   "d": "-"
+  },
+  {
+   "t": 8.83,
+   "type": "text",
+   "d": "1"
+  },
+  {
+   "t": 8.831,
+   "type": "text",
+   "d": " with"
+  },
+  {
+   "t": 8.831,
+   "type": "text",
+   "d": " **"
+  },
+  {
+   "t": 8.831,
+   "type": "text",
+   "d": "松"
+  },
+  {
+   "t": 8.831,
+   "type": "text",
+   "d": "本"
+  },
+  {
+   "t": 8.831,
+   "type": "text",
+   "d": "千"
+  },
+  {
+   "t": 8.831,
+   "type": "text",
+   "d": "尋"
+  },
+  {
+   "t": 8.873,
+   "type": "text",
+   "d": "**"
+  },
+  {
+   "t": 8.873,
+   "type": "text",
+   "d": " today"
+  },
+  {
+   "t": 8.873,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 8.874,
+   "type": "text",
+   "d": " Pull"
+  },
+  {
+   "t": 8.875,
+   "type": "text",
+   "d": " her"
+  },
+  {
+   "t": 8.875,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 8.875,
+   "type": "text",
+   "d": "5"
+  },
+  {
+   "t": 8.875,
+   "type": "text",
+   "d": " red"
+  },
+  {
+   "t": 8.875,
+   "type": "text",
+   "d": " deals"
+  },
+  {
+   "t": 8.875,
+   "type": "text",
+   "d": ","
+  },
+  {
+   "t": 8.876,
+   "type": "text",
+   "d": " review"
+  },
+  {
+   "t": 8.942,
+   "type": "text",
+   "d": " each"
+  },
+  {
+   "t": 8.942,
+   "type": "text",
+   "d": " one"
+  },
+  {
+   "t": 8.942,
+   "type": "text",
+   "d": "'s"
+  },
+  {
+   "t": 8.942,
+   "type": "text",
+   "d": " health"
+  },
+  {
+   "t": 8.942,
+   "type": "text",
+   "d": " score"
+  },
+  {
+   "t": 8.943,
+   "type": "text",
+   "d": " and"
+  },
+  {
+   "t": 9.029,
+   "type": "text",
+   "d": " last"
+  },
+  {
+   "t": 9.03,
+   "type": "text",
+   "d": " activity"
+  },
+  {
+   "t": 9.03,
+   "type": "text",
+   "d": ","
+  },
+  {
+   "t": 9.03,
+   "type": "text",
+   "d": " and"
+  },
+  {
+   "t": 9.03,
+   "type": "text",
+   "d": " decide"
+  },
+  {
+   "t": 9.03,
+   "type": "text",
+   "d": " together"
+  },
+  {
+   "t": 9.153,
+   "type": "text",
+   "d": ":"
+  },
+  {
+   "t": 9.154,
+   "type": "text",
+   "d": " advance"
+  },
+  {
+   "t": 9.154,
+   "type": "text",
+   "d": ","
+  },
+  {
+   "t": 9.154,
+   "type": "text",
+   "d": " pause"
+  },
+  {
+   "t": 9.154,
+   "type": "text",
+   "d": ","
+  },
+  {
+   "t": 9.154,
+   "type": "text",
+   "d": " or"
+  },
+  {
+   "t": 9.154,
+   "type": "text",
+   "d": " close"
+  },
+  {
+   "t": 9.155,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 9.155,
+   "type": "text",
+   "d": " Then"
+  },
+  {
+   "t": 9.19,
+   "type": "text",
+   "d": " repeat"
+  },
+  {
+   "t": 9.19,
+   "type": "text",
+   "d": " with"
+  },
+  {
+   "t": 9.19,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 9.19,
+   "type": "text",
+   "d": "山"
+  },
+  {
+   "t": 9.19,
+   "type": "text",
+   "d": "田"
+  },
+  {
+   "t": 9.191,
+   "type": "text",
+   "d": "彩"
+  },
+  {
+   "t": 9.191,
+   "type": "text",
+   "d": " tomorrow"
+  },
+  {
+   "t": 9.267,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 9.273,
+   "type": "done"
+  }
+ ],
+ "finish": "stop",
+ "recorded_at": "2026-12-01T19:35:39+00:00",
+ "id": "manager-coach",
+ "title": "Where should I coach?",
+ "source": "recorded from Rik0411/senpai via /run_scenario"
+}

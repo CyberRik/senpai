@@ -1,0 +1,2676 @@
+{
+ "role": "manager",
+ "question": "Check deal D088 and draft a polite follow-up message to the client to restart the conversation. Explain the deal status and the draft to me in English.",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "steps": [
+  {
+   "name": "query_spr",
+   "args": {
+    "deal_id": "D088"
+   },
+   "result": "D088 有限会社ニュー建設 タワーサーバー案件（サーバー） / 担当中村優子 / 2_A+ / ¥1,900,000 / 完了予定2026-07-02\n直近の活動:\n  ・2026-05-28 [004_Quote] 「時期を見て」改めて相談したいとの回答。動きが鈍い。\n  ・2026-05-20 [001_Scheduled] 担当者と仕様を確認。反応は前向き。導入時期は月末までに決めたい意向。見積を提出し、次回打ち合わせを設定。費用感をすり合わせ、概算費用を提示した。他社と価格を比較中とのこと。保守体制で差別化を説明した。\n  ・2026-05-12 [002_Daily Report] 担当者と仕様を確認。反応は前向き。次回は来月初旬に再訪予定で日程を仮押さえした。見積を提出し、次回打ち合わせを設定。他社と価格を比較中とのこと。保守体制で差別化を説明した。",
+   "ms": 0
+  },
+  {
+   "name": "score_deal_health",
+   "args": {
+    "deal_id": "D088"
+   },
+   "result": "🔴 red(リスク100/100): 43日間接触なし(目安7日の2倍超)／2_A+に46日滞留(目安21日)／完了予定日(2026-07-02)を過ぎても未受注",
+   "ms": 0
+  },
+  {
+   "name": "draft_message",
+   "args": {
+    "to": "有限会社ニュー建設 担当者様",
+    "about": "Tower server deal D088 follow-up",
+    "purpose": "進捗確認"
+   },
+   "result": "【メッセージ下書き（送信はされません・編集してください）】\n有限会社ニュー建設 担当者様 様\n\nお疲れさまです。Tower server deal D088 follow-up の件、現状を共有いただけますか。\n次回の意思決定事項と完了予定日のすり合わせができればと思います。\nよろしくお願いいたします。",
+   "ms": 0
+  }
+ ],
+ "answer": "## Deal D088 Status\n\n**有限会社ニュー建設** — Tower Server Deal (¥1,900,000)\n\n- **Owner:** 中村優子 (Nakamura Yuko)\n- **Stage:** 2_A+ (stuck for 46 days; benchmark is 21 days)\n- **Expected Close:** 2026-07-02 — **passed without winning**\n- **Health Score:** 🔴 **Red — Risk 100/100**\n  - 43 days since last contact (benchmark: 7 days)\n  - Last activity (2026-05-28): Client said \"時期を見て\" (let's talk again later) and is comparing prices with competitors\n  - Deal has been stagnant since mid-May\n\nThis deal is in serious trouble — it's overdue, stalled at a mid-stage, and the client has gone silent after price-shopping.\n\n---\n\n## Draft Follow-Up Message\n\nHere's a more polished, client-facing Japanese draft to restart the conversation:\n\n```\n有限会社ニュー建設 担当者様\n\nお疲れさまです。[Rep Name]です。\n\nこの度はタワーサーバーのご検討、誠にありがとうございます。\n以前お見積りをお送りしてからしばらく経ちましたが、\n現在のご状況はいかがでしょうか。\n\nご予算面や導入時期について、何かご不明な点や\nご相談したいことがございましたら、いつでもお気軽にお知らせください。\n保守体制やサポート内容についても、改めてご説明させていただければと存じます。\n\nお忙しいところ恐れ入りますが、\nご都合の良いタイミングで少しお話しできれば幸いです。\n\n何卒よろしくお願い申し上げます。\n```\n\n**English translation of the draft:**\n\n> Dear [Client Name],\n> \n> Thank you for considering our tower server solution. It's been a while since we sent the quote — how are things progressing on your end?\n> \n> If you have any questions about budget, implementation timing, or anything else, please don't hesitate to reach out. I'd also be happy to re-explain our maintenance and support offerings.\n> \n> I understand you're busy, but I'd appreciate the opportunity to chat at a time convenient for you.\n> \n> Best regards,\n> [Rep Name]\n\n---\n\n## Recommended Next Step\n\n**Have 中村優子 send this message today** and set a calendar reminder to follow up by phone in 3 business days if there's no response. If the client remains unresponsive, consider escalating to a discount or value-add offer to re-engage them before the quarter ends.",
+ "latency_s": 29.3,
+ "tokens": {
+  "prompt": 10562,
+  "completion": 1128
+ },
+ "trace": [
+  {
+   "t": 7.198,
+   "type": "tool_call",
+   "name": "query_spr",
+   "args": {
+    "deal_id": "D088"
+   }
+  },
+  {
+   "t": 7.199,
+   "type": "tool_result",
+   "i": 0
+  },
+  {
+   "t": 8.384,
+   "type": "tool_call",
+   "name": "score_deal_health",
+   "args": {
+    "deal_id": "D088"
+   }
+  },
+  {
+   "t": 8.385,
+   "type": "tool_result",
+   "i": 1
+  },
+  {
+   "t": 10.337,
+   "type": "tool_call",
+   "name": "draft_message",
+   "args": {
+    "to": "有限会社ニュー建設 担当者様",
+    "about": "Tower server deal D088 follow-up",
+    "purpose": "進捗確認"
+   }
+  },
+  {
+   "t": 10.337,
+   "type": "tool_result",
+   "i": 2
+  },
+  {
+   "t": 16.546,
+   "type": "text",
+   "d": "\n\n##"
+  },
+  {
+   "t": 16.59,
+   "type": "text",
+   "d": " Deal"
+  },
+  {
+   "t": 16.59,
+   "type": "text",
+   "d": " D"
+  },
+  {
+   "t": 16.59,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 16.637,
+   "type": "text",
+   "d": "8"
+  },
+  {
+   "t": 16.637,
+   "type": "text",
+   "d": "8"
+  },
+  {
+   "t": 16.638,
+   "type": "text",
+   "d": " Status"
+  },
+  {
+   "t": 16.689,
+   "type": "text",
+   "d": "\n\n"
+  },
+  {
+   "t": 16.689,
+   "type": "text",
+   "d": "**"
+  },
+  {
+   "t": 16.69,
+   "type": "text",
+   "d": "有限"
+  },
+  {
+   "t": 16.735,
+   "type": "text",
+   "d": "会社"
+  },
+  {
+   "t": 16.735,
+   "type": "text",
+   "d": "ニュー"
+  },
+  {
+   "t": 16.735,
+   "type": "text",
+   "d": "建設"
+  },
+  {
+   "t": 16.783,
+   "type": "text",
+   "d": "**"
+  },
+  {
+   "t": 16.783,
+   "type": "text",
+   "d": " —"
+  },
+  {
+   "t": 16.783,
+   "type": "text",
+   "d": " Tower"
+  },
+  {
+   "t": 16.9,
+   "type": "text",
+   "d": " Server"
+  },
+  {
+   "t": 16.9,
+   "type": "text",
+   "d": " Deal (¥1,"
+  },
+  {
+   "t": 16.901,
+   "type": "text",
+   "d": "9"
+  },
+  {
+   "t": 16.945,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 16.945,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 16.945,
+   "type": "text",
+   "d": ","
+  },
+  {
+   "t": 16.994,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 16.994,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 16.994,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 17.042,
+   "type": "text",
+   "d": ")"
+  },
+  {
+   "t": 17.042,
+   "type": "text",
+   "d": "\n\n"
+  },
+  {
+   "t": 17.042,
+   "type": "text",
+   "d": "-"
+  },
+  {
+   "t": 17.089,
+   "type": "text",
+   "d": " **"
+  },
+  {
+   "t": 17.09,
+   "type": "text",
+   "d": "Owner"
+  },
+  {
+   "t": 17.091,
+   "type": "text",
+   "d": ":**"
+  },
+  {
+   "t": 17.135,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 17.136,
+   "type": "text",
+   "d": "中"
+  },
+  {
+   "t": 17.136,
+   "type": "text",
+   "d": "村"
+  },
+  {
+   "t": 17.184,
+   "type": "text",
+   "d": "優"
+  },
+  {
+   "t": 17.184,
+   "type": "text",
+   "d": "子"
+  },
+  {
+   "t": 17.184,
+   "type": "text",
+   "d": " ("
+  },
+  {
+   "t": 17.233,
+   "type": "text",
+   "d": "N"
+  },
+  {
+   "t": 17.233,
+   "type": "text",
+   "d": "ak"
+  },
+  {
+   "t": 17.234,
+   "type": "text",
+   "d": "amura"
+  },
+  {
+   "t": 17.284,
+   "type": "text",
+   "d": " Y"
+  },
+  {
+   "t": 17.284,
+   "type": "text",
+   "d": "uko"
+  },
+  {
+   "t": 17.284,
+   "type": "text",
+   "d": ")"
+  },
+  {
+   "t": 17.335,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 17.335,
+   "type": "text",
+   "d": "-"
+  },
+  {
+   "t": 17.335,
+   "type": "text",
+   "d": " **"
+  },
+  {
+   "t": 17.379,
+   "type": "text",
+   "d": "Stage"
+  },
+  {
+   "t": 17.38,
+   "type": "text",
+   "d": ":**"
+  },
+  {
+   "t": 17.38,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 17.426,
+   "type": "text",
+   "d": "2"
+  },
+  {
+   "t": 17.426,
+   "type": "text",
+   "d": "_A"
+  },
+  {
+   "t": 17.426,
+   "type": "text",
+   "d": "+"
+  },
+  {
+   "t": 17.473,
+   "type": "text",
+   "d": " ("
+  },
+  {
+   "t": 17.473,
+   "type": "text",
+   "d": "st"
+  },
+  {
+   "t": 17.474,
+   "type": "text",
+   "d": "uck"
+  },
+  {
+   "t": 17.524,
+   "type": "text",
+   "d": " for"
+  },
+  {
+   "t": 17.525,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 17.525,
+   "type": "text",
+   "d": "4"
+  },
+  {
+   "t": 17.573,
+   "type": "text",
+   "d": "6"
+  },
+  {
+   "t": 17.574,
+   "type": "text",
+   "d": " days"
+  },
+  {
+   "t": 17.574,
+   "type": "text",
+   "d": ";"
+  },
+  {
+   "t": 17.618,
+   "type": "text",
+   "d": " benchmark"
+  },
+  {
+   "t": 17.618,
+   "type": "text",
+   "d": " is"
+  },
+  {
+   "t": 17.618,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 17.665,
+   "type": "text",
+   "d": "2"
+  },
+  {
+   "t": 17.666,
+   "type": "text",
+   "d": "1"
+  },
+  {
+   "t": 17.666,
+   "type": "text",
+   "d": " days"
+  },
+  {
+   "t": 17.716,
+   "type": "text",
+   "d": ")"
+  },
+  {
+   "t": 17.717,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 17.718,
+   "type": "text",
+   "d": "-"
+  },
+  {
+   "t": 17.762,
+   "type": "text",
+   "d": " **"
+  },
+  {
+   "t": 17.763,
+   "type": "text",
+   "d": "Expected"
+  },
+  {
+   "t": 17.763,
+   "type": "text",
+   "d": " Close"
+  },
+  {
+   "t": 17.812,
+   "type": "text",
+   "d": ":**"
+  },
+  {
+   "t": 17.812,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 17.813,
+   "type": "text",
+   "d": "2"
+  },
+  {
+   "t": 17.858,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 17.858,
+   "type": "text",
+   "d": "2"
+  },
+  {
+   "t": 17.858,
+   "type": "text",
+   "d": "6"
+  },
+  {
+   "t": 17.907,
+   "type": "text",
+   "d": "-"
+  },
+  {
+   "t": 17.907,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 17.907,
+   "type": "text",
+   "d": "7"
+  },
+  {
+   "t": 17.955,
+   "type": "text",
+   "d": "-"
+  },
+  {
+   "t": 17.955,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 17.955,
+   "type": "text",
+   "d": "2"
+  },
+  {
+   "t": 18.006,
+   "type": "text",
+   "d": " —"
+  },
+  {
+   "t": 18.006,
+   "type": "text",
+   "d": " **"
+  },
+  {
+   "t": 18.007,
+   "type": "text",
+   "d": "passed"
+  },
+  {
+   "t": 18.053,
+   "type": "text",
+   "d": " without"
+  },
+  {
+   "t": 18.053,
+   "type": "text",
+   "d": " winning"
+  },
+  {
+   "t": 18.053,
+   "type": "text",
+   "d": "**"
+  },
+  {
+   "t": 18.099,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 18.099,
+   "type": "text",
+   "d": "-"
+  },
+  {
+   "t": 18.099,
+   "type": "text",
+   "d": " **"
+  },
+  {
+   "t": 18.147,
+   "type": "text",
+   "d": "Health"
+  },
+  {
+   "t": 18.147,
+   "type": "text",
+   "d": " Score"
+  },
+  {
+   "t": 18.148,
+   "type": "text",
+   "d": ":**"
+  },
+  {
+   "t": 18.197,
+   "type": "text",
+   "d": " 🔴"
+  },
+  {
+   "t": 18.197,
+   "type": "text",
+   "d": " **"
+  },
+  {
+   "t": 18.245,
+   "type": "text",
+   "d": "Red"
+  },
+  {
+   "t": 18.246,
+   "type": "text",
+   "d": " —"
+  },
+  {
+   "t": 18.246,
+   "type": "text",
+   "d": " Risk"
+  },
+  {
+   "t": 18.295,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 18.295,
+   "type": "text",
+   "d": "1"
+  },
+  {
+   "t": 18.296,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 18.342,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 18.342,
+   "type": "text",
+   "d": "/"
+  },
+  {
+   "t": 18.343,
+   "type": "text",
+   "d": "1"
+  },
+  {
+   "t": 18.395,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 18.395,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 18.395,
+   "type": "text",
+   "d": "**"
+  },
+  {
+   "t": 18.446,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 18.446,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 18.447,
+   "type": "text",
+   "d": " -"
+  },
+  {
+   "t": 18.493,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 18.493,
+   "type": "text",
+   "d": "4"
+  },
+  {
+   "t": 18.494,
+   "type": "text",
+   "d": "3"
+  },
+  {
+   "t": 18.623,
+   "type": "text",
+   "d": " days"
+  },
+  {
+   "t": 18.623,
+   "type": "text",
+   "d": " since"
+  },
+  {
+   "t": 18.623,
+   "type": "text",
+   "d": " last"
+  },
+  {
+   "t": 18.658,
+   "type": "text",
+   "d": " contact"
+  },
+  {
+   "t": 18.658,
+   "type": "text",
+   "d": " ("
+  },
+  {
+   "t": 18.659,
+   "type": "text",
+   "d": "benchmark"
+  },
+  {
+   "t": 18.707,
+   "type": "text",
+   "d": ":"
+  },
+  {
+   "t": 18.707,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 18.707,
+   "type": "text",
+   "d": "7"
+  },
+  {
+   "t": 18.755,
+   "type": "text",
+   "d": " days"
+  },
+  {
+   "t": 18.755,
+   "type": "text",
+   "d": ")"
+  },
+  {
+   "t": 18.756,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 18.808,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 18.808,
+   "type": "text",
+   "d": " -"
+  },
+  {
+   "t": 18.808,
+   "type": "text",
+   "d": " Last"
+  },
+  {
+   "t": 18.854,
+   "type": "text",
+   "d": " activity"
+  },
+  {
+   "t": 18.854,
+   "type": "text",
+   "d": " ("
+  },
+  {
+   "t": 18.855,
+   "type": "text",
+   "d": "2"
+  },
+  {
+   "t": 18.902,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 18.903,
+   "type": "text",
+   "d": "2"
+  },
+  {
+   "t": 18.903,
+   "type": "text",
+   "d": "6"
+  },
+  {
+   "t": 18.949,
+   "type": "text",
+   "d": "-"
+  },
+  {
+   "t": 18.949,
+   "type": "text",
+   "d": "0"
+  },
+  {
+   "t": 18.949,
+   "type": "text",
+   "d": "5"
+  },
+  {
+   "t": 18.997,
+   "type": "text",
+   "d": "-"
+  },
+  {
+   "t": 18.997,
+   "type": "text",
+   "d": "2"
+  },
+  {
+   "t": 18.997,
+   "type": "text",
+   "d": "8"
+  },
+  {
+   "t": 19.049,
+   "type": "text",
+   "d": "):"
+  },
+  {
+   "t": 19.049,
+   "type": "text",
+   "d": " Client"
+  },
+  {
+   "t": 19.05,
+   "type": "text",
+   "d": " said"
+  },
+  {
+   "t": 19.094,
+   "type": "text",
+   "d": " \""
+  },
+  {
+   "t": 19.094,
+   "type": "text",
+   "d": "時期"
+  },
+  {
+   "t": 19.094,
+   "type": "text",
+   "d": "を見て"
+  },
+  {
+   "t": 19.144,
+   "type": "text",
+   "d": "\""
+  },
+  {
+   "t": 19.144,
+   "type": "text",
+   "d": " ("
+  },
+  {
+   "t": 19.144,
+   "type": "text",
+   "d": "let"
+  },
+  {
+   "t": 19.19,
+   "type": "text",
+   "d": "'s"
+  },
+  {
+   "t": 19.19,
+   "type": "text",
+   "d": " talk"
+  },
+  {
+   "t": 19.191,
+   "type": "text",
+   "d": " again"
+  },
+  {
+   "t": 19.262,
+   "type": "text",
+   "d": " later"
+  },
+  {
+   "t": 19.263,
+   "type": "text",
+   "d": ")"
+  },
+  {
+   "t": 19.263,
+   "type": "text",
+   "d": " and"
+  },
+  {
+   "t": 19.286,
+   "type": "text",
+   "d": " is"
+  },
+  {
+   "t": 19.287,
+   "type": "text",
+   "d": " comparing"
+  },
+  {
+   "t": 19.287,
+   "type": "text",
+   "d": " prices"
+  },
+  {
+   "t": 19.359,
+   "type": "text",
+   "d": " with"
+  },
+  {
+   "t": 19.359,
+   "type": "text",
+   "d": " competitors"
+  },
+  {
+   "t": 19.359,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 19.383,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 19.384,
+   "type": "text",
+   "d": " -"
+  },
+  {
+   "t": 19.384,
+   "type": "text",
+   "d": " Deal"
+  },
+  {
+   "t": 19.429,
+   "type": "text",
+   "d": " has"
+  },
+  {
+   "t": 19.429,
+   "type": "text",
+   "d": " been"
+  },
+  {
+   "t": 19.429,
+   "type": "text",
+   "d": " stagnant"
+  },
+  {
+   "t": 19.478,
+   "type": "text",
+   "d": " since"
+  },
+  {
+   "t": 19.478,
+   "type": "text",
+   "d": " mid"
+  },
+  {
+   "t": 19.478,
+   "type": "text",
+   "d": "-May"
+  },
+  {
+   "t": 19.528,
+   "type": "text",
+   "d": "\n\n"
+  },
+  {
+   "t": 19.529,
+   "type": "text",
+   "d": "This"
+  },
+  {
+   "t": 19.529,
+   "type": "text",
+   "d": " deal"
+  },
+  {
+   "t": 19.584,
+   "type": "text",
+   "d": " is"
+  },
+  {
+   "t": 19.584,
+   "type": "text",
+   "d": " in"
+  },
+  {
+   "t": 19.585,
+   "type": "text",
+   "d": " serious"
+  },
+  {
+   "t": 19.632,
+   "type": "text",
+   "d": " trouble"
+  },
+  {
+   "t": 19.633,
+   "type": "text",
+   "d": " —"
+  },
+  {
+   "t": 19.633,
+   "type": "text",
+   "d": " it"
+  },
+  {
+   "t": 19.684,
+   "type": "text",
+   "d": "'s"
+  },
+  {
+   "t": 19.684,
+   "type": "text",
+   "d": " overdue"
+  },
+  {
+   "t": 19.684,
+   "type": "text",
+   "d": ","
+  },
+  {
+   "t": 19.733,
+   "type": "text",
+   "d": " stalled"
+  },
+  {
+   "t": 19.733,
+   "type": "text",
+   "d": " at"
+  },
+  {
+   "t": 19.734,
+   "type": "text",
+   "d": " a"
+  },
+  {
+   "t": 19.781,
+   "type": "text",
+   "d": " mid"
+  },
+  {
+   "t": 19.781,
+   "type": "text",
+   "d": "-stage"
+  },
+  {
+   "t": 19.782,
+   "type": "text",
+   "d": ","
+  },
+  {
+   "t": 19.835,
+   "type": "text",
+   "d": " and"
+  },
+  {
+   "t": 19.836,
+   "type": "text",
+   "d": " the"
+  },
+  {
+   "t": 19.836,
+   "type": "text",
+   "d": " client"
+  },
+  {
+   "t": 19.88,
+   "type": "text",
+   "d": " has"
+  },
+  {
+   "t": 19.88,
+   "type": "text",
+   "d": " gone"
+  },
+  {
+   "t": 19.88,
+   "type": "text",
+   "d": " silent"
+  },
+  {
+   "t": 19.931,
+   "type": "text",
+   "d": " after"
+  },
+  {
+   "t": 19.931,
+   "type": "text",
+   "d": " price"
+  },
+  {
+   "t": 19.932,
+   "type": "text",
+   "d": "-shopping"
+  },
+  {
+   "t": 19.979,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 19.979,
+   "type": "text",
+   "d": "\n\n"
+  },
+  {
+   "t": 19.98,
+   "type": "text",
+   "d": "---"
+  },
+  {
+   "t": 20.024,
+   "type": "text",
+   "d": "\n\n"
+  },
+  {
+   "t": 20.024,
+   "type": "text",
+   "d": "##"
+  },
+  {
+   "t": 20.024,
+   "type": "text",
+   "d": " Draft"
+  },
+  {
+   "t": 20.083,
+   "type": "text",
+   "d": " Follow"
+  },
+  {
+   "t": 20.083,
+   "type": "text",
+   "d": "-Up"
+  },
+  {
+   "t": 20.083,
+   "type": "text",
+   "d": " Message"
+  },
+  {
+   "t": 20.123,
+   "type": "text",
+   "d": "\n\n"
+  },
+  {
+   "t": 20.123,
+   "type": "text",
+   "d": "Here"
+  },
+  {
+   "t": 20.123,
+   "type": "text",
+   "d": "'s"
+  },
+  {
+   "t": 20.172,
+   "type": "text",
+   "d": " a"
+  },
+  {
+   "t": 20.172,
+   "type": "text",
+   "d": " more"
+  },
+  {
+   "t": 20.172,
+   "type": "text",
+   "d": " polished"
+  },
+  {
+   "t": 20.222,
+   "type": "text",
+   "d": ","
+  },
+  {
+   "t": 20.222,
+   "type": "text",
+   "d": " client"
+  },
+  {
+   "t": 20.223,
+   "type": "text",
+   "d": "-facing"
+  },
+  {
+   "t": 20.27,
+   "type": "text",
+   "d": " Japanese"
+  },
+  {
+   "t": 20.27,
+   "type": "text",
+   "d": " draft"
+  },
+  {
+   "t": 20.271,
+   "type": "text",
+   "d": " to"
+  },
+  {
+   "t": 20.32,
+   "type": "text",
+   "d": " restart"
+  },
+  {
+   "t": 20.32,
+   "type": "text",
+   "d": " the"
+  },
+  {
+   "t": 20.321,
+   "type": "text",
+   "d": " conversation"
+  },
+  {
+   "t": 20.37,
+   "type": "text",
+   "d": ":"
+  },
+  {
+   "t": 20.37,
+   "type": "text",
+   "d": "\n\n"
+  },
+  {
+   "t": 20.371,
+   "type": "text",
+   "d": "```"
+  },
+  {
+   "t": 20.419,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 20.419,
+   "type": "text",
+   "d": "有限"
+  },
+  {
+   "t": 20.419,
+   "type": "text",
+   "d": "会社"
+  },
+  {
+   "t": 20.468,
+   "type": "text",
+   "d": "ニュー"
+  },
+  {
+   "t": 20.468,
+   "type": "text",
+   "d": "建設"
+  },
+  {
+   "t": 20.469,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 20.516,
+   "type": "text",
+   "d": "担当者"
+  },
+  {
+   "t": 20.516,
+   "type": "text",
+   "d": "様"
+  },
+  {
+   "t": 20.516,
+   "type": "text",
+   "d": "\n\n"
+  },
+  {
+   "t": 20.565,
+   "type": "text",
+   "d": "お"
+  },
+  {
+   "t": 20.565,
+   "type": "text",
+   "d": "疲れ"
+  },
+  {
+   "t": 20.566,
+   "type": "text",
+   "d": "さま"
+  },
+  {
+   "t": 20.684,
+   "type": "text",
+   "d": "です"
+  },
+  {
+   "t": 20.684,
+   "type": "text",
+   "d": "。"
+  },
+  {
+   "t": 20.684,
+   "type": "text",
+   "d": "["
+  },
+  {
+   "t": 20.732,
+   "type": "text",
+   "d": "Rep"
+  },
+  {
+   "t": 20.732,
+   "type": "text",
+   "d": " Name"
+  },
+  {
+   "t": 20.732,
+   "type": "text",
+   "d": "]"
+  },
+  {
+   "t": 20.782,
+   "type": "text",
+   "d": "です"
+  },
+  {
+   "t": 20.783,
+   "type": "text",
+   "d": "。"
+  },
+  {
+   "t": 20.783,
+   "type": "text",
+   "d": "\n\n"
+  },
+  {
+   "t": 20.831,
+   "type": "text",
+   "d": "この"
+  },
+  {
+   "t": 20.832,
+   "type": "text",
+   "d": "度は"
+  },
+  {
+   "t": 20.832,
+   "type": "text",
+   "d": "タワー"
+  },
+  {
+   "t": 20.881,
+   "type": "text",
+   "d": "サーバー"
+  },
+  {
+   "t": 20.882,
+   "type": "text",
+   "d": "のご"
+  },
+  {
+   "t": 20.882,
+   "type": "text",
+   "d": "検討"
+  },
+  {
+   "t": 20.934,
+   "type": "text",
+   "d": "、"
+  },
+  {
+   "t": 20.934,
+   "type": "text",
+   "d": "誠に"
+  },
+  {
+   "t": 20.934,
+   "type": "text",
+   "d": "ありがとうございます"
+  },
+  {
+   "t": 20.979,
+   "type": "text",
+   "d": "。"
+  },
+  {
+   "t": 20.979,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 20.979,
+   "type": "text",
+   "d": "以前"
+  },
+  {
+   "t": 21.028,
+   "type": "text",
+   "d": "お"
+  },
+  {
+   "t": 21.028,
+   "type": "text",
+   "d": "見積"
+  },
+  {
+   "t": 21.028,
+   "type": "text",
+   "d": "り"
+  },
+  {
+   "t": 21.075,
+   "type": "text",
+   "d": "をお"
+  },
+  {
+   "t": 21.076,
+   "type": "text",
+   "d": "送り"
+  },
+  {
+   "t": 21.076,
+   "type": "text",
+   "d": "してから"
+  },
+  {
+   "t": 21.125,
+   "type": "text",
+   "d": "しばらく"
+  },
+  {
+   "t": 21.125,
+   "type": "text",
+   "d": "経"
+  },
+  {
+   "t": 21.126,
+   "type": "text",
+   "d": "ち"
+  },
+  {
+   "t": 21.175,
+   "type": "text",
+   "d": "ましたが"
+  },
+  {
+   "t": 21.177,
+   "type": "text",
+   "d": "、"
+  },
+  {
+   "t": 21.177,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 21.224,
+   "type": "text",
+   "d": "現在"
+  },
+  {
+   "t": 21.224,
+   "type": "text",
+   "d": "のご"
+  },
+  {
+   "t": 21.224,
+   "type": "text",
+   "d": "状況"
+  },
+  {
+   "t": 21.279,
+   "type": "text",
+   "d": "はいかがでしょうか"
+  },
+  {
+   "t": 21.279,
+   "type": "text",
+   "d": "。"
+  },
+  {
+   "t": 21.279,
+   "type": "text",
+   "d": "\n\n"
+  },
+  {
+   "t": 21.323,
+   "type": "text",
+   "d": "ご予"
+  },
+  {
+   "t": 21.323,
+   "type": "text",
+   "d": "算"
+  },
+  {
+   "t": 21.324,
+   "type": "text",
+   "d": "面"
+  },
+  {
+   "t": 21.374,
+   "type": "text",
+   "d": "や"
+  },
+  {
+   "t": 21.375,
+   "type": "text",
+   "d": "導入"
+  },
+  {
+   "t": 21.375,
+   "type": "text",
+   "d": "時期"
+  },
+  {
+   "t": 21.42,
+   "type": "text",
+   "d": "について"
+  },
+  {
+   "t": 21.42,
+   "type": "text",
+   "d": "、"
+  },
+  {
+   "t": 21.42,
+   "type": "text",
+   "d": "何か"
+  },
+  {
+   "t": 21.477,
+   "type": "text",
+   "d": "ご"
+  },
+  {
+   "t": 21.478,
+   "type": "text",
+   "d": "不明"
+  },
+  {
+   "t": 21.478,
+   "type": "text",
+   "d": "な"
+  },
+  {
+   "t": 21.518,
+   "type": "text",
+   "d": "点"
+  },
+  {
+   "t": 21.519,
+   "type": "text",
+   "d": "や"
+  },
+  {
+   "t": 21.519,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 21.565,
+   "type": "text",
+   "d": "ご相談"
+  },
+  {
+   "t": 21.565,
+   "type": "text",
+   "d": "したい"
+  },
+  {
+   "t": 21.566,
+   "type": "text",
+   "d": "ことが"
+  },
+  {
+   "t": 21.616,
+   "type": "text",
+   "d": "ございました"
+  },
+  {
+   "t": 21.616,
+   "type": "text",
+   "d": "ら"
+  },
+  {
+   "t": 21.616,
+   "type": "text",
+   "d": "、"
+  },
+  {
+   "t": 21.78,
+   "type": "text",
+   "d": "いつでも"
+  },
+  {
+   "t": 21.781,
+   "type": "text",
+   "d": "お気軽"
+  },
+  {
+   "t": 21.781,
+   "type": "text",
+   "d": "にお"
+  },
+  {
+   "t": 22.126,
+   "type": "text",
+   "d": "知らせ"
+  },
+  {
+   "t": 22.127,
+   "type": "text",
+   "d": "ください"
+  },
+  {
+   "t": 22.165,
+   "type": "text",
+   "d": "。"
+  },
+  {
+   "t": 22.322,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 22.5,
+   "type": "text",
+   "d": "保守"
+  },
+  {
+   "t": 22.681,
+   "type": "text",
+   "d": "体制"
+  },
+  {
+   "t": 22.886,
+   "type": "text",
+   "d": "や"
+  },
+  {
+   "t": 23.104,
+   "type": "text",
+   "d": "サポート"
+  },
+  {
+   "t": 23.339,
+   "type": "text",
+   "d": "内容"
+  },
+  {
+   "t": 23.585,
+   "type": "text",
+   "d": "についても"
+  },
+  {
+   "t": 23.865,
+   "type": "text",
+   "d": "、"
+  },
+  {
+   "t": 24.12,
+   "type": "text",
+   "d": "改めて"
+  },
+  {
+   "t": 24.404,
+   "type": "text",
+   "d": "ご"
+  },
+  {
+   "t": 24.639,
+   "type": "text",
+   "d": "説明"
+  },
+  {
+   "t": 24.761,
+   "type": "text",
+   "d": "させていただ"
+  },
+  {
+   "t": 24.872,
+   "type": "text",
+   "d": "ければ"
+  },
+  {
+   "t": 24.908,
+   "type": "text",
+   "d": "と存じます"
+  },
+  {
+   "t": 24.908,
+   "type": "text",
+   "d": "。"
+  },
+  {
+   "t": 24.908,
+   "type": "text",
+   "d": "\n\n"
+  },
+  {
+   "t": 25.012,
+   "type": "text",
+   "d": "お"
+  },
+  {
+   "t": 25.012,
+   "type": "text",
+   "d": "忙しい"
+  },
+  {
+   "t": 25.012,
+   "type": "text",
+   "d": "ところ恐れ入"
+  },
+  {
+   "t": 25.062,
+   "type": "text",
+   "d": "りますが"
+  },
+  {
+   "t": 25.062,
+   "type": "text",
+   "d": "、\n"
+  },
+  {
+   "t": 25.062,
+   "type": "text",
+   "d": "ご"
+  },
+  {
+   "t": 25.11,
+   "type": "text",
+   "d": "都合"
+  },
+  {
+   "t": 25.111,
+   "type": "text",
+   "d": "の良い"
+  },
+  {
+   "t": 25.111,
+   "type": "text",
+   "d": "タイミング"
+  },
+  {
+   "t": 25.166,
+   "type": "text",
+   "d": "で"
+  },
+  {
+   "t": 25.167,
+   "type": "text",
+   "d": "少し"
+  },
+  {
+   "t": 25.167,
+   "type": "text",
+   "d": "お"
+  },
+  {
+   "t": 25.207,
+   "type": "text",
+   "d": "話し"
+  },
+  {
+   "t": 25.207,
+   "type": "text",
+   "d": "できれば"
+  },
+  {
+   "t": 25.207,
+   "type": "text",
+   "d": "幸いです"
+  },
+  {
+   "t": 25.398,
+   "type": "text",
+   "d": "。"
+  },
+  {
+   "t": 25.399,
+   "type": "text",
+   "d": "\n\n何卒よろしくお願い申し上げます。\n"
+  },
+  {
+   "t": 25.414,
+   "type": "text",
+   "d": "```\n\n**"
+  },
+  {
+   "t": 25.415,
+   "type": "text",
+   "d": "English"
+  },
+  {
+   "t": 25.415,
+   "type": "text",
+   "d": " translation"
+  },
+  {
+   "t": 25.544,
+   "type": "text",
+   "d": " of"
+  },
+  {
+   "t": 25.544,
+   "type": "text",
+   "d": " the"
+  },
+  {
+   "t": 25.678,
+   "type": "text",
+   "d": " draft"
+  },
+  {
+   "t": 25.678,
+   "type": "text",
+   "d": ":**"
+  },
+  {
+   "t": 25.679,
+   "type": "text",
+   "d": "\n\n"
+  },
+  {
+   "t": 25.707,
+   "type": "text",
+   "d": ">"
+  },
+  {
+   "t": 25.707,
+   "type": "text",
+   "d": " Dear"
+  },
+  {
+   "t": 25.707,
+   "type": "text",
+   "d": " ["
+  },
+  {
+   "t": 25.758,
+   "type": "text",
+   "d": "Client"
+  },
+  {
+   "t": 25.758,
+   "type": "text",
+   "d": " Name"
+  },
+  {
+   "t": 25.759,
+   "type": "text",
+   "d": "],"
+  },
+  {
+   "t": 25.814,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 25.815,
+   "type": "text",
+   "d": ">"
+  },
+  {
+   "t": 25.815,
+   "type": "text",
+   "d": " \n"
+  },
+  {
+   "t": 25.864,
+   "type": "text",
+   "d": ">"
+  },
+  {
+   "t": 25.864,
+   "type": "text",
+   "d": " Thank"
+  },
+  {
+   "t": 25.864,
+   "type": "text",
+   "d": " you"
+  },
+  {
+   "t": 25.912,
+   "type": "text",
+   "d": " for"
+  },
+  {
+   "t": 25.912,
+   "type": "text",
+   "d": " considering"
+  },
+  {
+   "t": 25.913,
+   "type": "text",
+   "d": " our"
+  },
+  {
+   "t": 25.962,
+   "type": "text",
+   "d": " tower"
+  },
+  {
+   "t": 25.963,
+   "type": "text",
+   "d": " server"
+  },
+  {
+   "t": 25.963,
+   "type": "text",
+   "d": " solution"
+  },
+  {
+   "t": 26.012,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 26.012,
+   "type": "text",
+   "d": " It"
+  },
+  {
+   "t": 26.013,
+   "type": "text",
+   "d": "'s"
+  },
+  {
+   "t": 26.06,
+   "type": "text",
+   "d": " been"
+  },
+  {
+   "t": 26.06,
+   "type": "text",
+   "d": " a"
+  },
+  {
+   "t": 26.06,
+   "type": "text",
+   "d": " while"
+  },
+  {
+   "t": 26.109,
+   "type": "text",
+   "d": " since"
+  },
+  {
+   "t": 26.11,
+   "type": "text",
+   "d": " we"
+  },
+  {
+   "t": 26.11,
+   "type": "text",
+   "d": " sent"
+  },
+  {
+   "t": 26.159,
+   "type": "text",
+   "d": " the"
+  },
+  {
+   "t": 26.16,
+   "type": "text",
+   "d": " quote"
+  },
+  {
+   "t": 26.16,
+   "type": "text",
+   "d": " —"
+  },
+  {
+   "t": 26.218,
+   "type": "text",
+   "d": " how"
+  },
+  {
+   "t": 26.218,
+   "type": "text",
+   "d": " are"
+  },
+  {
+   "t": 26.219,
+   "type": "text",
+   "d": " things"
+  },
+  {
+   "t": 26.256,
+   "type": "text",
+   "d": " progressing"
+  },
+  {
+   "t": 26.257,
+   "type": "text",
+   "d": " on"
+  },
+  {
+   "t": 26.257,
+   "type": "text",
+   "d": " your"
+  },
+  {
+   "t": 26.412,
+   "type": "text",
+   "d": " end"
+  },
+  {
+   "t": 26.479,
+   "type": "text",
+   "d": "?"
+  },
+  {
+   "t": 26.498,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 26.652,
+   "type": "text",
+   "d": ">"
+  },
+  {
+   "t": 26.652,
+   "type": "text",
+   "d": " \n"
+  },
+  {
+   "t": 26.652,
+   "type": "text",
+   "d": ">"
+  },
+  {
+   "t": 26.715,
+   "type": "text",
+   "d": " If you have"
+  },
+  {
+   "t": 26.715,
+   "type": "text",
+   "d": " any"
+  },
+  {
+   "t": 26.715,
+   "type": "text",
+   "d": " questions about budget"
+  },
+  {
+   "t": 26.744,
+   "type": "text",
+   "d": ","
+  },
+  {
+   "t": 26.744,
+   "type": "text",
+   "d": " implementation"
+  },
+  {
+   "t": 26.745,
+   "type": "text",
+   "d": " timing"
+  },
+  {
+   "t": 26.888,
+   "type": "text",
+   "d": ","
+  },
+  {
+   "t": 26.889,
+   "type": "text",
+   "d": " or"
+  },
+  {
+   "t": 26.889,
+   "type": "text",
+   "d": " anything else, please don't"
+  },
+  {
+   "t": 26.914,
+   "type": "text",
+   "d": " hesitate"
+  },
+  {
+   "t": 26.915,
+   "type": "text",
+   "d": " to"
+  },
+  {
+   "t": 26.915,
+   "type": "text",
+   "d": " reach"
+  },
+  {
+   "t": 26.96,
+   "type": "text",
+   "d": " out"
+  },
+  {
+   "t": 26.96,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 26.96,
+   "type": "text",
+   "d": " I"
+  },
+  {
+   "t": 27.163,
+   "type": "text",
+   "d": "'d"
+  },
+  {
+   "t": 27.164,
+   "type": "text",
+   "d": " also"
+  },
+  {
+   "t": 27.164,
+   "type": "text",
+   "d": " be"
+  },
+  {
+   "t": 27.365,
+   "type": "text",
+   "d": " happy"
+  },
+  {
+   "t": 27.365,
+   "type": "text",
+   "d": " to"
+  },
+  {
+   "t": 27.366,
+   "type": "text",
+   "d": " re"
+  },
+  {
+   "t": 27.409,
+   "type": "text",
+   "d": "-ex"
+  },
+  {
+   "t": 27.41,
+   "type": "text",
+   "d": "plain"
+  },
+  {
+   "t": 27.411,
+   "type": "text",
+   "d": " our"
+  },
+  {
+   "t": 27.455,
+   "type": "text",
+   "d": " maintenance"
+  },
+  {
+   "t": 27.455,
+   "type": "text",
+   "d": " and"
+  },
+  {
+   "t": 27.455,
+   "type": "text",
+   "d": " support"
+  },
+  {
+   "t": 27.507,
+   "type": "text",
+   "d": " offerings"
+  },
+  {
+   "t": 27.508,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 27.513,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 27.551,
+   "type": "text",
+   "d": ">"
+  },
+  {
+   "t": 27.551,
+   "type": "text",
+   "d": " \n"
+  },
+  {
+   "t": 27.551,
+   "type": "text",
+   "d": ">"
+  },
+  {
+   "t": 27.597,
+   "type": "text",
+   "d": " I"
+  },
+  {
+   "t": 27.597,
+   "type": "text",
+   "d": " understand"
+  },
+  {
+   "t": 27.597,
+   "type": "text",
+   "d": " you"
+  },
+  {
+   "t": 27.643,
+   "type": "text",
+   "d": "'re"
+  },
+  {
+   "t": 27.643,
+   "type": "text",
+   "d": " busy"
+  },
+  {
+   "t": 27.643,
+   "type": "text",
+   "d": ","
+  },
+  {
+   "t": 27.692,
+   "type": "text",
+   "d": " but"
+  },
+  {
+   "t": 27.692,
+   "type": "text",
+   "d": " I"
+  },
+  {
+   "t": 27.692,
+   "type": "text",
+   "d": "'d"
+  },
+  {
+   "t": 27.742,
+   "type": "text",
+   "d": " appreciate"
+  },
+  {
+   "t": 27.742,
+   "type": "text",
+   "d": " the"
+  },
+  {
+   "t": 27.743,
+   "type": "text",
+   "d": " opportunity"
+  },
+  {
+   "t": 27.784,
+   "type": "text",
+   "d": " to"
+  },
+  {
+   "t": 27.784,
+   "type": "text",
+   "d": " chat"
+  },
+  {
+   "t": 27.785,
+   "type": "text",
+   "d": " at"
+  },
+  {
+   "t": 27.845,
+   "type": "text",
+   "d": " a"
+  },
+  {
+   "t": 27.845,
+   "type": "text",
+   "d": " time"
+  },
+  {
+   "t": 27.845,
+   "type": "text",
+   "d": " convenient"
+  },
+  {
+   "t": 27.88,
+   "type": "text",
+   "d": " for"
+  },
+  {
+   "t": 27.881,
+   "type": "text",
+   "d": " you"
+  },
+  {
+   "t": 27.881,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 27.925,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 27.925,
+   "type": "text",
+   "d": ">"
+  },
+  {
+   "t": 27.926,
+   "type": "text",
+   "d": " \n"
+  },
+  {
+   "t": 28.18,
+   "type": "text",
+   "d": ">"
+  },
+  {
+   "t": 28.184,
+   "type": "text",
+   "d": " Best"
+  },
+  {
+   "t": 28.186,
+   "type": "text",
+   "d": " regards"
+  },
+  {
+   "t": 28.186,
+   "type": "text",
+   "d": ","
+  },
+  {
+   "t": 28.187,
+   "type": "text",
+   "d": "\n"
+  },
+  {
+   "t": 28.187,
+   "type": "text",
+   "d": ">"
+  },
+  {
+   "t": 28.187,
+   "type": "text",
+   "d": " ["
+  },
+  {
+   "t": 28.188,
+   "type": "text",
+   "d": "Rep"
+  },
+  {
+   "t": 28.189,
+   "type": "text",
+   "d": " Name"
+  },
+  {
+   "t": 28.189,
+   "type": "text",
+   "d": "]"
+  },
+  {
+   "t": 28.189,
+   "type": "text",
+   "d": "\n\n"
+  },
+  {
+   "t": 28.189,
+   "type": "text",
+   "d": "---"
+  },
+  {
+   "t": 28.189,
+   "type": "text",
+   "d": "\n\n"
+  },
+  {
+   "t": 28.19,
+   "type": "text",
+   "d": "##"
+  },
+  {
+   "t": 28.195,
+   "type": "text",
+   "d": " Recommended"
+  },
+  {
+   "t": 28.195,
+   "type": "text",
+   "d": " Next"
+  },
+  {
+   "t": 28.261,
+   "type": "text",
+   "d": " Step"
+  },
+  {
+   "t": 28.265,
+   "type": "text",
+   "d": "\n\n"
+  },
+  {
+   "t": 28.266,
+   "type": "text",
+   "d": "**"
+  },
+  {
+   "t": 28.272,
+   "type": "text",
+   "d": "Have"
+  },
+  {
+   "t": 28.272,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 28.273,
+   "type": "text",
+   "d": "中"
+  },
+  {
+   "t": 28.367,
+   "type": "text",
+   "d": "村"
+  },
+  {
+   "t": 28.367,
+   "type": "text",
+   "d": "優"
+  },
+  {
+   "t": 28.368,
+   "type": "text",
+   "d": "子"
+  },
+  {
+   "t": 28.397,
+   "type": "text",
+   "d": " send this message"
+  },
+  {
+   "t": 28.398,
+   "type": "text",
+   "d": " today"
+  },
+  {
+   "t": 28.398,
+   "type": "text",
+   "d": "**"
+  },
+  {
+   "t": 28.446,
+   "type": "text",
+   "d": " and"
+  },
+  {
+   "t": 28.447,
+   "type": "text",
+   "d": " set"
+  },
+  {
+   "t": 28.447,
+   "type": "text",
+   "d": " a"
+  },
+  {
+   "t": 28.491,
+   "type": "text",
+   "d": " calendar"
+  },
+  {
+   "t": 28.491,
+   "type": "text",
+   "d": " reminder"
+  },
+  {
+   "t": 28.491,
+   "type": "text",
+   "d": " to"
+  },
+  {
+   "t": 28.544,
+   "type": "text",
+   "d": " follow"
+  },
+  {
+   "t": 28.544,
+   "type": "text",
+   "d": " up"
+  },
+  {
+   "t": 28.544,
+   "type": "text",
+   "d": " by"
+  },
+  {
+   "t": 28.585,
+   "type": "text",
+   "d": " phone"
+  },
+  {
+   "t": 28.585,
+   "type": "text",
+   "d": " in"
+  },
+  {
+   "t": 28.586,
+   "type": "text",
+   "d": " "
+  },
+  {
+   "t": 28.632,
+   "type": "text",
+   "d": "3"
+  },
+  {
+   "t": 28.633,
+   "type": "text",
+   "d": " business"
+  },
+  {
+   "t": 28.633,
+   "type": "text",
+   "d": " days"
+  },
+  {
+   "t": 28.68,
+   "type": "text",
+   "d": " if"
+  },
+  {
+   "t": 28.68,
+   "type": "text",
+   "d": " there"
+  },
+  {
+   "t": 28.681,
+   "type": "text",
+   "d": "'s"
+  },
+  {
+   "t": 28.726,
+   "type": "text",
+   "d": " no"
+  },
+  {
+   "t": 28.726,
+   "type": "text",
+   "d": " response"
+  },
+  {
+   "t": 28.726,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 28.847,
+   "type": "text",
+   "d": " If"
+  },
+  {
+   "t": 28.847,
+   "type": "text",
+   "d": " the"
+  },
+  {
+   "t": 28.847,
+   "type": "text",
+   "d": " client remains unresponsive,"
+  },
+  {
+   "t": 28.958,
+   "type": "text",
+   "d": " consider"
+  },
+  {
+   "t": 28.958,
+   "type": "text",
+   "d": " escalating"
+  },
+  {
+   "t": 28.958,
+   "type": "text",
+   "d": " to"
+  },
+  {
+   "t": 28.993,
+   "type": "text",
+   "d": " a"
+  },
+  {
+   "t": 28.993,
+   "type": "text",
+   "d": " discount"
+  },
+  {
+   "t": 28.993,
+   "type": "text",
+   "d": " or"
+  },
+  {
+   "t": 29.055,
+   "type": "text",
+   "d": " value"
+  },
+  {
+   "t": 29.055,
+   "type": "text",
+   "d": "-add"
+  },
+  {
+   "t": 29.055,
+   "type": "text",
+   "d": " offer"
+  },
+  {
+   "t": 29.084,
+   "type": "text",
+   "d": " to"
+  },
+  {
+   "t": 29.084,
+   "type": "text",
+   "d": " re"
+  },
+  {
+   "t": 29.084,
+   "type": "text",
+   "d": "-"
+  },
+  {
+   "t": 29.127,
+   "type": "text",
+   "d": "engage"
+  },
+  {
+   "t": 29.128,
+   "type": "text",
+   "d": " them"
+  },
+  {
+   "t": 29.128,
+   "type": "text",
+   "d": " before"
+  },
+  {
+   "t": 29.243,
+   "type": "text",
+   "d": " the"
+  },
+  {
+   "t": 29.244,
+   "type": "text",
+   "d": " quarter"
+  },
+  {
+   "t": 29.244,
+   "type": "text",
+   "d": " ends"
+  },
+  {
+   "t": 29.276,
+   "type": "text",
+   "d": "."
+  },
+  {
+   "t": 29.288,
+   "type": "done"
+  }
+ ],
+ "finish": "stop",
+ "recorded_at": "2026-12-01T19:43:03+00:00",
+ "id": "manager-d088",
+ "title": "Draft a client follow-up",
+ "source": "recorded from Rik0411/senpai via /run_scenario"
+}
